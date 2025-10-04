@@ -1,0 +1,1913 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Salvex - Admin pannel</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+      <link href="include/css/style.css" rel="stylesheet" type="text/css">
+   </head>
+   <body>
+      <!-- ======================== BUTTON WRAPPER START ========================== -->
+      <div class="container-fluid my-5 ">
+         <div class="row">
+            <div class="col-md-2">
+               <button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#editProductDetail">
+               Edit Product Details
+               </button>
+            </div>
+            <div class="col-md-2">
+               <button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#editSustainabilityReport">
+               Edit Sustainability Report
+               </button>
+            </div>
+            <div class="col-md-2">
+               <button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#moreDetails">
+               More Details
+               </button>
+            </div>
+            <div class="col-md-2">
+               <button type="button" class="btn btn-default btn-block" data-bs-toggle="offcanvas" data-bs-target="#uploadImageOffcanvas" >
+               Upload Images
+               </button>
+            </div>
+            <div class="col-md-2">
+               <button type="button" class="btn btn-default btn-block" data-bs-toggle="offcanvas" data-bs-target="#uploadDocumentOffcanvas" >
+               Upload Documents
+               </button>
+            </div>
+            <div class="col-md-2">
+               <button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#strategic">
+                  Strategic
+               </button>
+            </div>
+            <div class="col-md-2 mt-2">
+               <button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#editCondition">
+                  Edit Condition
+               </button>
+            </div>
+            <div class="col-md-2 mt-2">
+               <button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#editProductDescription">
+                  Edit Condition
+               </button>
+            </div>
+            <div class="col-md-2 mt-2">
+               <button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#editProductLocation">
+                  Edit Product Location
+               </button>
+            </div>
+            <div class="col-md-2 mt-2">
+               <button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#editProductLocation2">
+                  Edit Product Location2
+               </button>
+            </div>
+
+         </div>
+      </div>
+      <!-- ======================== BUTTON WRAPPER END ========================== -->
+      <!-- ======================== MODAL START ========================== -->
+      <div class="modal fade custom-modal" id="editProductDetail">
+         <div class="modal-dialog modal-dialog-centered modal-default">
+            <div class="modal-content d-flex flex-column">
+               <div class="custom-modal-header d-flex align-items-center justify-content-between">
+                  <h5 class="mb-0 text-capitalize">Product Details</h5>
+                  <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close.svg" alt="" />
+                  </button>
+               </div>
+               <div class="custom-modal-body flex-grow-1 pb-0">
+                  <table class="table modal-product-detail-table mb-0">
+                     <colgroup>
+                        <col style="width:32%;">
+                        <col style="width:43%;">
+                        <col style="width:25%;">
+                     </colgroup>
+                     <tr>
+                        <td>Unit</td>
+                        <td>
+                           <div>
+                              <input type="text" class="form-control" />
+                           </div>
+                        </td>
+                        <td></td>
+                     </tr>
+                     <tr>
+                        <td>Qty</td>
+                        <td>
+                           <div>
+                              <input type="text" class="form-control" />
+                           </div>
+                        </td>
+                        <td></td>
+                     </tr>
+                     <tr>
+                        <td>Asking Price</td>
+                        <td>
+                           <div>
+                              <input type="text" class="form-control" />
+                           </div>
+                        </td>
+                        <td>
+                           <div class="form-check tick-checkbox">
+                              <input class="form-check-input" type="checkbox" value="" id="tick1" />
+                              <label class="form-check-label fw-medium" for="tick1">Feature?</label>
+                           </div>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>Retail Value</td>
+                        <td>
+                           <div>
+                              <input type="text" class="form-control" />
+                           </div>
+                        </td>
+                        <td>
+                           <div class="form-check tick-checkbox">
+                              <input class="form-check-input" type="checkbox" value="" id="tick2" />
+                              <label class="form-check-label fw-medium" for="tick2">Feature?</label>
+                           </div>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>Original Wholesale Value</td>
+                        <td>
+                           <div>
+                              <input type="text" class="form-control" />
+                           </div>
+                        </td>
+                        <td>
+                           <div class="form-check tick-checkbox">
+                              <input class="form-check-input" type="checkbox" value="" id="tick3" checked/>
+                              <label class="form-check-label fw-medium" for="tick3">Feature?</label>
+                           </div>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>Claim Value</td>
+                        <td>
+                           <div>
+                              <input type="text" class="form-control" />
+                           </div>
+                        </td>
+                        <td>
+                           <div class="form-check tick-checkbox">
+                              <input class="form-check-input" type="checkbox" value="" id="tick4" />
+                              <label class="form-check-label fw-medium" for="tick4">Feature?</label>
+                           </div>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>Seller Asking Price</td>
+                        <td>
+                           <div>
+                              <input type="text" class="form-control" />
+                           </div>
+                        </td>
+                        <td></td>
+                     </tr>
+                     <tr>
+                        <td>Recycle Value</td>
+                        <td>
+                           <div>
+                              <input type="text" class="form-control" />
+                           </div>
+                        </td>
+                        <td></td>
+                     </tr>
+                  </table>
+               </div>
+               <div class="custom-modal-dividor"></div>
+               <div class="custom-modal-footer d-grid gap-2 d-md-flex align-items-center justify-content-md-end">                
+                  <button class="btn btn-link me-md-2" type="button" data-bs-dismiss="modal" aria-label="Close">Cancel</button>
+                  <button class="btn btn-default" type="button">Save</button>                
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ======================== MODAL END ========================== -->
+      <!-- ======================== MODAL START ========================== -->
+      <div class="modal fade custom-modal" id="editSustainabilityReport">
+         <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content h-100 d-flex flex-column">
+               <div class="custom-modal-header d-flex align-items-center justify-content-between">
+                  <h5 class="mb-0 text-capitalize">Edit Sustainability Report</h5>
+                  <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close.svg" alt="" />
+                  </button>
+               </div>
+               <div class="custom-modal-body flex-grow-1 hide-scrollbar">
+                  <table class="table modal-product-detail-table mb-0">
+                     <colgroup>
+                        <col style="width:30%;">
+                        <col style="width:70%;">
+                     </colgroup>
+                     <tr>
+                        <td>Raw Materials Pct</td>
+                        <td>
+                           <div>
+                              <input type="text" class="form-control" />
+                           </div>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>Raw Materials Pct</td>
+                        <td>
+                           <div>
+                              <input type="text" class="form-control" />
+                           </div>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>Raw Materials Pct</td>
+                        <td>
+                           <div>
+                              <input type="text" class="form-control" />
+                           </div>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>Raw Materials Pct</td>
+                        <td>
+                           <div>
+                              <input type="text" class="form-control" />
+                           </div>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>Raw Materials Pct</td>
+                        <td>
+                           <div>
+                              <input type="text" class="form-control" />
+                           </div>
+                        </td>
+                     </tr>
+                  </table>
+                  <div class="title">Environmental Organizations</div>
+               </div>
+               <div class="custom-modal-dividor"></div>
+               <div class="custom-modal-footer d-grid gap-2 d-md-flex align-items-center justify-content-md-end">                
+                  <button class="btn btn-link me-md-2" type="button" data-bs-dismiss="modal" aria-label="Close">Cancel</button>
+                  <button class="btn btn-default" type="button">Save</button>                
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ======================== MODAL END ========================== -->
+      <!-- ======================== MODAL START ========================== -->
+      <div class="modal fade custom-modal" id="moreDetails">
+         <div class="modal-dialog modal-dialog-centered modal-xxl">
+            <div class="modal-content d-flex flex-column">
+               <div class="custom-modal-header d-flex align-items-center justify-content-between">
+                  <h5 class="mb-0 text-capitalize">More Details</h5>
+                  <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close.svg" alt="" />
+                  </button>
+               </div>
+               <div class="custom-modal-body flex-grow-1 w-100 overflow-hidden">
+                  <div class="two-row-column d-flex flex-wrap">
+                     <div class="tr-column w-50 position-relative">
+                        <div class="tr-column-content w-100 h-100 d-flex flex-column">
+                           <table class="table table-borderless align-middle table-left-align">
+                              <colgroup>
+                                 <col style="width:30%;">
+                                 <col>
+                              </colgroup>
+                              <tbody>
+                                 <tr>
+                                    <td>Sale Type</td>
+                                    <td>
+                                       <select class="form-select" aria-label="Default select example">
+                                          <option selected>Auction</option>
+                                          <option value="1">One</option>
+                                          <option value="2">Two</option>
+                                          <option value="3">Three</option>
+                                       </select>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Auction End Date</td>
+                                    <td>
+                                       <div class="input-group-row d-flex align-items-center">
+                                          <div class="input-group-item"><input type="text" class="form-control" /></div>
+                                          <div class="input-group-item">
+                                             <select class="form-select" aria-label="Default select example">
+                                                <option selected>01</option>
+                                                <option value="1">One</option>
+                                                <option value="2">Two</option>
+                                                <option value="3">Three</option>
+                                             </select>
+                                          </div>
+                                          <div class="input-group-item">
+                                             <select class="form-select" aria-label="Default select example">
+                                                <option selected>00</option>
+                                                <option value="1">One</option>
+                                                <option value="2">Two</option>
+                                                <option value="3">Three</option>
+                                             </select>
+                                          </div>
+                                          <div class="input-group-item">
+                                             <select class="form-select" aria-label="Default select example">
+                                                <option selected>PM</option>
+                                                <option value="1">AM</option>
+                                             </select>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Public Status</td>
+                                    <td>
+                                       <select class="form-select" aria-label="Default select example">
+                                          <option selected>Active</option>
+                                          <option value="1">One</option>
+                                          <option value="2">Two</option>
+                                          <option value="3">Three</option>
+                                       </select>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Project</td>
+                                    <td>
+                                       <select class="form-select" aria-label="Default select example">
+                                          <option selected></option>
+                                          <option value="1">One</option>
+                                          <option value="2">Two</option>
+                                          <option value="3">Three</option>
+                                       </select>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Due Date to Seller</td>
+                                    <td>
+                                       <div class="input-group-row d-flex align-items-center">
+                                          <div class="input-group-item"><input type="text" class="form-control" /></div>
+                                          <div class="input-group-item">
+                                             <select class="form-select" aria-label="Default select example">
+                                                <option selected>01</option>
+                                                <option value="1">One</option>
+                                                <option value="2">Two</option>
+                                                <option value="3">Three</option>
+                                             </select>
+                                          </div>
+                                          <div class="input-group-item">
+                                             <select class="form-select" aria-label="Default select example">
+                                                <option selected>00</option>
+                                                <option value="1">One</option>
+                                                <option value="2">Two</option>
+                                                <option value="3">Three</option>
+                                             </select>
+                                          </div>
+                                          <div class="input-group-item">
+                                             <select class="form-select" aria-label="Default select example">
+                                                <option selected>PM</option>
+                                                <option value="1">AM</option>
+                                             </select>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Vessel Name</td>
+                                    <td><input type="text" class="form-control" /></td>
+                                 </tr>
+                                 <tr>
+                                    <td>File Number</td>
+                                    <td><input type="text" class="form-control" /></td>
+                                 </tr>
+                                 <tr>
+                                    <td>Big Deal?</td>
+                                    <td>
+                                       <div class="form-check tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="bigDealtick1" />
+                                          <label class="form-check-label fw-medium" for="bigDealtick1"></label>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Top 5 Listing?</td>
+                                    <td>
+                                       <div class="form-check tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="topListingtick1" checked />
+                                          <label class="form-check-label fw-medium" for="topListingtick1"></label>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Ready to Close?</td>
+                                    <td>
+                                       <div class="form-check tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="readyToClosetick1" />
+                                          <label class="form-check-label fw-medium" for="readyToClosetick1"></label>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Location Security</td>
+                                    <td>
+                                       <select class="form-select" aria-label="Default select example">
+                                          <option selected>Region</option>
+                                          <option value="1">One</option>
+                                          <option value="2">Two</option>
+                                          <option value="3">Three</option>
+                                       </select>
+                                    </td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                     </div>
+                     <div class="tr-column w-50 position-relative">
+                        <div class="tr-column-content w-100 h-100 d-flex flex-column">
+                           <table class="table table-borderless align-middle table-left-align">
+                              <colgroup>
+                                 <col style="width:30%;">
+                                 <col>
+                                 <col>
+                              </colgroup>
+                              <tbody>
+                                 <tr>
+                                    <td>Private?</td>
+                                    <td>
+                                       <div class="form-check custom-radio d-flex align-items-center justify-content-start position-relative">
+                                          <input class="form-check-input" type="radio" name="privateflexRadioDefault" id="privateflexRadioDefault1">
+                                          <label class="form-check-label" for="privateflexRadioDefault1">No</label>
+                                       </div>
+                                    </td>
+                                    <td colspan="2">
+                                       <div class="form-check custom-radio d-flex align-items-center justify-content-start position-relative">
+                                          <input class="form-check-input" type="radio" name="privateflexRadioDefault" id="privateflexRadioDefault2" checked>
+                                          <label class="form-check-label" for="privateflexRadioDefault2">Yes</label>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Proxibid?</td>
+                                    <td>
+                                       <div class="form-check custom-radio d-flex align-items-center justify-content-start position-relative">
+                                          <input class="form-check-input" type="radio" name="proxibidflexRadioDefault" id="proxibidflexRadioDefault1">
+                                          <label class="form-check-label" for="proxibidflexRadioDefault1">No</label>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="form-check custom-radio d-flex align-items-center justify-content-start position-relative">
+                                          <input class="form-check-input" type="radio" name="proxibidflexRadioDefault" id="proxibidflexRadioDefault2" checked>
+                                          <label class="form-check-label" for="proxibidflexRadioDefault2">Buy Now</label>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="form-check custom-radio d-flex align-items-center justify-content-start position-relative">
+                                          <input class="form-check-input" type="radio" name="proxibidflexRadioDefault" id="proxibidflexRadioDefault3" checked>
+                                          <label class="form-check-label" for="proxibidflexRadioDefault3">Buy Now</label>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Proxibid Archive?</td>
+                                    <td colspan="3">
+                                       <div class="form-check tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="proxibidArchivetick1" checked />
+                                          <label class="form-check-label fw-medium" for="proxibidArchivetick1"></label>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Proxibid Remove From Report?</td>
+                                    <td colspan="3">
+                                       <div class="form-check tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="proxibidRemovetick1" />
+                                          <label class="form-check-label fw-medium" for="proxibidRemovetick1"></label>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Main Project Listing?</td>
+                                    <td colspan="3">
+                                       <div class="form-check tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="projectListingtick1" />
+                                          <label class="form-check-label fw-medium" for="projectListingtick1"></label>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Feature?</td>
+                                    <td colspan="3">
+                                       <div class="form-check tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="featuretick1" checked />
+                                          <label class="form-check-label fw-medium" for="featuretick1"></label>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Push Ready?</td>
+                                    <td colspan="3">
+                                       <div class="form-check tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="pushReadytick1" />
+                                          <label class="form-check-label fw-medium" for="pushReadytick1"></label>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Exclusive?</td>
+                                    <td colspan="3">
+                                       <div class="form-check tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="exclusivetick1" />
+                                          <label class="form-check-label fw-medium" for="exclusivetick1"></label>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Require Bid To Seller?</td>
+                                    <td colspan="3">
+                                       <div class="form-check tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="requireBidToSellertick1" />
+                                          <label class="form-check-label fw-medium" for="requireBidToSellertick1"></label>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Hold?</td>
+                                    <td colspan="3">
+                                       <div class="form-check tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="holdtick1" />
+                                          <label class="form-check-label fw-medium" for="holdtick1"></label>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>Available to View</td>
+                                    <td colspan="3">
+                                       <div class="form-check tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="availableToViewtick1" />
+                                          <label class="form-check-label fw-medium" for="availableToViewtick1"></label>
+                                       </div>
+                                    </td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="full-width-textarea-row d-flex flex-wrap">
+                     <div class="fwtr-label-box">Listing Quick Summary</div>
+                     <div class="fwtr-input-box flex-grow-1"><textarea class="form-control w-100" id="FormControlTextarea1"></textarea></div>
+                  </div>
+               </div>
+               <div class="custom-modal-dividor"></div>
+               <div class="custom-modal-footer d-grid gap-2 d-md-flex align-items-center justify-content-md-end">                
+                  <button class="btn btn-link me-md-2" type="button" data-bs-dismiss="modal" aria-label="Close">Cancel</button>
+                  <button class="btn btn-default" type="button">Save</button>                
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ======================== MODAL END ========================== -->
+      <!-- ======================== MODAL START ========================== -->
+      <div class="offcanvas offcanvas-end xl-offcanvas border-0" id="uploadImageOffcanvas">
+         <div class="offcanvas-header">
+            <h5 class="offcanvas-title">Upload Images</h5>
+            <button type="button" class="offcanvas-close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="offcanvas">
+            <img src="include/images/close-12x12.svg" alt="" />
+            </button>
+         </div>
+         <div class="offcanvas-body p-0 position-relative">
+            <div class="progress-row d-flex align-items-center justify-content-between">
+               <div class="row-progress-label" role="progressbar">Please wait while images are being uploaded</div>
+               <div class="row-progress-bar">52%</div>
+            </div>
+            <div class="offcanvas-widget-row">
+               <div class="owr-column">
+                  <label for="imageTitle" class="form-label">Image Title</label>
+                  <input type="email" class="form-control" id="imageTitle" />
+               </div>
+
+               <div class="owr-column">
+                  <div class="large-upload-box position-relative d-flex flex-column align-items-center justify-content-center">
+                     <label for="formFileSm">+ Upload Images</label>
+                     <div class="supported-file-format">Supported file format : Jpeg, Png</div>
+                     <input class="form-control position-absolute" id="formFileSm" type="file">
+                  </div>
+               </div>
+
+               <div class="owr-column-button d-grid gap-2 d-md-flex justify-content-md-end mt-40">
+                  <button type="button" class="btn btn-default">Save</button>
+               </div>    
+            </div>
+            <div class="offcanvas-widget-row">
+               <div class="page-title mb-3">All Images</div>
+               <ul class="imageCard-list d-flex flex-wrap">
+                  <li class="imageCard-item">
+                     <div class="imageCard-box w-100 h-100 d-flex flex-column">
+                        <div class="imageCard-image-box position-relative">
+                           <img class="imageCard-image" src="include/images/imageCard-0.jpg" alt="" />
+                           <div class="imageCard-title">Example_Title</div>
+                        </div>
+                        <div class="imageCard-icon-list d-flex flex-wrap align-items-center justify-content-center">
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-star-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center"
+                                    data-bs-toggle="uploadImagepopover" 
+                                    data-bs-placement="top"
+                                    data-bs-custom-class="custom-popover border-0 rounded-0"
+                                    data-bs-content-id="popoverPannelOne">
+                                 <img src="include/images/dark-edit-icon.svg" alt="" />
+                              </div>
+                              <div id="popoverPannelOne" hidden>
+                                 <div class="custom-popover-content">
+                                    <div style="width:100%;height:50px;background-color: aqua;"></div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-maximize-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item"> 
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-crop-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-rotate-cw-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/trash-20x20.svg" alt="" />
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </li>
+                  <li class="imageCard-item">
+                     <div class="imageCard-box w-100 h-100 d-flex flex-column">
+                        <div class="imageCard-image-box position-relative">
+                           <img class="imageCard-image" src="include/images/imageCard-0.jpg" alt="" />
+                           <div class="imageCard-title">Example_Title</div>
+                        </div>
+                        <div class="imageCard-icon-list d-flex flex-wrap align-items-center justify-content-center">
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-star-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center"
+                                    data-bs-toggle="uploadImagepopover" 
+                                    data-bs-placement="top"
+                                    data-bs-custom-class="custom-popover border-0 rounded-0"
+                                    data-bs-content-id="popoverPannelTwo" id="addBtn">
+                                 <img src="include/images/dark-edit-icon.svg" alt="" />
+                              </div>
+                              <div id="popoverPannelTwo" hidden>
+                                 <div class="d-flex align-content-center">
+                                    <input type="text" placeholder="Example_Title" class="form-control flex-grow-1" />
+                                    <button type="button" class="addClickButton d-flex align-items-center justify-content-center">
+                                       <img src="include/images/save.svg" alt="" />
+                                    </button>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-maximize-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item"> 
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-crop-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-rotate-cw-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/trash-20x20.svg" alt="" />
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </li>
+                  <li class="imageCard-item">
+                     <div class="imageCard-box w-100 h-100 d-flex flex-column">
+                        <div class="imageCard-image-box position-relative">
+                           <img class="imageCard-image" src="include/images/imageCard-0.jpg" alt="" />
+                           <div class="imageCard-title">Example_Title</div>
+                        </div>
+                        <div class="imageCard-icon-list d-flex flex-wrap align-items-center justify-content-center">
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-star-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center"
+                                    data-bs-toggle="uploadImagepopover" 
+                                    data-bs-placement="top"
+                                    data-bs-custom-class="custom-popover border-0 rounded-0"
+                                    data-bs-content-id="popoverPannelThree">
+                                 <img src="include/images/dark-edit-icon.svg" alt="" />
+                              </div>
+                              <div id="popoverPannelThree" hidden>
+                                 <div class="d-flex align-content-center">
+                                    <input type="text" placeholder="Example_Title" class="form-control flex-grow-1" />
+                                    <button type="button" class="addClickButton d-flex align-items-center justify-content-center">
+                                       <img src="include/images/save.svg" alt="" />
+                                    </button>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-maximize-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item"> 
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-crop-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-rotate-cw-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/trash-20x20.svg" alt="" />
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </li>
+                  <li class="imageCard-item">
+                     <div class="imageCard-box w-100 h-100 d-flex flex-column">
+                        <div class="imageCard-image-box position-relative">
+                           <img class="imageCard-image" src="include/images/imageCard-1.jpg" alt="" />
+                           <div class="imageCard-title">Example_Title</div>
+                        </div>
+                        <div class="imageCard-icon-list d-flex flex-wrap align-items-center justify-content-center">
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-star-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center"
+                                    data-bs-toggle="uploadImagepopover" 
+                                    data-bs-placement="top"
+                                    data-bs-custom-class="custom-popover border-0 rounded-0"
+                                    data-bs-content-id="popoverPannelFour">
+                                 <img src="include/images/dark-edit-icon.svg" alt="" />
+                              </div>
+                              <div id="popoverPannelFour" hidden>
+                                 <div class="d-flex align-content-center">
+                                    <input type="text" placeholder="Example_Title" class="form-control flex-grow-1" />
+                                    <button type="button" class="addClickButton d-flex align-items-center justify-content-center">
+                                       <img src="include/images/save.svg" alt="" />
+                                    </button>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-maximize-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item"> 
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-crop-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-rotate-cw-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/trash-20x20.svg" alt="" />
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </li>
+                  <li class="imageCard-item">
+                     <div class="imageCard-box w-100 h-100 d-flex flex-column">
+                        <div class="imageCard-image-box position-relative">
+                           <img class="imageCard-image" src="include/images/imageCard-1.jpg" alt="" />
+                           <div class="imageCard-title">Example_Title</div>
+                        </div>
+                        <div class="imageCard-icon-list d-flex flex-wrap align-items-center justify-content-center">
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-star-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center"
+                                    data-bs-toggle="uploadImagepopover" 
+                                    data-bs-placement="top"
+                                    data-bs-custom-class="custom-popover border-0 rounded-0"
+                                    data-bs-content-id="popoverPannelSix">
+                                 <img src="include/images/dark-edit-icon.svg" alt="" />
+                              </div>
+                              <div id="popoverPannelSix" hidden>
+                                 <div class="d-flex align-content-center">
+                                    <input type="text" placeholder="Example_Title" class="form-control flex-grow-1" />
+                                    <button type="button" class="addClickButton d-flex align-items-center justify-content-center">
+                                       <img src="include/images/save.svg" alt="" />
+                                    </button>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-maximize-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item"> 
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-crop-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-rotate-cw-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/trash-20x20.svg" alt="" />
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </li>
+                  <li class="imageCard-item">
+                     <div class="imageCard-box w-100 h-100 d-flex flex-column">
+                        <div class="imageCard-image-box position-relative">
+                           <img class="imageCard-image" src="include/images/imageCard-1.jpg" alt="" />
+                           <div class="imageCard-title">Example_Title</div>
+                        </div>
+                        <div class="imageCard-icon-list d-flex flex-wrap align-items-center justify-content-center">
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-star-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center"
+                                    data-bs-toggle="uploadImagepopover" 
+                                    data-bs-placement="top"
+                                    data-bs-custom-class="custom-popover border-0 rounded-0"
+                                    data-bs-content-id="popoverPannelSeven">
+                                 <img src="include/images/dark-edit-icon.svg" alt="" />
+                              </div>
+                              <div id="popoverPannelSeven" hidden>
+                                 <div class="d-flex align-content-center">
+                                    <input type="text" placeholder="Example_Title" class="form-control flex-grow-1" />
+                                    <button type="button" class="addClickButton d-flex align-items-center justify-content-center">
+                                       <img src="include/images/save.svg" alt="" />
+                                    </button>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-maximize-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item"> 
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-crop-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-rotate-cw-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/trash-20x20.svg" alt="" />
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </li>
+                  <li class="imageCard-item">
+                     <div class="imageCard-box w-100 h-100 d-flex flex-column">
+                        <div class="imageCard-image-box position-relative">
+                           <img class="imageCard-image" src="include/images/imageCard-1.jpg" alt="" />
+                           <div class="imageCard-title">Example_Title</div>
+                        </div>
+                        <div class="imageCard-icon-list d-flex flex-wrap align-items-center justify-content-center">
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-star-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center"
+                                    data-bs-toggle="uploadImagepopover" 
+                                    data-bs-placement="top"
+                                    data-bs-custom-class="custom-popover border-0 rounded-0"
+                                    data-bs-content-id="popoverPannelEight ">
+                                 <img src="include/images/dark-edit-icon.svg" alt="" />
+                              </div>
+                              <div id="popoverPannelEight " hidden>
+                                 <div class="d-flex align-content-center">
+                                    <input type="text" placeholder="Example_Title" class="form-control flex-grow-1" />
+                                    <button type="button" class="addClickButton d-flex align-items-center justify-content-center">
+                                       <img src="include/images/save.svg" alt="" />
+                                    </button>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-maximize-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item"> 
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-crop-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-rotate-cw-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/trash-20x20.svg" alt="" />
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </li>
+                  <li class="imageCard-item">
+                     <div class="imageCard-box w-100 h-100 d-flex flex-column">
+                        <div class="imageCard-image-box position-relative">
+                           <img class="imageCard-image" src="include/images/imageCard-2.jpg" alt="" />
+                           <div class="imageCard-title">Example_Title</div>
+                        </div>
+                        <div class="imageCard-icon-list d-flex flex-wrap align-items-center justify-content-center">
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-star-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center"
+                                    data-bs-toggle="uploadImagepopover" 
+                                    data-bs-placement="top"
+                                    data-bs-custom-class="custom-popover border-0 rounded-0"
+                                    data-bs-content-id="popoverPannelNine ">
+                                 <img src="include/images/dark-edit-icon.svg" alt="" />
+                              </div>
+                              <div id="popoverPannelNine " hidden>
+                                 <div class="d-flex align-content-center">
+                                    <input type="text" placeholder="Example_Title" class="form-control flex-grow-1" />
+                                    <button type="button" class="addClickButton d-flex align-items-center justify-content-center">
+                                       <img src="include/images/save.svg" alt="" />
+                                    </button>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-maximize-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item"> 
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-crop-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/dark-rotate-cw-icon.svg" alt="" />
+                              </div>
+                           </div>
+                           <div class="imageCard-icon-item">
+                              <div class="imageCard-icon d-flex position-relative align-items-center justify-content-center">
+                                 <img src="include/images/trash-20x20.svg" alt="" />
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </li>
+               </ul>
+            </div>
+            <div class="popover-overlay"></div>
+         </div>
+      </div>
+      <!-- ======================== MODAL END ========================== -->
+      <!-- ======================== MODAL START ========================== -->
+      <div class="offcanvas offcanvas-end border-0" id="uploadDocumentOffcanvas">
+         <div class="offcanvas-header">
+            <h5 class="offcanvas-title">Upload Documents</h5>
+            <button type="button" class="offcanvas-close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="offcanvas">
+            <img src="include/images/close-12x12.svg" alt="" />
+            </button>
+         </div>
+         <div class="offcanvas-body p-0">
+            <div class="offcanvas-widget-row pt-0">
+               <p>Documents must be in DOC, XLS, or PDF format. You must specify a title for each document.</p>
+               <div class="mb-20">
+                  <label for="slectFileType" class="form-label">Select File Type</label>
+                  <select class="form-select" aria-label="Default select example">
+                     <option selected>Adobe Acrobat Document</option>
+                     <option value="1">One</option>
+                     <option value="2">Two</option>
+                     <option value="3">Three</option>
+                   </select>
+               </div>
+               <div class="mb-20">
+                  <label for="slectDocument" class="form-label">Select Document</label>
+                  <div class="upload-lg-button position-relative">                     
+                     <span class="file-input">
+                        <input type="file" id="inputGroupFile02" />
+                        <span id="upload-file-name" class="d-flex align-items-center">
+                           File_type.PDF
+                           <img class="cross-icon-box" src="include/images/cross-icon.svg" alt="" />
+                        </span>
+                     </span>
+                   </div>
+               </div>
+               <div class="mb-20">
+                  <label for="documentTitle" class="form-label">Document Title</label>
+                  <input type="text" class="form-control" value="File Title"/>
+               </div>
+               <div class="d-grid-button d-grid gap-2 mt-30">
+                  <button class="btn btn-default" type="button">Save</button>
+                </div>
+            </div>
+            <div class="offcanvas-widget-row">
+               <div class="page-title mb-3">All Documents</div>
+               <div class="table-responsive mb-3">
+                  <table class="table align-middle table-borderless publicDocTable mb-0">
+                     <colgroup>
+                        <col style="width:50px;">
+                        <col>
+                        <col style="width:24px;">
+                     </colgroup>
+                     <tbody>
+                        <tr>
+                           <td>
+                              <div class="td-pdf-img-box"><img src="include/images/pdf-file-icon.svg" alt=""></div>
+                           </td>
+                           <td>Filename..._01.pdf</td>
+                           <td><button type="button" class="delete-td-icon d-flex align-items-center justify-content-center"><img src="include/images/trash-24x24.svg" alt=""></button></td>
+                        </tr>
+                        <tr>
+                           <td>
+                              <div class="td-pdf-img-box"><img src="include/images/pdf-file-icon.svg" alt=""></div>
+                           </td>
+                           <td>Filename..._02.pdf</td>
+                           <td><button type="button" class="delete-td-icon d-flex align-items-center justify-content-center"><img src="include/images/trash-24x24.svg" alt=""></button></td>
+                        </tr>
+                        <tr>
+                           <td>
+                              <div class="td-pdf-img-box"><img src="include/images/pdf-file-icon.svg" alt=""></div>
+                           </td>
+                           <td>Filename..._03.pdf</td>
+                           <td><button type="button" class="delete-td-icon d-flex align-items-center justify-content-center"><img src="include/images/trash-24x24.svg" alt=""></button></td>
+                        </tr>
+                        <tr>
+                           <td>
+                              <div class="td-pdf-img-box"><img src="include/images/pdf-file-icon.svg" alt=""></div>
+                           </td>
+                           <td>Filename..._04.pdf</td>
+                           <td><button type="button" class="delete-td-icon d-flex align-items-center justify-content-center"><img src="include/images/trash-24x24.svg" alt=""></button></td>
+                        </tr>
+                        <tr>
+                           <td>
+                              <div class="td-pdf-img-box"><img src="include/images/pdf-file-icon.svg" alt=""></div>
+                           </td>
+                           <td>Filename..._05.pdf</td>
+                           <td><button type="button" class="delete-td-icon d-flex align-items-center justify-content-center"><img src="include/images/trash-24x24.svg" alt=""></button></td>
+                        </tr>
+                     </tbody>
+                  </table>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ======================== MODAL END ========================== -->
+      <!-- ======================== MODAL START ========================== -->
+      <div class="modal fade custom-modal" id="strategic">
+         <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content d-flex flex-column">
+               <div class="custom-modal-header d-flex align-items-center justify-content-between">
+                  <h5 class="mb-0 text-capitalize">Strategies Team</h5>
+                  <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close.svg" alt="" />
+                  </button>
+               </div>
+               <div class="custom-modal-body flex-grow-1 p-0">
+                  <div class="fieldset-group-row pt-0">
+                     <div class="table-responsive">
+                        <table class="table table-borderless align-middle table-left-align mb-0">
+                           <colgroup>
+                              <col style="width:20%;">
+                              <col style="width:44%;">
+                              <col style="width:9.5%;">
+                              <col>
+                           </colgroup>
+                           <tbody>
+                              <tr>
+                                 <td>Created By</td>
+                                 <td>
+                                    <select class="form-select" aria-label="Default select example">
+                                       <option selected></option>
+                                       <option value="1">One</option>
+                                       <option value="2">Two</option>
+                                       <option value="3">Three</option>
+                                    </select>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Method Origin</td>
+                                 <td>
+                                    <select class="form-select" aria-label="Default select example">
+                                       <option selected></option>
+                                       <option value="1">One</option>
+                                       <option value="2">Two</option>
+                                       <option value="3">Three</option>
+                                    </select>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Individual Origin</td>
+                                 <td>
+                                    <select class="form-select" aria-label="Default select example">
+                                       <option selected></option>
+                                       <option value="1">One</option>
+                                       <option value="2">Two</option>
+                                       <option value="3">Three</option>
+                                    </select>
+                                 </td>
+                                 <td>
+                                    <div class="form-check tick-checkbox p-0 mx-auto">
+                                       <input class="form-check-input" type="checkbox" value="" id="IOtick" />
+                                       <label class="form-check-label fw-medium" for="IOtick"></label>
+                                    </div>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Trader</td>
+                                 <td>
+                                    <select class="form-select" aria-label="Default select example">
+                                       <option selected></option>
+                                       <option value="1">One</option>
+                                       <option value="2">Two</option>
+                                       <option value="3">Three</option>
+                                    </select>
+                                 </td>
+                                 <td>
+                                    <div class="form-check tick-checkbox p-0 mx-auto">
+                                       <input class="form-check-input" type="checkbox" value="" id="tradertick" />
+                                       <label class="form-check-label fw-medium" for="tradertick"></label>
+                                    </div>
+                                 </td>
+                                 <td>
+                                    <div class="d-inline-group-row d-flex align-items-center">
+                                       <span class="d-inline-block me-3">+</span>
+                                       <input type="text" class="form-control" value="0.0" />
+                                    </div>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Business Development</td>
+                                 <td>
+                                    <select class="form-select" aria-label="Default select example">
+                                       <option selected></option>
+                                       <option value="1">One</option>
+                                       <option value="2">Two</option>
+                                       <option value="3">Three</option>
+                                    </select>
+                                 </td>
+                                 <td>
+                                    <div class="form-check tick-checkbox p-0 mx-auto">
+                                       <input class="form-check-input" type="checkbox" value="" id="bussinessDevelopmenttick" />
+                                       <label class="form-check-label fw-medium" for="bussinessDevelopmenttick"></label>
+                                    </div>
+                                 </td>
+                                 <td>
+                                    <div class="d-inline-group-row d-flex align-items-center">
+                                       <span class="d-inline-block me-3">+</span>
+                                       <input type="text" class="form-control" value="0.0" />
+                                    </div>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Admin 1</td>
+                                 <td>
+                                    <select class="form-select" aria-label="Default select example">
+                                       <option selected></option>
+                                       <option value="1">One</option>
+                                       <option value="2">Two</option>
+                                       <option value="3">Three</option>
+                                    </select>
+                                 </td>
+                                 <td>
+                                    <div class="form-check tick-checkbox p-0 mx-auto">
+                                       <input class="form-check-input" type="checkbox" value="" id="adOnetick" />
+                                       <label class="form-check-label fw-medium" for="adOnetick"></label>
+                                    </div>
+                                 </td>
+                                 <td>
+                                    <div class="d-inline-group-row d-flex align-items-center">
+                                       <span class="d-inline-block me-3">+</span>
+                                       <input type="text" class="form-control" value="0.0" />
+                                    </div>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Admin 2</td>
+                                 <td>
+                                    <select class="form-select" aria-label="Default select example">
+                                       <option selected></option>
+                                       <option value="1">One</option>
+                                       <option value="2">Two</option>
+                                       <option value="3">Three</option>
+                                    </select>
+                                 </td>
+                                 <td>
+                                    <div class="form-check tick-checkbox p-0 mx-auto">
+                                       <input class="form-check-input" type="checkbox" value="" id="adTwotick" />
+                                       <label class="form-check-label fw-medium" for="adTwotick"></label>
+                                    </div>
+                                 </td>
+                                 <td>
+                                    <div class="d-inline-group-row d-flex align-items-center">
+                                       <span class="d-inline-block me-3">+</span>
+                                       <input type="text" class="form-control" value="0.0" />
+                                    </div>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Mid Manager</td>
+                                 <td>
+                                    <select class="form-select" aria-label="Default select example">
+                                       <option selected></option>
+                                       <option value="1">One</option>
+                                       <option value="2">Two</option>
+                                       <option value="3">Three</option>
+                                    </select>
+                                 </td>
+                                 <td>
+                                    <div class="form-check tick-checkbox p-0 mx-auto">
+                                       <input class="form-check-input" type="checkbox" value="" id="midManagertick" />
+                                       <label class="form-check-label fw-medium" for="midManagertick"></label>
+                                    </div>
+                                 </td>
+                                 <td>
+                                    <div class="d-inline-group-row d-flex align-items-center">
+                                       <span class="d-inline-block me-3">+</span>
+                                       <input type="text" class="form-control" value="0.0" />
+                                    </div>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Optimizer</td>
+                                 <td>
+                                    <select class="form-select" aria-label="Default select example">
+                                       <option selected></option>
+                                       <option value="1">One</option>
+                                       <option value="2">Two</option>
+                                       <option value="3">Three</option>
+                                    </select>
+                                 </td>
+                                 <td>
+                                    <div class="form-check tick-checkbox p-0 mx-auto">
+                                       <input class="form-check-input" type="checkbox" value="" id="optimizertick" />
+                                       <label class="form-check-label fw-medium" for="optimizertick"></label>
+                                    </div>
+                                 </td>
+                                 <td>
+                                    <div class="d-inline-group-row d-flex align-items-center">
+                                       <span class="d-inline-block me-3">+</span>
+                                       <input type="text" class="form-control" value="0.0" />
+                                    </div>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Trader Manager</td>
+                                 <td>
+                                    <select class="form-select" aria-label="Default select example">
+                                       <option selected></option>
+                                       <option value="1">One</option>
+                                       <option value="2">Two</option>
+                                       <option value="3">Three</option>
+                                    </select>
+                                 </td>
+                                 <td>
+                                    <div class="form-check tick-checkbox p-0 mx-auto">
+                                       <input class="form-check-input" type="checkbox" value="" id="traderManagertick" />
+                                       <label class="form-check-label fw-medium" for="traderManagertick"></label>
+                                    </div>
+                                 </td>
+                                 <td>
+                                    <div class="d-inline-group-row d-flex align-items-center">
+                                       <span class="d-inline-block me-3">+</span>
+                                       <input type="text" class="form-control" value="0.0" />
+                                    </div>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>BD Manager</td>
+                                 <td>
+                                    <select class="form-select" aria-label="Default select example">
+                                       <option selected></option>
+                                       <option value="1">One</option>
+                                       <option value="2">Two</option>
+                                       <option value="3">Three</option>
+                                    </select>
+                                 </td>
+                                 <td>
+                                    <div class="form-check tick-checkbox p-0 mx-auto">
+                                       <input class="form-check-input" type="checkbox" value="" id="bdManagertick" />
+                                       <label class="form-check-label fw-medium" for="bdManagertick"></label>
+                                    </div>
+                                 </td>
+                                 <td>
+                                    <div class="d-inline-group-row d-flex align-items-center">
+                                       <span class="d-inline-block me-3">+</span>
+                                       <input type="text" class="form-control" value="0.0" />
+                                    </div>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Recommend View</td>
+                                 <td>
+                                    <textarea class="form-control" placeholder="Auction" id="recommendFormControlTextarea1"></textarea>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+                  <div class="fieldset-group-row">
+                     <div class="table-responsive">
+                        <table class="table table-borderless align-middle table-left-align mb-0" id="page">
+                           <colgroup>
+                              <col style="width:20%;">
+                              <col style="width:44%;">
+                              <col>
+                           </colgroup>
+                           <tbody>
+                              <tr>
+                                 <td>Ext. Referral</td>
+                                 <td>
+                                    <input type="text" class="form-control" />
+                                 </td>
+                                 <td>
+                                    <div class="d-inline-group-row d-flex align-items-center">
+                                       <span class="d-inline-block me-3">+</span>
+                                       <input type="text" class="form-control" value="0.0" />
+                                    </div>
+                                 </td>
+                              </tr>                              
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div>
+               <div class="custom-modal-dividor"></div>
+               <div class="custom-modal-footer d-grid gap-2 d-md-flex align-items-center justify-content-md-end">                
+                  <button class="btn btn-link me-md-2" type="button" data-bs-dismiss="modal" aria-label="Close">Cancel</button>
+                  <button class="btn btn-default" type="button">Save</button>                
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ======================== MODAL END ========================== -->
+      <!-- ======================== MODAL START ========================== -->
+      <div class="modal fade custom-modal" id="editCondition">
+         <div class="modal-dialog modal-dialog-centered modal-xxl">
+            <div class="modal-content d-flex flex-column">
+               <div class="custom-modal-header d-flex align-items-center justify-content-between">
+                  <h5 class="mb-0 text-capitalize">Edit Condition</h5>
+                  <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close.svg" alt="" />
+                  </button>
+               </div>
+               <div class="custom-modal-body flex-grow-1 w-100 overflow-hidden">
+                  <table class="table table-borderless align-middle table-left-align mb-4">
+                     <colgroup>
+                        <col style="width:15%;">
+                        <col style="width:8%;">
+                        <col> 
+                     </colgroup>
+                     <tbody>
+                        <tr>
+                           <td>Scrap</td>
+                           <td>
+                              <div class="form-check custom-radio d-flex align-items-center justify-content-start position-relative">
+                                 <input class="form-check-input" type="radio" name="scrap" id="scrap1">
+                                 <label class="form-check-label" for="scrap1">No</label>
+                              </div>
+                           </td>
+                           <td colspan="2">
+                              <div class="form-check custom-radio d-flex align-items-center justify-content-start position-relative">
+                                 <input class="form-check-input" type="radio" name="scrap" id="scrap2" checked>
+                                 <label class="form-check-label" for="scrap2">Yes</label>
+                              </div>
+                           </td>
+                        </tr> 
+                     </tbody>
+                  </table>
+                  <div class="full-width-textarea-row d-flex flex-wrap">
+                     <div class="fwtr-label-box pt-2">Condition</div>
+                     <div class="fwtr-input-box flex-grow-1"><textarea class="form-control w-100" id="FormControlTextareaL"></textarea></div>
+                  </div>
+               </div>
+               <div class="custom-modal-dividor"></div>
+               <div class="custom-modal-footer d-grid gap-2 d-md-flex align-items-center justify-content-md-end">                
+                  <button class="btn btn-link me-md-2" type="button" data-bs-dismiss="modal" aria-label="Close">Cancel</button>
+                  <button class="btn btn-default" type="button">Save</button>                
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ======================== MODAL END ========================== -->
+      <!-- ======================== MODAL START ========================== -->
+      <div class="modal fade custom-modal" id="editProductDescription">
+         <div class="modal-dialog modal-dialog-centered modal-xxl">
+            <div class="modal-content d-flex flex-column">
+               <div class="custom-modal-header d-flex align-items-center justify-content-between">
+                  <h5 class="mb-0 text-capitalize">Product Description</h5>
+                  <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close.svg" alt="" />
+                  </button>
+               </div>
+               <div class="custom-modal-body flex-grow-1 w-100 overflow-hidden"> 
+                  <div class="full-width-textarea-row d-flex flex-wrap">
+                     <div class="fwtr-label-box pt-2">Description</div>
+                     <div class="fwtr-input-box flex-grow-1"><textarea class="form-control w-100" id="FormControlTextareaXl">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</textarea></div>
+                  </div>
+               </div>
+               <div class="custom-modal-dividor"></div>
+               <div class="custom-modal-footer d-grid gap-2 d-md-flex align-items-center justify-content-md-end">                
+                  <button class="btn btn-link me-md-2" type="button" data-bs-dismiss="modal" aria-label="Close">Cancel</button>
+                  <button class="btn btn-default" type="button">Save</button>                
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ======================== MODAL END ========================== -->
+      <!-- ======================== MODAL START ========================== -->
+      <div class="modal fade custom-modal" id="editProductLocation">
+         <div class="modal-dialog modal-dialog-centered modal-xxl">
+            <div class="modal-content d-flex flex-column">
+               <div class="custom-modal-header d-flex align-items-center justify-content-between">
+                  <h5 class="mb-0 text-capitalize">Product Location</h5>
+                  <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close.svg" alt="" />
+                  </button>
+               </div>
+               <div class="custom-modal-body flex-grow-1 w-100 overflow-hidden pb-0"> 
+                  <div class="detail-row-container d-flex flex-wrap">
+                     <div class="drc-left w-50">
+                        <a href="#!" class="btn btn-default btn-xs-size btn-auto">Populate From Seller</a>
+                        <table class="table table-borderless align-middle table-left-align">
+                           <colgroup>
+                              <col style="width: 180px;">
+                              <col>                              
+                           </colgroup>
+                           <tbody>
+                              <tr>
+                                 <td>Contact</td>
+                                 <td><input type="text" class="form-control"></td>
+                              </tr>
+                              <tr>
+                                 <td>Company</td>
+                                 <td><input type="text" class="form-control"></td>
+                              </tr>
+                              <tr>
+                                 <td>Phone</td>
+                                 <td><input type="text" class="form-control"></td>
+                              </tr>
+                              <tr>
+                                 <td>Fax</td>
+                                 <td><input type="text" class="form-control"></td>
+                              </tr>
+                              <tr>
+                                 <td>Email</td>
+                                 <td><input type="email" class="form-control"></td>
+                              </tr>
+                              <tr>
+                                 <td>Address</td>
+                                 <td><input type="text" class="form-control"></td>
+                              </tr>
+                              <tr>
+                                 <td>City</td>
+                                 <td><input type="text" class="form-control"></td>
+                              </tr>
+                              <tr>
+                                 <td>Zip</td>
+                                 <td><input type="text" class="form-control"></td>
+                              </tr>
+                              <tr>
+                                 <td>State</td>
+                                 <td>
+                                    <select class="form-select" aria-label="Default select example">
+                                       <option selected=""></option>
+                                       <option value="1">One</option>
+                                       <option value="2">Two</option>
+                                       <option value="3">Three</option>
+                                    </select>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Country</td>
+                                 <td>
+                                    <select class="form-select" aria-label="Default select example">
+                                       <option selected=""></option>
+                                       <option value="1">One</option>
+                                       <option value="2">Two</option>
+                                       <option value="3">Three</option>
+                                    </select>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Post to all seller's listings?</td>
+                                 <td>
+                                    <div class="form-check dark-tick-checkbox">
+                                       <input class="form-check-input" type="checkbox" value="" id="tick">
+                                       <label class="form-check-label" for="tick">
+                                       </label>
+                                     </div>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Loading Costs</td>
+                                 <td>
+                                    <textarea class="form-control" name="" id="textarea-160" placeholder="The seller can load the buyer's truck, it is fittable in half of a trailer load."></textarea>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Post to all seller's listings?</td>
+                                 <td>
+                                    <div class="form-check dark-tick-checkbox">
+                                       <input class="form-check-input" type="checkbox" value="" id="tick2">
+                                       <label class="form-check-label" for="tick2">
+                                       </label>
+                                     </div>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Feature?</td>
+                                 <td>
+                                    <div class="form-check dark-tick-checkbox">
+                                       <input class="form-check-input" type="checkbox" value="" id="tick3" checked>
+                                       <label class="form-check-label" for="tick3">
+                                       </label>
+                                     </div>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <div class="drc-right w-50">
+                        <div class="page-widget-label text-capitalize">Listing Map</div>
+                        <table class="table table-borderless align-middle table-left-align">
+                           <colgroup>
+                              <col style="width: 180px;">
+                              <col>                              
+                           </colgroup>
+                           <tbody>
+                              <tr>
+                                 <td>Generate Coordinates</td>
+                                 <td>
+                                    <div class="d-flex align-items-center">
+                                       <div class="d-item"><a href="#!" class="btn btn-primary btn-xs-size btn-auto">Via Address</a></div>
+                                       <div class="d-item"><a href="#!" class="btn btn-default btn-xs-size btn-auto">Via Zip</a></div>
+                                    </div>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Address</td>
+                                 <td><input type="text" class="form-control"></td>
+                              </tr>
+                              <tr>
+                                 <td>Zip</td>
+                                 <td><input type="text" class="form-control"></td>
+                              </tr>
+                              <tr>
+                                 <td>Longitude</td>
+                                 <td><input type="text" class="form-control"></td>
+                              </tr>
+                              <tr>
+                                 <td>Latitude</td>
+                                 <td><input type="text" class="form-control"></td>
+                              </tr>
+                           </tbody>
+                        </table>
+                        <div class="dividerTable"></div>
+                        <div class="page-widget-label text-capitalize">Storage</div>
+                        <table class="table table-borderless align-middle table-left-align">
+                           <colgroup>
+                              <col style="width: 180px;">
+                              <col>                              
+                           </colgroup>
+                           <tbody>
+                              <tr>
+                                 <td>Storage Costs</td>
+                                 <td><input type="text" class="form-control"></td>
+                              </tr>
+                              <tr>
+                                 <td>Storage Date</td>
+                                 <td><input type="text" class="form-control"></td>
+                              </tr>
+                              <tr>
+                                 <td>Latitude</td>
+                                 <td>
+                                    <textarea class="form-control" name="" id="textarea-160" placeholder="The seller can load the buyer's truck, it is fittable in half of a trailer load."></textarea>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Feature?</td>
+                                 <td>
+                                    <div class="form-check dark-tick-checkbox">
+                                       <input class="form-check-input" type="checkbox" value="" id="tick-1" checked>
+                                       <label class="form-check-label" for="tick-1">
+                                       </label>
+                                     </div>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div>
+               <div class="custom-modal-dividor"></div>
+               <div class="custom-modal-footer d-grid gap-2 d-md-flex align-items-center justify-content-md-end">                
+                  <button class="btn btn-link me-md-2" type="button" data-bs-dismiss="modal" aria-label="Close">Cancel</button>
+                  <button class="btn btn-default" type="button">Save</button>                
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ======================== MODAL END ========================== -->
+      <!-- ======================== MODAL START ========================== -->
+      <div class="modal fade custom-modal" id="editProductLocation2">
+         <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content d-flex flex-column">
+               <div class="custom-modal-header d-flex align-items-center justify-content-between">
+                  <h5 class="mb-0 text-capitalize">Category Preferences</h5>
+                  <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close.svg" alt="" />
+                  </button>
+               </div>
+               <div class="custom-modal-body flex-grow-1 w-100 overflow-hidden"> 
+                  <div class="row-details-row">
+                     <div class="rdr-item d-flex flex-nowrap">
+                        <div class="rdr-label-box align-self-start">Select a Category</div>
+                        <div class="rdr-form-box">
+                           <select class="form-select" aria-label="Default select example">
+                              <option selected="">Category</option>
+                              <option value="1">One</option>
+                              <option value="2">Two</option>
+                              <option value="3">Three</option>
+                           </select>
+                           <p>The category has already been selected for this listing.</p>
+                        </div>
+                     </div>
+                     <div class="rdr-item d-flex flex-nowrap">
+                        <div class="rdr-label-box align-self-start">Push Categories</div>
+                        <div class="rdr-form-box">
+         
+         
+                           <div class="accordion" id="labelFlexaccordion">
+         
+                              <div class="accordion-item">   
+                                <div class="accordion-pannel-header">
+                                    <div class="accordion-pannel-check">
+                                       <div class="form-check dark-tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="labelFlex1">
+                                          <label class="form-check-label" for="labelFlex1">Agriculture and Food (116,187)</label>
+                                       </div>
+                                    </div>
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#labelcollapseOne" aria-expanded="false"></button>
+                                </div>
+                                <div id="labelcollapseOne" class="accordion-collapse collapse" data-bs-parent="#labelFlexaccordion">
+                                  1
+                                </div>
+                              </div>
+                              <div class="accordion-item">
+                                 <div class="accordion-pannel-header">
+                                    <div class="accordion-pannel-check">
+                                       <div class="form-check dark-tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="labelFlex2" checked>
+                                          <label class="form-check-label" for="labelFlex2">Aviation (137,293)</label>
+                                       </div>
+                                    </div>
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#labelcollapseTwo" aria-expanded="true"></button>
+                                </div>
+                                <div id="labelcollapseTwo" class="accordion-collapse collapse show" data-bs-parent="#labelFlexaccordion">
+         
+                                 <div class="insider-collapse-row">
+         
+                                    <div class="accordion accordion-flush" id="accordionFlushExample">
+                                       <div class="accordion-item">
+                                          <div class="accordion-pannel-header">
+                                             <div class="accordion-pannel-check">
+                                                <div class="form-check dark-tick-checkbox">
+                                                   <input class="form-check-input" type="checkbox" value="" id="insidelabelFlex1">
+                                                   <label class="form-check-label" for="insidelabelFlex1">Airbus A300 and A310 ( 5 )</label>
+                                                </div>
+                                             </div>
+                                             <button class="accordion-button" type="button"  data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false"></button>
+                                         </div>
+                                         <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+                                           1
+                                         </div>
+                                       </div>
+                                       <div class="accordion-item">
+                                          <div class="accordion-pannel-header">
+                                             <div class="accordion-pannel-check">
+                                                <div class="form-check dark-tick-checkbox">
+                                                   <input class="form-check-input" type="checkbox" value="" id="insidelabelFlex2">
+                                                   <label class="form-check-label" for="insidelabelFlex2">Airbus A319 (1)</label>
+                                                </div>
+                                             </div>
+                                             <button class="accordion-button" type="button"  data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false"></button>
+                                         </div>
+                                         <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
+                                           2
+                                         </div>
+                                       </div>
+                                       <div class="accordion-item">
+                                          <div class="accordion-pannel-header">
+                                             <div class="accordion-pannel-check">
+                                                <div class="form-check dark-tick-checkbox">
+                                                   <input class="form-check-input" type="checkbox" value="" id="insidelabelFlex3">
+                                                   <label class="form-check-label" for="insidelabelFlex3">Airbus A320 (12)</label>
+                                                </div>
+                                             </div>
+                                             <button class="accordion-button" type="button"  data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false"></button>
+                                         </div>
+                                         <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+                                          3
+                                       </div>
+                                       </div>
+                                       <div class="accordion-item">
+                                          <div class="accordion-pannel-header">
+                                             <div class="accordion-pannel-check">
+                                                <div class="form-check dark-tick-checkbox">
+                                                   <input class="form-check-input" type="checkbox" value="" id="insidelabelFlex4">
+                                                   <label class="form-check-label" for="insidelabelFlex4">Airbus A330 (13)</label>
+                                                </div>
+                                             </div>
+                                             <button class="accordion-button" type="button"  data-bs-toggle="collapse" data-bs-target="#flush-collapseFour" aria-expanded="false"></button>
+                                         </div>
+                                         <div id="flush-collapseFour" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+                                          4
+                                       </div>
+                                       </div>
+         
+                                     </div>
+         
+         
+                                 </div>
+         
+                                </div>
+                              </div>
+                              <div class="accordion-item">
+                                 <div class="accordion-pannel-header">
+                                    <div class="accordion-pannel-check">
+                                       <div class="form-check dark-tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="labelFlex3">
+                                          <label class="form-check-label" for="labelFlex3">Building Materials (245,378)</label>
+                                       </div>
+                                    </div>
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#labelcollapseThree" aria-expanded="false"></button>
+                                </div>
+                                <div id="labelcollapseThree" class="accordion-collapse collapse" data-bs-parent="#labelFlexaccordion">
+                                  3
+                                </div>
+                              </div>
+                              <div class="accordion-item">
+                                 <div class="accordion-pannel-header">
+                                    <div class="accordion-pannel-check">
+                                       <div class="form-check dark-tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="labelFlex4">
+                                          <label class="form-check-label" for="labelFlex4">Chemicals, Minerals, Fertilizers and Plastics (176,475)</label>
+                                       </div>
+                                    </div>
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#labelcollapseFour" aria-expanded="false"></button>
+                                </div>
+                                <div id="labelcollapseFour" class="accordion-collapse collapse" data-bs-parent="#labelFlexaccordion">
+                                  4
+                                </div>
+                              </div>
+                              <div class="accordion-item">
+                                 <div class="accordion-pannel-header">
+                                    <div class="accordion-pannel-check">
+                                       <div class="form-check dark-tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="labelFlex5" checked>
+                                          <label class="form-check-label" for="labelFlex5">Commercial Equipment (338,253)</label>
+                                       </div>
+                                    </div>
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#labelcollapseFive" aria-expanded="false"></button>
+                                </div>
+                                <div id="labelcollapseFive" class="accordion-collapse collapse" data-bs-parent="#labelFlexaccordion">
+                                  5
+                                </div>
+                              </div>
+                              <div class="accordion-item">
+                                 <div class="accordion-pannel-header">
+                                    <div class="accordion-pannel-check">
+                                       <div class="form-check dark-tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="labelFlex6">
+                                          <label class="form-check-label" for="labelFlex6">Computers and Peripherals (160,757)</label>
+                                       </div>
+                                    </div>
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#labelcollapseSix" aria-expanded="false"></button>
+                                </div>
+                                <div id="labelcollapseSix" class="accordion-collapse collapse" data-bs-parent="#labelFlexaccordion">
+                                  6
+                                </div>
+                              </div>
+                              <div class="accordion-item">
+                                 <div class="accordion-pannel-header">
+                                    <div class="accordion-pannel-check">
+                                       <div class="form-check dark-tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="labelFlex7">
+                                          <label class="form-check-label" for="labelFlex7">Consumer Goods (210,480)</label>
+                                       </div>
+                                    </div>
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#labelcollapseSeven" aria-expanded="false"></button>
+                                </div>
+                                <div id="labelcollapseSeven" class="accordion-collapse collapse" data-bs-parent="#labelFlexaccordion">
+                                  7
+                                </div>
+                              </div>
+                              <div class="accordion-item">
+                                 <div class="accordion-pannel-header">
+                                    <div class="accordion-pannel-check">
+                                       <div class="form-check dark-tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="labelFlex8">
+                                          <label class="form-check-label" for="labelFlex8">Paper and Pulp (13,345)</label>
+                                       </div>
+                                    </div>
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#labelcollapseEight" aria-expanded="false"></button>
+                                </div>
+                                <div id="labelcollapseEight" class="accordion-collapse collapse" data-bs-parent="#labelFlexaccordion">
+                                  8
+                                </div>
+                              </div>
+                              <div class="accordion-item">
+                                 <div class="accordion-pannel-header">
+                                    <div class="accordion-pannel-check">
+                                       <div class="form-check dark-tick-checkbox">
+                                          <input class="form-check-input" type="checkbox" value="" id="labelFlex9">
+                                          <label class="form-check-label" for="labelFlex9">Consumer Goods (210,480)</label>
+                                       </div>
+                                    </div>
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#labelcollapseNine" aria-expanded="false"></button>
+                                </div>
+                                <div id="labelcollapseNine" class="accordion-collapse collapse" data-bs-parent="#labelFlexaccordion">
+                                  9
+                                </div>
+                              </div>
+                           </div>
+         
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="custom-modal-dividor"></div>
+               <div class="custom-modal-footer d-grid gap-2 d-md-flex align-items-center justify-content-md-end">                
+                  <button class="btn btn-link me-md-2" type="button" data-bs-dismiss="modal" aria-label="Close">Cancel</button>
+                  <button class="btn btn-default" type="button">Save</button>                
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ======================== MODAL END ========================== -->     
+
+      
+      <script src="include/js/jquery.min.js"></script>
+      <script src="include/js/bootstrap.bundle.min.js"></script>
+      <script src="include/js/main.js"></script> 
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>

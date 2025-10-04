@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>Environmental Inclusion</title>
+      <link rel="icon" type="image/x-icon" href="include/images/fav-icon.svg">
+      <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+   </head>
+   <body>
+      <!-- ============================ Button Group Start ========================= -->
+      <div class="container">
+         <div class="col-md-12">
+            <button class="btn btn-dark-green" data-bs-toggle="modal" data-bs-target="#speciesModal">Edit Categories & Species</button>
+            <button class="btn btn-dark-green" data-bs-toggle="modal" data-bs-target="#organisationModal">Edit Organisation</button>
+            <button class="btn btn-dark-green" data-bs-toggle="modal" data-bs-target="#commentModal">Comment</button>
+            <button class="btn btn-dark-green" data-bs-toggle="modal" data-bs-target="#editRegionsModal">Edit Regions</button>
+            <button class="btn btn-dark-green" data-bs-toggle="modal" data-bs-target="#whoTofollowModal">Who to follow</button>
+            <button class="btn btn-dark-green" data-bs-toggle="modal" data-bs-target="#warModal">War on the Environment</button>
+            <button class="btn btn-dark-green" data-bs-toggle="modal" data-bs-target="#scienceEducationModal">Science and Education</button>
+            <button class="btn btn-dark-green mt-4" data-bs-toggle="modal" data-bs-target="#reportPostModal">Report Post</button>
+            <button class="btn btn-danger mt-4" data-bs-toggle="modal" data-bs-target="#allCommentsModal">All Comments</button>
+         </div>
+      </div>
+      <!-- ============================ Button Group End ========================= -->
+      <!-- ============================ modal Start ========================= -->
+      <div class="modal fade signup-modal font-family-poppins" id="speciesModal">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="signup-modal-parent d-flex flex-wrap">
+                  <div class="signup-modal-box">
+                     <div class="signup-modal-header">
+                        <div class="smh-insider position-relative">
+                           <h4>Major Categories of Species to Follow</h4>
+                           <div class="modal_close-box d-lg-none">
+                              <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                                 <img src="include/images/close-24x24.svg" alt="x close icon">
+                              </div>
+                           </div>
+                        </div>
+                        <p>Select a group of individual species that you want to follow. You will receive a notification if anything is posted on these species pages. You can adjust what you see in your feed below.</p>
+                        <div class="grey-content-box">
+                           <div class="signup-modal-title fw-medium">Narrow List to Major Species Categories</div>
+                           <div class="check-group-list d-flex flex-wrap">
+                              <div class="check-group-item">
+                                 <div class="custom-form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="flexCheck__1">
+                                    <label class="form-check-label" for="flexCheck__1">Amphibians</label>
+                                 </div>
+                              </div>
+                              <div class="check-group-item">
+                                 <div class="custom-form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="flexCheck__2">
+                                    <label class="form-check-label" for="flexCheck__2">Amphibians</label>
+                                 </div>
+                              </div>
+                              <div class="check-group-item">
+                                 <div class="custom-form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="flexCheck__3">
+                                    <label class="form-check-label" for="flexCheck__3">Conifers</label>
+                                 </div>
+                              </div>
+                              <div class="check-group-item">
+                                 <div class="custom-form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="flexCheck__4">
+                                    <label class="form-check-label" for="flexCheck__4">Birds</label>
+                                 </div>
+                              </div>
+                              <div class="check-group-item">
+                                 <div class="custom-form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="flexCheck__5">
+                                    <label class="form-check-label" for="flexCheck__5">Sharks & Rays</label>
+                                 </div>
+                              </div>
+                              <div class="check-group-item">
+                                 <div class="custom-form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="flexCheck__6">
+                                    <label class="form-check-label" for="flexCheck__6">Reef Corals</label>
+                                 </div>
+                              </div>
+                              <div class="check-group-item">
+                                 <div class="custom-form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="flexCheck__7">
+                                    <label class="form-check-label" for="flexCheck__7">Selected Crustaceans</label>
+                                 </div>
+                              </div>
+                              <div class="check-group-item">
+                                 <div class="custom-form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="flexCheck__8">
+                                    <label class="form-check-label" for="flexCheck__8">Reptiles</label>
+                                 </div>
+                              </div>
+                              <div class="check-group-item">
+                                 <div class="custom-form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="flexCheck__9">
+                                    <label class="form-check-label" for="flexCheck__9">Cycads</label>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="signup-modal-body pt-0">
+                        <div class="two-column-row d-flex flex-wrap">
+                           <div class="tc-left">
+                              <div class="signup-modal-title fw-medium">Selected</div>
+                              <div class="tc-btn-box"><a href="#" class="clear__all__btn">Clear All</a></div>
+                              <div class="check-group-list w-full-list">
+                                 <div class="check-group-item">
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="flexCheckA__1">
+                                       <label class="form-check-label" for="flexCheckA__1">American burying beetle</label>
+                                    </div>
+                                 </div>
+                                 <div class="check-group-item">
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="flexCheckA__2">
+                                       <label class="form-check-label" for="flexCheckA__2">Anatolian leopard</label>
+                                    </div>
+                                 </div>
+                                 <div class="check-group-item">
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="flexCheckA__3">
+                                       <label class="form-check-label" for="flexCheckA__3">Andean cat</label>
+                                    </div>
+                                 </div>
+                                 <div class="check-group-item">
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="flexCheckA__4">
+                                       <label class="form-check-label" for="flexCheckA__4">Angelshark</label>
+                                    </div>
+                                 </div>
+                                 <div class="check-group-item">
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="flexCheckA__5">
+                                       <label class="form-check-label" for="flexCheckA__5">Aoudad</label>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="tc-right">
+                              <div class="signup-modal-title fw-medium">Species Under Selected Categories</div>
+                              <div class="modal-serch-box">
+                                 <input type="text" class="modal-search" placeholder="Search">                                        
+                              </div>
+                              <div class="tc-btn-box"><a href="#" class="clear__all__btn">Select All</a></div>
+                              <div class="tc-search-result-row">
+                                 <div class="tc-search-result-label">A</div>
+                                 <div class="tc-search-result">
+                                    <div class="check-group-list w-full-list">
+                                       <div class="check-group-item">
+                                          <div class="custom-form-check">
+                                             <input class="form-check-input" type="checkbox" value="" id="flexCheckB__1">
+                                             <label class="form-check-label" for="flexCheckB__1">
+                                                <div class="cfc-label-title">Acacia gazelle</div>
+                                                <div class="cfc-label-para">Gazella gazella acaciae</div>
+                                             </label>
+                                          </div>
+                                       </div>
+                                       <div class="check-group-item">
+                                          <div class="custom-form-check">
+                                             <input class="form-check-input" type="checkbox" value="" id="flexCheckB__2">
+                                             <label class="form-check-label" for="flexCheckB__2">
+                                                <div class="cfc-label-title">Addax</div>
+                                                <div class="cfc-label-para">Addax nasomaculatus</div>
+                                             </label>
+                                          </div>
+                                       </div>
+                                       <div class="check-group-item">
+                                          <div class="custom-form-check">
+                                             <input class="form-check-input" type="checkbox" value="" id="flexCheckB__3">
+                                             <label class="form-check-label" for="flexCheckB__3">
+                                                <div class="cfc-label-title">Adriatic sturgeon</div>
+                                                <div class="cfc-label-para">Acipenser naccarii</div>
+                                             </label>
+                                          </div>
+                                       </div>
+                                       <div class="check-group-item">
+                                          <div class="custom-form-check">
+                                             <input class="form-check-input" type="checkbox" value="" id="flexCheckB__4">
+                                             <label class="form-check-label" for="flexCheckB__4">
+                                                <div class="cfc-label-title">African forest elephant</div>
+                                                <div class="cfc-label-para">Loxodonta cyclotis</div>
+                                             </label>
+                                          </div>
+                                       </div>
+                                       <div class="check-group-item">
+                                          <div class="custom-form-check">
+                                             <input class="form-check-input" type="checkbox" value="" id="flexCheckB__5">
+                                             <label class="form-check-label" for="flexCheckB__5">
+                                                <div class="cfc-label-title">African manatee</div>
+                                                <div class="cfc-label-para">Trichechus senegalensis</div>
+                                             </label>
+                                          </div>
+                                       </div>
+                                       <div class="check-group-item">
+                                          <div class="custom-form-check">
+                                             <input class="form-check-input" type="checkbox" value="" id="flexCheckB__6">
+                                             <label class="form-check-label" for="flexCheckB__6">
+                                                <div class="cfc-label-title">African savanna elephant</div>
+                                                <div class="cfc-label-para">Loxodonta africana</div>
+                                             </label>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="signup-modal-footer  d-flex align-items-start justify-content-end">
+                        <a href="#" class="btn btn-default btn-md">Save</a>
+                     </div>
+                  </div>
+                  <div class="signup-modal-close-box d-none d-lg-block">
+                     <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                        <img src="include/images/x-close-24x24.svg" alt="x close icon">
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ============================ modal End ========================= -->
+      <!-- ============================ modal Start ========================= -->
+      <div class="modal fade signup-modal font-family-poppins" id="organisationModal">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="signup-modal-parent d-flex flex-wrap">
+                  <div class="signup-modal-box">
+                     <div class="signup-modal-header">
+                        <div class="smh-insider position-relative">
+                           <h4>Organizations, Zoos and Wildlife Reserves to Follow</h4>
+                           <div class="modal_close-box d-lg-none">
+                              <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                                 <img src="include/images/close-24x24.svg" alt="x close icon">
+                              </div>
+                           </div>
+                        </div>
+                        <p>Select a group of Organizations, zoos, and Wildlife Reserves that you want to follow. You will receive a notification if anything is posted on these organizations' pages. You can adjust what you see in your feed below.</p>
+                     </div>
+                     <div class="signup-modal-body pt-0">
+                        <!--========= tab content start ==========-->
+                        <div class="nav nav-tabs step-tabs" id="myTab1">
+                           <div class="nav-item">
+                              <div class="nav-link active" id="tabA-tab" data-bs-toggle="tab" data-bs-target="#tabA-tab-pane" aria-selected="true">Organizations</div>
+                           </div>
+                           <div class="nav-item">
+                              <div class="nav-link" id="tabB-tab" data-bs-toggle="tab" data-bs-target="#tabB-tab-pane" aria-selected="false">Zoos & Wildlife Reserves</div>
+                           </div>
+                        </div>
+                        <div class="tab-content" id="myTabContent">
+                           <div class="tab-pane fade show active" id="tabA-tab-pane">
+                              <div class="two-column-row d-flex flex-wrap">
+                                 <div class="tc-left">
+                                    <div class="signup-modal-title fw-medium">Selected</div>
+                                    <div class="tc-btn-box"><a href="#" class="clear__all__btn">Clear All</a></div>
+                                    <div class="check-group-list w-full-list">
+                                       <div class="check-group-item">
+                                          <div class="custom-form-check">
+                                             <input class="form-check-input" type="checkbox" value="" id="flexChecka__1">
+                                             <label class="form-check-label" for="flexChecka__1">Altyn dala conservation <br> initiative</label>
+                                          </div>
+                                       </div>
+                                       <div class="check-group-item">
+                                          <div class="custom-form-check">
+                                             <input class="form-check-input" type="checkbox" value="" id="flexChecka__2">
+                                             <label class="form-check-label" for="flexChecka__2">Animal concerns research and education society (aCRES)</label>
+                                          </div>
+                                       </div>
+                                       <div class="check-group-item">
+                                          <div class="custom-form-check">
+                                             <input class="form-check-input" type="checkbox" value="" id="flexChecka__3">
+                                             <label class="form-check-label" for="flexChecka__3">Apeddub bizerte</label>
+                                          </div>
+                                       </div>
+                                       <div class="check-group-item">
+                                          <div class="custom-form-check">
+                                             <input class="form-check-input" type="checkbox" value="" id="flexChecka__4">
+                                             <label class="form-check-label" for="flexChecka__4">Apne martinique</label>
+                                          </div>
+                                       </div>
+                                       <div class="check-group-item">
+                                          <div class="custom-form-check">
+                                             <input class="form-check-input" type="checkbox" value="" id="flexChecka__5">
+                                             <label class="form-check-label" for="flexChecka__5">Arcas guatemala</label>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="tc-right">
+                                    <div class="signup-modal-title fw-medium">Unselected</div>
+                                    <div class="modal-serch-box">
+                                       <input type="text" class="modal-search" placeholder="Search">                                        
+                                    </div>
+                                    <div class="tc-btn-box"><a href="#" class="clear__all__btn">Select All</a></div>
+                                    <div class="tc-search-result-row">
+                                       <div class="tc-search-result-label">A</div>
+                                       <div class="tc-search-result">
+                                          <div class="check-group-list w-full-list">
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="flexCheckb__1">
+                                                   <label class="form-check-label" for="flexCheckb__1">African marine mammal conservation organisation</label>
+                                                </div>
+                                             </div>
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="flexCheckb__2">
+                                                   <label class="form-check-label" for="flexCheckb__2">African parks</label>
+                                                </div>
+                                             </div>
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="flexCheckb__3">
+                                                   <label class="form-check-label" for="flexCheckb__3">African wildlife foundation (aWF)</label>
+                                                </div>
+                                             </div>
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="flexCheckb__4">
+                                                   <label class="form-check-label" for="flexCheckb__4">Ailerons</label>
+                                                </div>
+                                             </div>
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="flexCheckb__5">
+                                                   <label class="form-check-label" for="flexCheckb__5">Alabama gulf coast zoo</label>
+                                                </div>
+                                             </div>
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="flexCheckb__6">
+                                                   <label class="form-check-label" for="flexCheckb__6">Alabama rivers alliance</label>
+                                                </div>
+                                             </div>
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="flexCheckb__7">
+                                                   <label class="form-check-label" for="flexCheckb__7">Alaska sealife center</label>
+                                                </div>
+                                             </div>
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="flexCheckb__8">
+                                                   <label class="form-check-label" for="flexCheckb__8">Alaska whale foundation</label>
+                                                </div>
+                                             </div>
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="flexCheckb_9">
+                                                   <label class="form-check-label" for="flexCheckb_9">Albanian society for the protection of birds and mammals (aSPBM)</label>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="tab-pane fade" id="tabB-tab-pane">
+                              <div class="two-column-row d-flex flex-wrap">
+                                 <div class="tc-left">
+                                    <div class="signup-modal-title fw-medium">Selected</div>
+                                    <div class="tc-btn-box"><a href="#" class="clear__all__btn">Clear All</a></div>
+                                    <div class="check-group-list w-full-list">
+                                       <div class="check-group-item">
+                                          <div class="custom-form-check">
+                                             <input class="form-check-input" type="checkbox" value="" id="tabBflexChecka__1">
+                                             <label class="form-check-label" for="tabBflexChecka__1">Altyn dala conservation <br> initiative</label>
+                                          </div>
+                                       </div>
+                                       <div class="check-group-item">
+                                          <div class="custom-form-check">
+                                             <input class="form-check-input" type="checkbox" value="" id="tabBflexChecka__2">
+                                             <label class="form-check-label" for="tabBflexChecka__2">Animal concerns research and education society (aCRES)</label>
+                                          </div>
+                                       </div>
+                                       <div class="check-group-item">
+                                          <div class="custom-form-check">
+                                             <input class="form-check-input" type="checkbox" value="" id="tabBflexChecka__3">
+                                             <label class="form-check-label" for="tabBflexChecka__3">Apeddub bizerte</label>
+                                          </div>
+                                       </div>
+                                       <div class="check-group-item">
+                                          <div class="custom-form-check">
+                                             <input class="form-check-input" type="checkbox" value="" id="tabBflexChecka__4">
+                                             <label class="form-check-label" for="tabBflexChecka__4">Apne martinique</label>
+                                          </div>
+                                       </div>
+                                       <div class="check-group-item">
+                                          <div class="custom-form-check">
+                                             <input class="form-check-input" type="checkbox" value="" id="tabBflexChecka__5">
+                                             <label class="form-check-label" for="tabBflexChecka__5">Arcas guatemala</label>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="tc-right">
+                                    <div class="signup-modal-title fw-medium">Unselected</div>
+                                    <div class="modal-serch-box">
+                                       <input type="text" class="modal-search" placeholder="Search">                                        
+                                    </div>
+                                    <div class="tc-btn-box"><a href="#" class="clear__all__btn">Select All</a></div>
+                                    <div class="tc-search-result-row">
+                                       <div class="tc-search-result-label">A</div>
+                                       <div class="tc-search-result">
+                                          <div class="check-group-list w-full-list">
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="tabBflexCheckb__1">
+                                                   <label class="form-check-label" for="tabBflexCheckb__1">African marine mammal conservation organisation</label>
+                                                </div>
+                                             </div>
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="tabBflexCheckb__2">
+                                                   <label class="form-check-label" for="tabBflexCheckb__2">African parks</label>
+                                                </div>
+                                             </div>
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="tabBflexCheckb__3">
+                                                   <label class="form-check-label" for="tabBflexCheckb__3">African wildlife foundation (aWF)</label>
+                                                </div>
+                                             </div>
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="tabBflexCheckb__4">
+                                                   <label class="form-check-label" for="tabBflexCheckb__4">Ailerons</label>
+                                                </div>
+                                             </div>
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="tabBflexCheckb__5">
+                                                   <label class="form-check-label" for="tabBflexCheckb__5">Alabama gulf coast zoo</label>
+                                                </div>
+                                             </div>
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="tabBflexCheckb__6">
+                                                   <label class="form-check-label" for="tabBflexCheckb__6">Alabama rivers alliance</label>
+                                                </div>
+                                             </div>
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="tabBflexCheckb__7">
+                                                   <label class="form-check-label" for="tabBflexCheckb__7">Alaska sealife center</label>
+                                                </div>
+                                             </div>
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="tabBflexCheckb__8">
+                                                   <label class="form-check-label" for="tabBflexCheckb__8">Alaska whale foundation</label>
+                                                </div>
+                                             </div>
+                                             <div class="check-group-item">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="tabBflexCheckb_9">
+                                                   <label class="form-check-label" for="tabBflexCheckb_9">Albanian society for the protection of birds and mammals (aSPBM)</label>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <!--========= tab content end ==========-->                        
+                     </div>
+                     <div class="signup-modal-footer d-flex align-items-start justify-content-end">
+                        <a href="#" class="btn btn-default btn-md">Save</a>
+                     </div>
+                  </div>
+                  <div class="signup-modal-close-box d-none d-lg-block">
+                     <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                        <img src="include/images/x-close-24x24.svg" alt="x close icon">
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ============================ modal End ========================= -->
+      <!-- ============================ modal Start ========================= -->
+      <div class="modal fade signup-modal font-family-poppins" id="commentModal">
+         <div class="modal-dialog modal-dialog-centered xs-modal">
+            <div class="modal-content">
+               <div class="signup-modal-parent d-flex flex-wrap">
+                  <div class="signup-modal-box">
+                     <div class="signup-modal-header d-lg-none">
+                        <div class="smh-insider position-relative">
+                           <div class="modal_close-box d-lg-none">
+                              <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                                 <img src="include/images/close-24x24.svg" alt="x close icon">
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="widget d-flex flex-wrap">
+                        <div class="widget-icon">
+                           <div class="w-icon d-flex align-items-center justify-content-center overflow-hidden">
+                              <img src="include/images/feed-Icon.svg" alt="feed icon">
+                           </div>
+                        </div>
+                        <div class="widget-content">
+                           <div class="widget-text-holder">
+                              <div class="w-heading-block position-relative">
+                                 <div class="w-heading-box d-flex align-items-center flex-wrap">
+                                    <div class="w-label-box fw-semibold">Environmental Inclusion</div>
+                                    <span class="w-dot-box"></span>
+                                    <div class="w-time-box d-flex align-items-center"><span class="w-time-count">5</span> min</div>
+                                 </div>
+                              </div>
+                              <div class="w-text-box">
+                                 <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.</p>
+                              </div>
+                              <div class="w-image-holder">
+                                 <img src="include/images/modal-0-img.jpg" alt="w image">
+                                 <button type="button" class="holder-button-box">
+                                 <img src="include/images/w-volume-2.svg" alt="w volumne">
+                                 </button>
+                              </div>
+                              <div class="w-iconlist d-flex flex-wrap align-items-center justify-content-between">
+                                 <div class="w-iconlist-item">
+                                    <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                       <div class="w-iconl-box"><img src="include/images/w-icon-1.svg" alt="w icon 1"></div>
+                                    </div>
+                                 </div>
+                                 <div class="w-iconlist-item">
+                                    <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                       <div class="w-iconl-box"><img src="include/images/w-icon-2.svg" alt="w icon 2"></div>
+                                       <div class="w-textl-box">3</div>
+                                    </div>
+                                 </div>
+                                 <div class="w-iconlist-item">
+                                    <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                       <div class="w-iconl-box"><img src="include/images/w-icon-3.svg" alt="w icon 3"></div>
+                                       <div class="w-textl-box">16</div>
+                                    </div>
+                                 </div>
+                                 <div class="w-iconlist-item">
+                                    <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                       <div class="w-iconl-box"><img src="include/images/w-icon-4.svg" alt="w icon 4"></div>
+                                       <div class="w-textl-box">3</div>
+                                    </div>
+                                 </div>
+                                 <div class="w-iconlist-item">
+                                    <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                       <div class="w-iconl-box"><img src="include/images/w-icon-5.svg" alt="w icon 5"></div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="modal-widet-row">
+                        <div class="widget d-flex flex-wrap">
+                           <div class="widget-icon">
+                              <div class="w-icon d-flex align-items-center justify-content-center overflow-hidden">
+                                 <img src="include/images/feed-Icon.svg" alt="feed icon">
+                              </div>
+                           </div>
+                           <div class="widget-content">
+                              <div class="w-content-upper">
+                                 <div class="w-textarea-block">    
+                                    <textarea class="w-textarea" placeholder="Type Your Comment"></textarea>
+                                 </div>
+                              </div>
+                              <div class="w-content-lower d-flex flex-wrap align-items-center justify-content-between">
+                                 <div class="w-button-holder d-flex flex-wrap align-items-center">
+                                    <div class="w-button">
+                                       <button type="button" class="w-button-box d-flex align-items-center justify-content-center">
+                                       <img src="include/images/button-img-1.svg" alt="image gallery">
+                                       </button>
+                                    </div>
+                                    <div class="w-button">
+                                       <button type="button" class="w-button-box d-flex align-items-center justify-content-center">
+                                       <img src="include/images/button-img-2.svg" alt="image video">
+                                       </button>
+                                    </div>
+                                    <div class="w-button">
+                                       <button type="button" class="w-button-box d-flex align-items-center justify-content-center">
+                                       <img src="include/images/button-img-3.svg" alt="image smile">
+                                       </button>
+                                    </div>
+                                 </div>
+                                 <div class="w-btn-row"><a href="#" class="btn btn-default btn-sm">Comment</a></div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="signup-modal-close-box d-none d-lg-block">
+                     <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                        <img src="include/images/x-close-24x24.svg" alt="x close icon">
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ============================ modal End ========================= -->
+      <!-- ============================ modal Start ========================= -->
+      <div class="modal fade signup-modal font-family-poppins" id="editRegionsModal">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="signup-modal-parent d-flex flex-wrap">
+                  <div class="signup-modal-box">
+                     <div class="signup-modal-header">
+                        <div class="smh-insider position-relative">
+                           <h4>Regions to Follow</h4>
+                           <div class="modal_close-box d-lg-none">
+                              <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                                 <img src="include/images/close-24x24.svg" alt="x close icon">
+                              </div>
+                           </div>
+                        </div>
+                        <p>Select a group of regions that you want to follow. You will receive a notification if anything is posted on these regional pages. You can adjust what you see in your feed below.</p>
+                     </div>
+                     <div class="signup-modal-body pt-0">
+                        <div class="two-column-row d-flex flex-wrap">
+                           <div class="tc-left">
+                              <div class="signup-modal-title fw-medium">Selected</div>
+                              <div class="tc-btn-box"><a href="#" class="clear__all__btn">Clear All</a></div>
+                              <div class="check-group-list w-full-list">
+                                 <div class="check-group-item">
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="tabAflexCheckA__1" checked="">
+                                       <label class="form-check-label" for="tabAflexCheckA__1">Asia-Pacific</label>
+                                    </div>
+                                 </div>
+                                 <div class="check-group-item">
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="tabAflexCheckA__2" checked="">
+                                       <label class="form-check-label" for="tabAflexCheckA__2">Middle East</label>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="tc-right">
+                              <div class="signup-modal-title fw-medium">Unselected</div>
+                              <div class="tc-right-inside">
+                                 <div class="modal-serch-box position-relative">
+                                    <input type="text" class="modal-search" placeholder="Search">   
+                                    <button type="button" class="modal-search-close-icon"><img src="include/images/search-close-18x18.svg" alt="alt close"></button>                                     
+                                 </div>
+                                 <div class="tc-btn-box"><a href="#" class="clear__all__btn">Select All</a></div>
+                                 <div class="tc-search-result-row">
+                                    <div class="accordion accordion-flush custom-accordion-flush" id="accordionFlushParent">
+                                       <div class="accordion-item">
+                                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse-childOne" aria-expanded="false">
+                                             <div class="custom-form-check">
+                                                <input class="form-check-input" type="checkbox" value="" id="collapseCheckA__1">
+                                                <label class="form-check-label" for="collapseCheckA__1">United States</label>
+                                             </div>
+                                          </button>
+                                          <div id="flush-collapse-childOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushParent" style="">
+                                             <div class="accordion-body">
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="collapseInsideCheckA__1">
+                                                   <label class="form-check-label" for="collapseInsideCheckA__1">Virginia</label>
+                                                </div>
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="collapseInsideCheckA__2">
+                                                   <label class="form-check-label" for="collapseInsideCheckA__2">Alaska</label>
+                                                </div>
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="collapseInsideCheckA__3">
+                                                   <label class="form-check-label" for="collapseInsideCheckA__3">Arizona</label>
+                                                </div>
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="collapseInsideCheckA__4">
+                                                   <label class="form-check-label" for="collapseInsideCheckA__4">Arkansas</label>
+                                                </div>
+                                                <div class="custom-form-check">
+                                                   <input class="form-check-input" type="checkbox" value="" id="collapseInsideCheckA__5">
+                                                   <label class="form-check-label" for="collapseInsideCheckA__5">California</label>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                       <div class="accordion-item">
+                                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse-childTwo" aria-expanded="false" aria-controls="flush-collapse-childTwo">
+                                             <div class="custom-form-check">
+                                                <input class="form-check-input" type="checkbox" value="" id="collapseCheckB__1">
+                                                <label class="form-check-label" for="collapseCheckB__1">Americas</label>
+                                             </div>
+                                          </button>
+                                          <div id="flush-collapse-childTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushParent">
+                                             <div class="accordion-body">
+                                                2
+                                             </div>
+                                          </div>
+                                       </div>
+                                       <div class="accordion-item">
+                                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse-childThree" aria-expanded="false" aria-controls="flush-collapse-childThree">
+                                             <div class="custom-form-check">
+                                                <input class="form-check-input" type="checkbox" value="" id="collapseCheckC__1">
+                                                <label class="form-check-label" for="collapseCheckC__1">Asia-Pacific</label>
+                                             </div>
+                                          </button>
+                                          <div id="flush-collapse-childThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushParent">
+                                             <div class="accordion-body">3.</div>
+                                          </div>
+                                       </div>
+                                       <div class="accordion-item">
+                                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse-childFour" aria-expanded="false" aria-controls="flush-collapse-childFour">
+                                             <div class="custom-form-check">
+                                                <input class="form-check-input" type="checkbox" value="" id="collapseCheckD__1">
+                                                <label class="form-check-label" for="collapseCheckD__1">Europe</label>
+                                             </div>
+                                          </button>
+                                          <div id="flush-collapse-childFour" class="accordion-collapse collapse" data-bs-parent="#accordionFlushParent">
+                                             <div class="accordion-body">3.</div>
+                                          </div>
+                                       </div>
+                                       <div class="accordion-item">
+                                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse-childFive" aria-expanded="false" aria-controls="flush-collapse-childFive">
+                                             <div class="custom-form-check">
+                                                <input class="form-check-input" type="checkbox" value="" id="collapseCheckF__1">
+                                                <label class="form-check-label" for="collapseCheckF__1">Middle East</label>
+                                             </div>
+                                          </button>
+                                          <div id="flush-collapse-childFive" class="accordion-collapse collapse" data-bs-parent="#accordionFlushParent">
+                                             <div class="accordion-body">3.</div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="signup-modal-footer d-flex align-items-start justify-content-end">
+                        <a href="#" class="btn btn-default btn-md">Save</a>
+                     </div>
+                  </div>
+                  <div class="signup-modal-close-box d-none d-lg-block">
+                     <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                        <img src="include/images/x-close-24x24.svg" alt="x close icon">
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ============================ modal  End ========================= -->
+      <!-- ============================ modal  Start ========================= -->
+      <div class="modal fade signup-modal font-family-poppins" id="whoTofollowModal">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="signup-modal-parent d-flex flex-wrap">
+                  <div class="signup-modal-box">
+                     <div class="signup-modal-header">
+                        <div class="smh-insider position-relative">
+                           <h4>Biologists and Friends to Follow</h4>
+                           <div class="modal_close-box d-lg-none">
+                              <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                                 <img src="include/images/close-24x24.svg" alt="x close icon">
+                              </div>
+                           </div>
+                        </div>
+                        <p>We would like to recognize scientists and biologists who have dedicated their lives to helping endangered species. Their effort is often the last line of defense, keeping these precious animals from becoming extinct. They have brought awareness to the problem and personally battle the threats that face these animals every day. Following and supporting their programs can really make a difference.</p>
+                     </div>
+                     <div class="signup-modal-body pt-0">
+                        <!--========= tab content start ==========-->
+                        <div class="nav nav-tabs step-tabs" id="myTab" role="tablist">
+                           <div class="nav-item" role="presentation">
+                              <div class="nav-link active" id="tabA" data-bs-toggle="tab" data-bs-target="#tabA-pane"  aria-selected="true">Biologists</div>
+                           </div>
+                           <div class="nav-item" role="presentation">
+                              <div class="nav-link" id="tabB" data-bs-toggle="tab" data-bs-target="#tabB-pane" aria-selected="false">Friends</div>
+                           </div>
+                        </div>
+                        <div class="tab-content" id="myTabContent">
+                           <div class="tab-pane fade show active" id="tabA-pane">
+                              <form class="rf-form-row-group">
+                                 <div class="two-column-row d-flex flex-wrap">
+                                    <div class="tc-left">
+                                       <div class="signup-modal-title fw-medium">Following</div>
+                                       <div class="tc-btn-box"><a href="#" class="clear__all__btn">Unfollow All</a></div>
+                                       <div class="check-group-list w-full-list friends-check-list">
+                                          <div class="check-group-item">
+                                             <div class="custom-form-check">
+                                                <input class="form-check-input" type="checkbox" value="" id="tabflexCheckA__1" checked>
+                                                <label class="form-check-label" for="tabflexCheckA__1">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-1.jpg" alt="frand img 01"></div>
+                                                      <div class="friends-text-box">Gaylord Nelson</div>
+                                                   </div>
+                                                </label>
+                                             </div>
+                                          </div>
+                                          <div class="check-group-item">
+                                             <div class="custom-form-check">
+                                                <input class="form-check-input" type="checkbox" value="" id="tabflexCheckA__2" checked>
+                                                <label class="form-check-label" for="tabflexCheckA__2">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-2.jpg" alt="frand img 02"></div>
+                                                      <div class="friends-text-box">Tiana Ekstrom</div>
+                                                   </div>
+                                                </label>
+                                             </div>
+                                          </div>
+                                          <div class="check-group-item">
+                                             <div class="custom-form-check">
+                                                <input class="form-check-input" type="checkbox" value="" id="tabflexCheckA__3" checked>
+                                                <label class="form-check-label" for="tabflexCheckA__3">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-3.jpg" alt="frand img 03"></div>
+                                                      <div class="friends-text-box">Kaiya Rosser</div>
+                                                   </div>
+                                                </label>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="tc-right">
+                                       <div class="signup-modal-title fw-medium">Who to Follow</div>
+                                       <div class="tc-right-inside">
+                                          <div class="modal-serch-box position-relative">
+                                             <input type="text" class="modal-search" placeholder="Search">   
+                                             <button type="button" class="modal-search-close-icon"><img src="include/images/search-close-18x18.svg" alt="alt close"></button>                                     
+                                          </div>
+                                          <div class="tc-btn-box"><a href="#" class="clear__all__btn">Follow All</a></div>
+                                          <div class="tc-search-result-row hide-scrollbar">
+                                             <div class="tc-search-result">
+                                                <div class="tc-friends-row d-flex flex-wrap align-items-center justify-content-between">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-1.jpg" alt="frand img 03"></div>
+                                                      <div class="friends-text-box">Gaylord Nelson</div>
+                                                   </div>
+                                                   <div class="tc-friends-btn"><a href="#" class="btn btn-default btn-block">Follow</a></div>
+                                                </div>
+                                                <div class="tc-friends-row d-flex flex-wrap align-items-center justify-content-between">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-1.jpg" alt="frand img 03"></div>
+                                                      <div class="friends-text-box">Maren Westervelt</div>
+                                                   </div>
+                                                   <div class="tc-friends-btn"><a href="#" class="btn btn-default btn-block">Follow</a></div>
+                                                </div>
+                                                <div class="tc-friends-row d-flex flex-wrap align-items-center justify-content-between">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-2.jpg" alt="frand img 03"></div>
+                                                      <div class="friends-text-box">Tiana Ekstrom Bothman</div>
+                                                   </div>
+                                                   <div class="tc-friends-btn"><a href="#" class="btn btn-default btn-block">Follow</a></div>
+                                                </div>
+                                                <div class="tc-friends-row d-flex flex-wrap align-items-center justify-content-between">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-3.jpg" alt="frand img 03"></div>
+                                                      <div class="friends-text-box">Kaiya Rosser</div>
+                                                   </div>
+                                                   <div class="tc-friends-btn"><a href="#" class="btn btn-default btn-block">Follow</a></div>
+                                                </div>
+                                                <div class="tc-friends-row d-flex flex-wrap align-items-center justify-content-between">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-1.jpg" alt="frand img 03"></div>
+                                                      <div class="friends-text-box">Skylar Gouse</div>
+                                                   </div>
+                                                   <div class="tc-friends-btn"><a href="#" class="btn btn-default btn-block">Follow</a></div>
+                                                </div>
+                                                <div class="tc-friends-row d-flex flex-wrap align-items-center justify-content-between">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-1.jpg" alt="frand img 03"></div>
+                                                      <div class="friends-text-box">Tiana Press</div>
+                                                   </div>
+                                                   <div class="tc-friends-btn"><a href="#" class="btn btn-default btn-block">Follow</a></div>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </form>
+                           </div>
+                           <div class="tab-pane fade" id="tabB-pane">
+                              <form class="rf-form-row-group">
+                                 <div class="two-column-row d-flex flex-wrap">
+                                    <div class="tc-left">
+                                       <div class="signup-modal-title fw-medium">Following</div>
+                                       <div class="tc-btn-box"><a href="#" class="clear__all__btn">Unfollow All</a></div>
+                                       <div class="check-group-list w-full-list friends-check-list">
+                                          <div class="check-group-item">
+                                             <div class="custom-form-check">
+                                                <input class="form-check-input" type="checkbox" value="" id="tab2flexCheckA__1" checked>
+                                                <label class="form-check-label" for="tab2flexCheckA__1">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-1.jpg" alt="frand img 01"></div>
+                                                      <div class="friends-text-box">Gaylord Nelson</div>
+                                                   </div>
+                                                </label>
+                                             </div>
+                                          </div>
+                                          <div class="check-group-item">
+                                             <div class="custom-form-check">
+                                                <input class="form-check-input" type="checkbox" value="" id="tab2flexCheckA__2" checked>
+                                                <label class="form-check-label" for="tab2flexCheckA__2">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-2.jpg" alt="frand img 02"></div>
+                                                      <div class="friends-text-box">Tiana Ekstrom</div>
+                                                   </div>
+                                                </label>
+                                             </div>
+                                          </div>
+                                          <div class="check-group-item">
+                                             <div class="custom-form-check">
+                                                <input class="form-check-input" type="checkbox" value="" id="tab2flexCheckA__3" checked>
+                                                <label class="form-check-label" for="tab2flexCheckA__3">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-3.jpg" alt="frand img 03"></div>
+                                                      <div class="friends-text-box">Kaiya Rosser</div>
+                                                   </div>
+                                                </label>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="tc-right">
+                                       <div class="signup-modal-title fw-medium">Who to Follow</div>
+                                       <div class="tc-right-inside">
+                                          <div class="modal-serch-box position-relative">
+                                             <input type="text" class="modal-search" placeholder="Search">   
+                                             <button type="button" class="modal-search-close-icon"><img src="include/images/search-close-18x18.svg" alt="alt close"></button>                                     
+                                          </div>
+                                          <div class="tc-btn-box"><a href="#" class="clear__all__btn">Follow All</a></div>
+                                          <div class="tc-search-result-row hide-scrollbar">
+                                             <div class="tc-search-result">
+                                                <div class="tc-friends-row d-flex flex-wrap align-items-center justify-content-between">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-1.jpg" alt="frand img 03"></div>
+                                                      <div class="friends-text-box">Gaylord Nelson</div>
+                                                   </div>
+                                                   <div class="tc-friends-btn"><a href="#" class="btn btn-default btn-block">Follow</a></div>
+                                                </div>
+                                                <div class="tc-friends-row d-flex flex-wrap align-items-center justify-content-between">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-1.jpg" alt="frand img 03"></div>
+                                                      <div class="friends-text-box">Maren Westervelt</div>
+                                                   </div>
+                                                   <div class="tc-friends-btn"><a href="#" class="btn btn-default btn-block">Follow</a></div>
+                                                </div>
+                                                <div class="tc-friends-row d-flex flex-wrap align-items-center justify-content-between">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-2.jpg" alt="frand img 03"></div>
+                                                      <div class="friends-text-box">Tiana Ekstrom Bothman</div>
+                                                   </div>
+                                                   <div class="tc-friends-btn"><a href="#" class="btn btn-default btn-block">Follow</a></div>
+                                                </div>
+                                                <div class="tc-friends-row d-flex flex-wrap align-items-center justify-content-between">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-3.jpg" alt="frand img 03"></div>
+                                                      <div class="friends-text-box">Kaiya Rosser</div>
+                                                   </div>
+                                                   <div class="tc-friends-btn"><a href="#" class="btn btn-default btn-block">Follow</a></div>
+                                                </div>
+                                                <div class="tc-friends-row d-flex flex-wrap align-items-center justify-content-between">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-1.jpg" alt="frand img 03"></div>
+                                                      <div class="friends-text-box">Skylar Gouse</div>
+                                                   </div>
+                                                   <div class="tc-friends-btn"><a href="#" class="btn btn-default btn-block">Follow</a></div>
+                                                </div>
+                                                <div class="tc-friends-row d-flex flex-wrap align-items-center justify-content-between">
+                                                   <div class="friends-list d-flex flex-wrap align-items-center">
+                                                      <div class="friends-img-box"><img src="include/images/frand-img-1.jpg" alt="frand img 03"></div>
+                                                      <div class="friends-text-box">Tiana Press</div>
+                                                   </div>
+                                                   <div class="tc-friends-btn"><a href="#" class="btn btn-default btn-block">Follow</a></div>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </form>
+                           </div>
+                        </div>
+                        <!--========= tab content end ==========-->                        
+                     </div>
+                     <div class="signup-modal-footer d-flex align-items-start justify-content-end">
+                        <a href="#" class="btn btn-default btn-md">Save</a>
+                     </div>
+                  </div>
+                  <div class="signup-modal-close-box d-none d-lg-block">
+                     <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                        <img src="include/images/x-close-24x24.svg" alt="x close icon">
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ============================ modal End ========================= -->
+      <!-- ============================ modal Start ========================= -->
+      <div class="modal fade signup-modal font-family-poppins" id="warModal">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="signup-modal-parent d-flex flex-wrap">
+                  <div class="signup-modal-box">
+                     <div class="signup-modal-header">
+                        <div class="smh-insider position-relative">
+                           <h4>War on the environment</h4>
+                           <div class="modal_close-box d-lg-none">
+                              <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                                 <img src="include/images/close-24x24.svg" alt="x close icon">
+                              </div>
+                           </div>
+                        </div>
+                        <p>Text</p>
+                     </div>
+                     <div class="signup-modal-body pt-0">
+                        <!--========= tab content start ==========-->
+                        <div class="two-column-row d-flex flex-wrap">
+                           <div class="tc-left">
+                              <div class="signup-modal-title fw-medium">Selected</div>
+                              <div class="tc-btn-box"><a href="#" class="clear__all__btn">Clear All</a></div>
+                              <div class="check-group-list w-full-list">
+                                 <div class="check-group-item">
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="tflexCheckA__1" checked>
+                                       <label class="form-check-label" for="tflexCheckA__1">Topic 1</label>
+                                    </div>
+                                 </div>
+                                 <div class="check-group-item">
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="tflexCheckA__2" checked>
+                                       <label class="form-check-label" for="tflexCheckA__2">Topic 2</label>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="tc-right">
+                              <div class="signup-modal-title fw-medium">Unselected</div>
+                              <div class="tc-right-inside">
+                                 <div class="modal-serch-box position-relative">
+                                    <input type="text" class="modal-search" placeholder="Search">   
+                                    <button type="button" class="modal-search-close-icon"><img src="include/images/search-close-18x18.svg" alt="alt close"></button>                                     
+                                 </div>
+                                 <div class="tc-btn-box"><a href="#" class="clear__all__btn">Select All</a></div>
+                                 <div class="tc-search-result-row hide-scrollbar">
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="tcollapseCheckA__1">
+                                       <label class="form-check-label" for="tcollapseCheckA__1">Topic 3</label>
+                                    </div>
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="collapseCheckA__2">
+                                       <label class="form-check-label" for="collapseCheckA__2">Topic 4</label>
+                                    </div>
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="collapseCheckA__3">
+                                       <label class="form-check-label" for="collapseCheckA__3">Topic 5</label>
+                                    </div>
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="collapseCheckA__4">
+                                       <label class="form-check-label" for="collapseCheckA__4">Topic 6</label>
+                                    </div>
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="collapseCheckA__5">
+                                       <label class="form-check-label" for="collapseCheckA__5">Topic 7</label>
+                                    </div>
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="collapseCheckA__6">
+                                       <label class="form-check-label" for="collapseCheckA__6">Topic 8</label>
+                                    </div>
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="collapseCheckA__7">
+                                       <label class="form-check-label" for="collapseCheckA__7">Topic 9</label>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <!--========= tab content end ==========-->                        
+                     </div>
+                     <div class="signup-modal-footer d-flex align-items-start justify-content-end">
+                        <a href="#" class="btn btn-default btn-md">Save</a>
+                     </div>
+                  </div>
+                  <div class="signup-modal-close-box d-none d-lg-block">
+                     <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                        <img src="include/images/x-close-24x24.svg" alt="x close icon">
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ============================ modal End ========================= -->
+      <!-- ============================ modal Start ========================= -->
+      <div class="modal fade signup-modal font-family-poppins" id="scienceEducationModal">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="signup-modal-parent d-flex flex-wrap">
+                  <div class="signup-modal-box">
+                     <div class="signup-modal-header">
+                        <div class="smh-insider position-relative">
+                           <h4>War on the environment</h4>
+                           <div class="modal_close-box d-lg-none">
+                              <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                                 <img src="include/images/close-24x24.svg" alt="x close icon">
+                              </div>
+                           </div>
+                        </div>
+                        <p>Text</p>
+                     </div>
+                     <div class="signup-modal-body pt-0">
+                        <!--========= tab content start ==========-->
+                        <div class="two-column-row d-flex flex-wrap">
+                           <div class="tc-left">
+                              <div class="signup-modal-title fw-medium">Selected</div>
+                              <div class="tc-btn-box"><a href="#" class="clear__all__btn">Clear All</a></div>
+                              <div class="check-group-list w-full-list">
+                                 <div class="check-group-item">
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="wflexCheckA__1" checked>
+                                       <label class="form-check-label" for="wflexCheckA__1">Topic 1</label>
+                                    </div>
+                                 </div>
+                                 <div class="check-group-item">
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="wflexCheckA__2" checked>
+                                       <label class="form-check-label" for="wflexCheckA__2">Topic 2</label>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="tc-right">
+                              <div class="signup-modal-title fw-medium">Unselected</div>
+                              <div class="tc-right-inside">
+                                 <div class="modal-serch-box position-relative">
+                                    <input type="text" class="modal-search" placeholder="Search">   
+                                    <button type="button" class="modal-search-close-icon"><img src="include/images/search-close-18x18.svg" alt="alt close"></button>                                     
+                                 </div>
+                                 <div class="tc-btn-box"><a href="#" class="clear__all__btn">Select All</a></div>
+                                 <div class="tc-search-result-row hide-scrollbar">
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="wcollapseCheckA__1">
+                                       <label class="form-check-label" for="wcollapseCheckA__1">Topic 3</label>
+                                    </div>
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="wcollapseCheckA__2">
+                                       <label class="form-check-label" for="wcollapseCheckA__2">Topic 4</label>
+                                    </div>
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="wcollapseCheckA__3">
+                                       <label class="form-check-label" for="wcollapseCheckA__3">Topic 5</label>
+                                    </div>
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="wcollapseCheckA__4">
+                                       <label class="form-check-label" for="wcollapseCheckA__4">Topic 6</label>
+                                    </div>
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="wcollapseCheckA__5">
+                                       <label class="form-check-label" for="wcollapseCheckA__5">Topic 7</label>
+                                    </div>
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="wcollapseCheckA__6">
+                                       <label class="form-check-label" for="wcollapseCheckA__6">Topic 8</label>
+                                    </div>
+                                    <div class="custom-form-check">
+                                       <input class="form-check-input" type="checkbox" value="" id="wcollapseCheckA__7">
+                                       <label class="form-check-label" for="wcollapseCheckA__7">Topic 9</label>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <!--========= tab content end ==========-->                        
+                     </div>
+                     <div class="signup-modal-footer d-flex align-items-start justify-content-end">
+                        <a href="#" class="btn btn-default btn-md">Save</a>
+                     </div>
+                  </div>
+                  <div class="signup-modal-close-box d-none d-lg-block">
+                     <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                        <img src="include/images/x-close-24x24.svg" alt="x close icon">
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ============================ modal End ========================= -->
+      <!-- ============================ modal start ========================= -->
+      <div class="modal fade signup-modal font-family-poppins" id="reportPostModal">
+         <div class="modal-dialog modal-dialog-centered xs-modal">
+            <div class="modal-content">
+               <div class="signup-modal-parent d-flex flex-wrap">
+                  <div class="signup-modal-box">
+                     <div class="signup-modal-header">
+                        <div class="smh-insider position-relative">
+                           <h4>Report this Post</h4>
+                           <div class="modal_close-box d-lg-none">
+                              <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                                 <img src="include/images/close-24x24.svg" alt="x close icon">
+                              </div>
+                           </div>
+                        </div>
+                        <p>Please help us keep Environmental Inclusion dedicated to helping endangered animals and kid-friendly. If you see a post that is not appropriate, please report it, so we can investigate.</p>
+                     </div>
+                     <div class="signup-modal-body pt-0">
+                        <div class="page-modal-check-group">
+                           <div class="page-modal-check-item">
+                              <div class="custom-form-check">
+                                 <input class="form-check-input" type="checkbox" value="" id="modalCheck__1" checked>
+                                 <label class="form-check-label" for="modalCheck__1">Irrelevant</label>
+                              </div>
+                           </div>
+                           <div class="page-modal-check-item">
+                              <div class="custom-form-check">
+                                 <input class="form-check-input" type="checkbox" value="" id="modalCheck__2" checked>
+                                 <label class="form-check-label" for="modalCheck__2">False-information</label>
+                              </div>
+                           </div>
+                           <div class="page-modal-check-item">
+                              <div class="custom-form-check">
+                                 <input class="form-check-input" type="checkbox" value="" id="modalCheck__3" checked>
+                                 <label class="form-check-label" for="modalCheck__3">Racist, Sexist, or Hate Speech</label>
+                              </div>
+                           </div>
+                           <div class="page-modal-check-item">
+                              <div class="custom-form-check">
+                                 <input class="form-check-input" type="checkbox" value="" id="modalCheck__4" checked>
+                                 <label class="form-check-label" for="modalCheck__4">Profanity and Nudity</label>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="page-modal-text-area">
+                           <textarea class="form-control" id="FormControlTextarea1" placeholder="Tell us more about it"></textarea>                            
+                        </div>
+                     </div>
+                     <div class="signup-modal-footer d-flex align-items-start justify-content-end">
+                        <a href="#" class="btn btn-default btn-md">Save</a>
+                     </div>
+                  </div>
+                  <div class="signup-modal-close-box d-none d-lg-block">
+                     <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                        <img src="include/images/x-close-24x24.svg" alt="x close icon">
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ============================ modal start End ========================= -->
+      <!-- ============================ modal start ========================= -->
+      <div class="modal fade full-width-modal all-comment-model  font-family-poppins" id="allCommentsModal">
+         <div class="modal-dialog modal-fullscreen">
+            <div class="modal-content">
+               <div class="fwm-content-box h-100 d-flex flex-wrap">
+                  <div class="fwm-content-left h-100 d-flex align-items-center justify-content-center">
+                     <div class="fwm-close-btn d-flex align-items-center" data-bs-dismiss="modal">
+                        <img src="include/images/ch-close-icon.svg" alt="">
+                     </div>
+                     <div class="fit-width-image-wrap w-100 h-100 d-flex align-items-center justify-content-center">
+                        <div class="fwiw-img"><img class="w-100 h-100" src="include/images/w-image-2.jpg" alt="w image2"></div>
+                     </div>
+                  </div>
+                  <div class="fwm-content-right position-relative d-flex flex-column h-100">
+                     <div class="fwm-head-content">
+                        <div class="widget d-flex flex-wrap">
+                           <div class="widget-icon">
+                              <div class="w-icon d-flex align-items-center justify-content-center overflow-hidden">
+                                 <img src="include/images/feed-Icon.svg" alt="feed icon">
+                              </div>
+                           </div>
+                           <div class="widget-content">
+                              <div class="widget-text-holder h-100 d-flex flex-column">
+                                 <div class="w-heading-block position-relative">
+                                    <div class="w-heading-box d-flex align-items-center flex-wrap">
+                                       <div class="w-label-box fw-semibold">Environmental Inclusion</div>
+                                       <span class="w-dot-box"></span>
+                                       <div class="w-time-box d-flex align-items-center"><span class="w-time-count">5</span> min</div>
+                                    </div>
+                                    <div class="w-h-button-box d-flex align-items-center justify-content-center">
+                                       <div class="btn-group">
+                                          <button type="button" class="heart-icon-box dropdown-toggle d-flex align-items-center justify-content-center" data-bs-toggle="dropdown" aria-expanded="false">
+                                          <img src="include/images/heart.svg" alt="heart icon">
+                                          </button>
+                                          <ul class="dropdown-menu dropdown-menu-end">
+                                             <li><a class="dropdown-item" href="#">Edit</a></li>
+                                             <li><a class="dropdown-item delete" href="#">Delete</a></li>
+                                          </ul>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="w-text-box">
+                                    <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+                                 </div>                                
+                                 <div class="w-iconlist d-flex flex-wrap align-items-center justify-content-between">
+                                    <div class="w-iconlist-item">
+                                       <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                          <div class="w-iconl-box"><img src="include/images/w-icon-1.svg" alt="w icon 1"></div>
+                                       </div>
+                                    </div>
+                                    <div class="w-iconlist-item">
+                                       <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                          <div class="w-iconl-box"><img src="include/images/w-icon-2.svg" alt="w icon 2"></div>
+                                          <div class="w-textl-box">3</div>
+                                       </div>
+                                    </div>
+                                    <div class="w-iconlist-item">
+                                       <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                          <div class="w-iconl-box"><img src="include/images/w-icon-3.svg" alt="w icon 3"></div>
+                                          <div class="w-textl-box">16</div>
+                                       </div>
+                                    </div>
+                                    <div class="w-iconlist-item">
+                                       <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                          <div class="w-iconl-box"><img src="include/images/w-icon-4.svg" alt="w icon 4"></div>
+                                          <div class="w-textl-box">3</div>
+                                       </div>
+                                    </div>
+                                    <div class="w-iconlist-item">
+                                       <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                          <div class="w-iconl-box"><img src="include/images/w-icon-5.svg" alt="w icon 5"></div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="fwm-body-content flex-grow-1 d-flex flex-column overflow-auto">
+                        <div class="fwm-header">
+                           <div class="fwm-title">All Comments</div>                        
+                        </div>
+                        <div class="fwm-body  flex-grow-1 hide-scrollbar">
+                           <div class="fwm-widget">
+                              <div class="widget-outer">
+                                 <div class="wo-widget">
+                                    <div class="wo-head">
+                                       <div class="widget-reply-code-block d-flex flex-column justify-content-start align-items-start">
+                                          <button type="button" class="d-flex align-items-center">
+                                             <div class="code-block-icon"><img src="include/images/corner-up-left.svg" alt=""></div>
+                                             <div class="code-block-label">Replying to Environmental Inclusion</div>
+                                          </button>
+                                       </div>
+                                    </div>
+                                    <div class="wo-body">
+                                       <div class="widget d-flex flex-wrap">
+                                          <div class="widget-icon">
+                                             <div class="w-icon d-flex align-items-center justify-content-center overflow-hidden">
+                                                <img src="include/images/Icon-image-01.jpg" alt="feed icon">
+                                             </div>
+                                          </div>
+                                          <div class="widget-content">
+                                             <div class="widget-text-holder">
+                                                <div class="w-heading-block position-relative">
+                                                   <div class="w-heading-box d-flex align-items-center flex-wrap">
+                                                      <div class="w-label-box fw-semibold">Randy Korsgaard</div>
+                                                      <span class="w-dot-box"></span>
+                                                      <div class="w-time-box d-flex align-items-center"><span class="w-time-count">5</span> min</div>
+                                                   </div>
+                                                   <div class="w-h-button-box d-flex align-items-center justify-content-center">
+                                                      <div class="btn-group">
+                                                         <button type="button" class="heart-icon-box dropdown-toggle d-flex align-items-center justify-content-center"  data-bs-toggle="dropdown" aria-expanded="false">
+                                                         <img src="include/images/heart.svg" alt="heart icon">
+                                                         </button>
+                                                         <ul class="dropdown-menu dropdown-menu-end">
+                                                            <li><a class="dropdown-item" href="#">Report Comment</a></li>
+                                                            <!-- <li><a class="dropdown-item delete" href="#">Delete</a></li> -->
+                                                         </ul>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                                <div class="w-text-box">
+                                                   <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled.</p>
+                                                </div>
+                                                <div class="w-iconlist d-flex flex-wrap align-items-center justify-content-between">
+                                                   <div class="w-iconlist-item">
+                                                      <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                                         <div class="w-iconl-box"><img src="include/images/w-icon-1.svg" alt="w icon 1"></div>
+                                                      </div>
+                                                   </div>
+                                                   <div class="w-iconlist-item">
+                                                      <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                                         <div class="w-iconl-box"><img src="include/images/w-icon-2.svg" alt="w icon 2"></div>
+                                                         <div class="w-textl-box">3</div>
+                                                      </div>
+                                                   </div>
+                                                   <div class="w-iconlist-item">
+                                                      <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                                         <div class="w-iconl-box"><img src="include/images/w-icon-3.svg" alt="w icon 3"></div>
+                                                         <div class="w-textl-box">16</div>
+                                                      </div>
+                                                   </div>
+                                                   <div class="w-iconlist-item">
+                                                      <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                                         <div class="w-iconl-box"><img src="include/images/w-icon-4.svg" alt="w icon 4"></div>
+                                                         <div class="w-textl-box">3</div>
+                                                      </div>
+                                                   </div>
+                                                   <div class="w-iconlist-item">
+                                                      <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                                         <div class="w-iconl-box"><img src="include/images/w-icon-5.svg" alt="w icon 5"></div>
+                                                      </div>
+                                                   </div>
+                                                </div>                                          
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="wo-widget">
+                                    <div class="wo-head">
+                                       <div class="widget-reply-code-block d-flex flex-column justify-content-start align-items-start">
+                                          <button type="button" class="d-flex align-items-center">
+                                             <div class="code-block-icon"><img src="include/images/corner-up-left.svg" alt=""></div>
+                                             <div class="code-block-label">Replying to Randy Korsgaard</div>
+                                          </button>
+                                       </div>
+                                    </div>
+                                    <div class="wo-body">
+                                       <div class="widget d-flex flex-wrap">
+                                          <div class="widget-icon">
+                                             <div class="w-icon d-flex align-items-center justify-content-center overflow-hidden">
+                                                <img src="include/images/Icon-image-02.jpg" alt="feed icon">
+                                             </div>
+                                          </div>
+                                          <div class="widget-content">
+                                             <div class="widget-text-holder">
+                                                <div class="w-heading-block position-relative">
+                                                   <div class="w-heading-box d-flex align-items-center flex-wrap">
+                                                      <div class="w-label-box fw-semibold">Cooper Vetrovs</div>
+                                                      <span class="w-dot-box"></span>
+                                                      <div class="w-time-box d-flex align-items-center"><span class="w-time-count">5</span> min</div>
+                                                   </div>
+                                                   <div class="w-h-button-box d-flex align-items-center justify-content-center">
+                                                      <div class="btn-group">
+                                                         <button type="button" class="heart-icon-box dropdown-toggle d-flex align-items-center justify-content-center"  data-bs-toggle="dropdown" aria-expanded="false">
+                                                         <img src="include/images/heart.svg" alt="heart icon">
+                                                         </button>
+                                                         <ul class="dropdown-menu dropdown-menu-end">
+                                                            <li><a class="dropdown-item" href="#">Edit</a></li>
+                                                            <li><a class="dropdown-item delete" href="#">Delete Comment</a></li>
+                                                         </ul>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                                <div class="w-text-box">
+                                                   <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled.</p>
+                                                </div>
+                                                <div class="w-iconlist d-flex flex-wrap align-items-center justify-content-between">
+                                                   <div class="w-iconlist-item">
+                                                      <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                                         <div class="w-iconl-box"><img src="include/images/w-icon-1.svg" alt="w icon 1"></div>
+                                                      </div>
+                                                   </div>
+                                                   <div class="w-iconlist-item">
+                                                      <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                                         <div class="w-iconl-box"><img src="include/images/w-icon-2.svg" alt="w icon 2"></div>
+                                                         <div class="w-textl-box">3</div>
+                                                      </div>
+                                                   </div>
+                                                   <div class="w-iconlist-item">
+                                                      <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                                         <div class="w-iconl-box"><img src="include/images/w-icon-3.svg" alt="w icon 3"></div>
+                                                         <div class="w-textl-box">16</div>
+                                                      </div>
+                                                   </div>
+                                                   <div class="w-iconlist-item">
+                                                      <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                                         <div class="w-iconl-box"><img src="include/images/w-icon-4.svg" alt="w icon 4"></div>
+                                                         <div class="w-textl-box">3</div>
+                                                      </div>
+                                                   </div>
+                                                   <div class="w-iconlist-item">
+                                                      <div class="w-iconlist-box w-100 h-100 d-flex flex-wrap align-items-center">
+                                                         <div class="w-iconl-box"><img src="include/images/w-icon-5.svg" alt="w icon 5"></div>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="fwm-widget">
+                              <div class="widget-outer">
+                                 <div class="wo-widget">
+                                    <div class="wo-head">
+                                       <div class="widget-reply-code-block d-flex flex-column justify-content-start align-items-start">
+                                          <button type="button" class="d-flex align-items-center">
+                                             <div class="code-block-icon"><img src="include/images/corner-up-left.svg" alt=""></div>
+                                             <div class="code-block-label">Replying to Environmental Inclusion</div>
+                                          </button>
+                                       </div>
+                                    </div>
+                                    <div class="wo-body">
+                                       <div class="widget d-flex flex-wrap">
+                                          <div class="widget-icon">
+                                             <div class="w-icon d-flex align-items-center justify-content-center overflow-hidden">
+                                                <img src="include/images/Iconimage-3.jpg" alt="feed icon">
+                                             </div>
+                                          </div>
+                                          <div class="widget-content">
+                                             <div class="widget-text-holder">
+                                                <div class="w-heading-block position-relative">
+                                                   <div class="w-heading-box d-flex align-items-center flex-wrap">
+                                                      <div class="w-label-box fw-semibold">Wilson Levin</div>
+                                                      <span class="w-dot-box"></span>
+                                                      <div class="w-time-box d-flex align-items-center"><span class="w-time-count">5</span> min</div>
+                                                   </div>
+                                                   <div class="w-h-button-box d-flex align-items-center justify-content-center">
+                                                      <div class="btn-group">
+                                                         <button type="button" class="heart-icon-box dropdown-toggle d-flex align-items-center justify-content-center"  data-bs-toggle="dropdown" aria-expanded="false">
+                                                         <img src="include/images/heart.svg" alt="heart icon">
+                                                         </button>
+                                                         <ul class="dropdown-menu dropdown-menu-end">
+                                                            <li><a class="dropdown-item" href="#">Report Comment</a></li> 
+                                                            <li><a class="dropdown-item delete" href="#">Delete Comment</a></li>
+                                                         </ul>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                                <div class="w-text-box">
+                                                   <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled.</p>
+                                                </div>
+                                                <div class="w-image-holder">
+                                                   <img src="include/images/page-wal-imag-1.jpg" alt="w image">
+                                                   <button type="button" class="holder-button-box">
+                                                   <img src="include/images/w-volume-2.svg" alt="w volumne">
+                                                   </button>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="fwm-widget">
+                              <div class="widget-outer">
+                                 <div class="wo-widget">
+                                    <div class="wo-head">
+                                       <div class="widget-reply-code-block d-flex flex-column justify-content-start align-items-start">
+                                          <button type="button" class="d-flex align-items-center">
+                                             <div class="code-block-icon"><img src="include/images/corner-up-left.svg" alt=""></div>
+                                             <div class="code-block-label">Replying to Environmental Inclusion</div>
+                                          </button>
+                                       </div>
+                                    </div>
+                                    <div class="wo-body">
+                                       <div class="widget d-flex flex-wrap">
+                                          <div class="widget-icon">
+                                             <div class="w-icon d-flex align-items-center justify-content-center overflow-hidden">
+                                                <img src="include/images/Iconimage-3.jpg" alt="feed icon">
+                                             </div>
+                                          </div>
+                                          <div class="widget-content">
+                                             <div class="widget-text-holder">
+                                                <div class="w-heading-block position-relative">
+                                                   <div class="w-heading-box d-flex align-items-center flex-wrap">
+                                                      <div class="w-label-box fw-semibold">Wilson Levin</div>
+                                                      <span class="w-dot-box"></span>
+                                                      <div class="w-time-box d-flex align-items-center"><span class="w-time-count">5</span> min</div>
+                                                   </div>
+                                                   <div class="w-h-button-box d-flex align-items-center justify-content-center">
+                                                      <div class="btn-group">
+                                                         <button type="button" class="heart-icon-box dropdown-toggle d-flex align-items-center justify-content-center"  data-bs-toggle="dropdown" aria-expanded="false">
+                                                         <img src="include/images/heart.svg" alt="heart icon">
+                                                         </button>
+                                                         <ul class="dropdown-menu dropdown-menu-end">
+                                                            <li><a class="dropdown-item" href="#">Report Comment</a></li> 
+                                                            <li><a class="dropdown-item delete" href="#">Delete Comment</a></li>
+                                                         </ul>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                                <div class="w-text-box">
+                                                   <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled.</p>
+                                                </div>
+                                                <div class="w-image-holder">
+                                                   <img src="include/images/page-wal-imag-1.jpg" alt="w image">
+                                                   <button type="button" class="holder-button-box">
+                                                   <img src="include/images/w-volume-2.svg" alt="w volumne">
+                                                   </button>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="fwm-widget">
+                              <div class="widget-outer">
+                                 <div class="wo-widget">
+                                    <div class="wo-head">
+                                       <div class="widget-reply-code-block d-flex flex-column justify-content-start align-items-start">
+                                          <button type="button" class="d-flex align-items-center">
+                                             <div class="code-block-icon"><img src="include/images/corner-up-left.svg" alt=""></div>
+                                             <div class="code-block-label">Replying to Environmental Inclusion</div>
+                                          </button>
+                                       </div>
+                                    </div>
+                                    <div class="wo-body">
+                                       <div class="widget d-flex flex-wrap">
+                                          <div class="widget-icon">
+                                             <div class="w-icon d-flex align-items-center justify-content-center overflow-hidden">
+                                                <img src="include/images/Iconimage-3.jpg" alt="feed icon">
+                                             </div>
+                                          </div>
+                                          <div class="widget-content">
+                                             <div class="widget-text-holder">
+                                                <div class="w-heading-block position-relative">
+                                                   <div class="w-heading-box d-flex align-items-center flex-wrap">
+                                                      <div class="w-label-box fw-semibold">Wilson Levin</div>
+                                                      <span class="w-dot-box"></span>
+                                                      <div class="w-time-box d-flex align-items-center"><span class="w-time-count">5</span> min</div>
+                                                   </div>
+                                                   <div class="w-h-button-box d-flex align-items-center justify-content-center">
+                                                      <div class="btn-group">
+                                                         <button type="button" class="heart-icon-box dropdown-toggle d-flex align-items-center justify-content-center"  data-bs-toggle="dropdown" aria-expanded="false">
+                                                         <img src="include/images/heart.svg" alt="heart icon">
+                                                         </button>
+                                                         <ul class="dropdown-menu dropdown-menu-end">
+                                                            <li><a class="dropdown-item" href="#">Report Comment</a></li> 
+                                                            <li><a class="dropdown-item delete" href="#">Delete Comment</a></li>
+                                                         </ul>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                                <div class="w-text-box">
+                                                   <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled.</p>
+                                                </div>
+                                                <div class="w-image-holder">
+                                                   <img src="include/images/page-wal-imag-1.jpg" alt="w image">
+                                                   <button type="button" class="holder-button-box">
+                                                   <img src="include/images/w-volume-2.svg" alt="w volumne">
+                                                   </button>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                       
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ============================ modal start End ========================= -->
+      <script src="include/js/jquery.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>

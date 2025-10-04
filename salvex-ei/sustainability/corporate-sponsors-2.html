@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>Environmental Inclusion</title>
+      <link rel="icon" type="image/x-icon" href="../include/images/fav-icon.svg">
+      <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+      <link href="../include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/fontawesome.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+   </head>
+   <body>
+      <div class="page-holder-wrapper bg-white min-vh-100">
+      <!--============================== Header Start ==============================-->
+      <header id="header">
+         <nav class="navbar navbar-expand-xl">
+            <div class="container container1">
+               <div class="nav-inside d-flex align-items-center justify-content-between">
+                  <a class="navbar-brand" href="#"><img src="include/images/logo.svg" alt="" /></a>
+                  <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse"
+                     data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false"
+                     aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                     <div class="navbar-inside ml-auto">
+                        <ul class="navbar-nav">
+                           <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#">Species</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#">Regions</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#">Environmental Press Corp</a></li>
+                        </ul>
+                        <div class="nav-inside-content d-block d-md-none text-center">
+                           <a href="#" class="btn btn-default header-btn">Volunteer</a>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="header-right d-flex align-items-center gap-4">
+                     <div class="d-none d-md-block">
+                        <div class="divider"></div>
+                     </div>
+                     <div>
+                        <div class="notify-toggle-button">
+                           <div class="notify-toggler-icon position-relative">
+                              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M19 9.50003C19.0034 10.8199 18.6951 12.1219 18.1 13.3C17.3944 14.7118 16.3098 15.8992 14.9674 16.7293C13.6251 17.5594 12.0782 17.9994 10.5 18C9.18013 18.0035 7.87812 17.6951 6.7 17.1L1 19L2.9 13.3C2.30493 12.1219 1.99656 10.8199 2 9.50003C2.00061 7.92179 2.44061 6.37488 3.27072 5.03258C4.10083 3.69028 5.28825 2.6056 6.7 1.90003C7.87812 1.30496 9.18013 0.996587 10.5 1.00003H11C13.0843 1.11502 15.053 1.99479 16.5291 3.47089C18.0052 4.94699 18.885 6.91568 19 9.00003V9.50003Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                              </svg>
+                              <span class="notify-count">0</span>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="d-none d-md-block"><a href="#" class="btn btn-outline-green header-btn">Volunteer</a></div>
+                     <div class="header-menu-area dropdown">
+                        <a class="dropdown-toggle d-flex align-items-center" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                           <div class="header-profile-img d-flex align-items-center justify-content-center">
+                              <img src="include/images/profile-img-01.jpg" alt="">
+                           </div>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end">
+                           <div class="dropdown-menu-items">
+                              <a href="#" class="dropdown-item d-flex align-items-center">
+                                 <div class="dropdown-item-icon d-flex align-items-center justify-content-center"><img src="include/images/user__header.svg" alt=""></div>
+                                 <div class="dropdown-item-text">View Account</div>
+                              </a>
+                           </div>
+                           <div class="dropdown-menu-items">
+                              <a href="#" class="dropdown-item d-flex align-items-center">
+                                 <div class="dropdown-item-icon d-flex align-items-center justify-content-center"><img src="include/images/log-out__header.svg" alt=""></div>
+                                 <div class="dropdown-item-text">Logout</div>
+                              </a>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </nav>
+      </header>
+      <!--============================== Header End ==============================-->
+      <!-- ========================== Search Pannel start ======================== -->
+      <div class="page-search-wrapper">
+         <div class="container container1">
+            <div class="row">
+               <div class="col-lg-12">
+                  <div class="psw-outer-wrapper d-flex align-items-center">
+                     <div class="psw-search flex-grow-1 position-relative">
+                        <div class="psw-box position-relative w-100 d-flex align-items-center overflow-hidden">
+                           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <g opacity="0.6">
+                                 <path
+                                    d="M9.16667 15.8333C12.8486 15.8333 15.8333 12.8486 15.8333 9.16667C15.8333 5.48477 12.8486 2.5 9.16667 2.5C5.48477 2.5 2.5 5.48477 2.5 9.16667C2.5 12.8486 5.48477 15.8333 9.16667 15.8333Z"
+                                    stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                 <path d="M17.5 17.5L13.875 13.875" stroke="black" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                              </g>
+                           </svg>
+                           <input type="text" class="psw-input w-100"
+                              placeholder="Search Species, Regions, Organizations etc">
+                           <select class="form-select psw-search-select" aria-label="Default select example">
+                              <option selected>All</option>
+                              <option value="1">One</option>
+                              <option value="2">Two</option>
+                              <option value="3">Three</option>
+                           </select>
+                        </div>
+                     </div>
+                     <div class="psw-btn-wrapper d-flex">
+                        <div class="psw-btn">
+                           <a href="#!" class="btn btn-green-white btn-xxl h-100">Search</a>
+                        </div>
+                        <div class="psw-select-outer w-100">
+                           <select class="form-select psw-select" aria-label="Default select example">
+                              <option selected>Selecione o idioma</option>
+                              <option value="1">One</option>
+                              <option value="2">Two</option>
+                              <option value="3">Three</option>
+                           </select>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ========================== Search Pannel end ======================== -->
+      <!-- ========================== Sponsor Form Start ======================== -->
+        <div class="content-container sponsor-form-container">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="sf-info-content">
+                            <div class="page-title"><h1>Sponsor Form</h1></div>
+                            <p>One of the key benefits of sponsoring an animal is gaining access to your personalized company or sustainability page. To get started, simply complete the form below and click the Preview button to see how your page will appear. While we will initially use the selections from your profile page, you have the option to customize them specifically for your unique Sustainability Page.</p>
+                            <p>If your company already has a sustainability page, you can link to it and label this as your Environmental Outreach page, highlighting your ongoing efforts in sustainability. This additional page is a great way to complement your current sustainability initiatives and showcase your commitment to environmental stewardship.
+                               <br class="d-inline-block d-xl-block"> Your Sustainability Page can be updated anytime in the future to reflect new changes or achievements. </p>
+                            <p>For assistance, please contact our customer service team at <a href="mailto:communications@environmentalinclusion.com">communications@environmentalinclusion.com</a>.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      <!-- ========================== Sponsor Form end ======================== -->
+      <!-- ========================== Sponsor Form Start ======================== -->
+      <div class="content-container sponsor-form-container pt-0">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <form action="#!">
+                        <div class="sf-form-widget-row d-flex flex-column gap-40">
+                            <div class="sf-raio-group d-flex flex-column flex-lg-row flex-wrap">
+                                <div class="sf-raio-item">
+                                    <div class="sf-radio-box">
+                                        <div class="form-check rounded-form-check">
+                                            <input class="form-check-input" type="radio" name="sponsorCheck" id="sponsorCheck1" checked>
+                                            <label class="form-check-label" for="sponsorCheck1">
+                                                <div class="fc-title-box font-family-poppins fw-medium">Corporate Sustainability Page</div>
+                                                <div class="fc-subtitle">for Corporate Sponors</div>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sf-raio-item">
+                                    <div class="sf-radio-box">
+                                        <div class="form-check rounded-form-check">
+                                            <input class="form-check-input" type="radio" name="sponsorCheck" id="sponsorCheck2">
+                                            <label class="form-check-label" for="sponsorCheck2">
+                                                <div class="fc-title-box font-family-poppins fw-medium">Personal Sustainability Page</div>
+                                                <div class="fc-subtitle">for Personal Sponors</div>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sf-form-widget-row d-flex flex-column gap-40">
+                            <div class="file-upload-group d-flex flex-column flex-md-row flex-wrap">
+                                <div class="file-upload-left">
+                                    <div class="file-upload-box d-flex flex-column">
+                                        <div class="file-upload-label font-family-poppins fw-medium">Upload Logo or Photo</div>
+                                        <div class="file-uploader-button">
+                                            <div class="fu-img-box"><img src="include/images/uploaded-1.jpg" alt=""></div>
+                                            <div class="file-upload d-flex align-items-center justify-content-center">
+                                                <input type="file" id="fileInput">
+                                                <img src="include/images/edit-2.svg" alt="">
+                                            </div>
+                                        </div>
+    
+                                    </div>
+                                </div>
+                                <div class="file-upload-right">
+                                    <div class="file-upload-box d-flex flex-column">
+                                        <div class="file-upload-label font-family-poppins fw-medium">Upload Logo or Photo</div>
+                                        <div class="file-uploader-button">
+                                            <div class="fu-img-box"><img src="include/images/uploaded-2.jpg" alt=""></div>
+                                            <div class="file-upload d-flex align-items-center justify-content-center">
+                                                <input type="file" id="fileInput">
+                                                <img src="include/images/edit-2.svg" alt="">
+                                            </div>
+                                        </div>
+    
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="color-picker-wrapper d-flex flex-column">
+                                <div class="color-picker-label font-family-poppins fw-medium">Choose your color theme</div>
+                                <div class="color-picker-row d-flex flex-column flex-md-row">
+                                    <div class="color-picker-item">
+                                        <div class="color-picker-box d-flex flex-column">
+                                            <div class="picker-hold d-flex flex-column gap-2">
+                                                <div class="color-picker-label font-family-poppins">Primary color</div>
+                                                <div class="picker d-flex">
+                                                    <div class="picker-input flex-grow-1">
+                                                        <input type="text" id="textInput1" value="#009EDE" class="w-100">
+                                                    </div>
+                                                    <div class="picker-trigger flex-shrink-0">
+                                                        <input type="color" class="form-control form-control-color" id="colorInput1" value="#009EDE" title="Choose your color">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="color-picker-item">
+                                        <div class="color-picker-box d-flex flex-column">
+                                            <div class="picker-hold d-flex flex-column gap-2">
+                                                <div class="color-picker-label font-family-poppins">Secondary color</div>
+                                                <div class="picker d-flex">
+                                                    <div class="picker-input flex-grow-1">
+                                                        <input type="text" id="textInput2" value="#FF4242" class="w-100">
+                                                    </div>
+                                                    <div class="picker-trigger flex-shrink-0">
+                                                        <input type="color" class="form-control form-control-color" id="colorInput2" value="#FF4242" title="Choose your color">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sf-form-widget-row d-flex flex-column gap-40 font-family-poppins">
+                            <div class="form-col-holder">
+                                <div class="sf-w-form-list d-flex flex-wrap">
+                                    <div class="sf-w-form-item">
+                                        <div class="sf-w-form-box">
+                                            <div class="form-floating custom-form-floating xl-size">
+                                                <input type="text" class="form-control" id="companyName" value="Aviation Ai">
+                                                <label for="companyName">Company Name</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="sf-w-form-item">
+                                        <div class="sf-w-form-box">
+                                            <div class="form-floating custom-form-floating xl-size">
+                                                <input type="email" class="form-control" id="email" value="cwilson@aviationai.com">
+                                                <label for="email">Email Address</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="sf-w-form-item">
+                                        <div class="sf-w-form-box">
+                                            <div class="form-floating custom-form-floating xl-size">
+                                                <input type="text" class="form-control" id="website" value="www.aviationai.com">
+                                                <label for="website">Website</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-col-holder">
+                                <div class="sf-w-form-list d-flex flex-wrap">
+                                    <div class="sf-w-form-item">
+                                        <div class="sf-w-form-box">
+                                            <div class="form-floating custom-form-floating xl-size">
+                                                <select class="form-select" id="countrySelect">
+                                                   <option selected="">Please select country</option>
+                                                   <option value="1">One</option>
+                                                   <option value="2">Two</option>
+                                                   <option value="3">Three</option>
+                                                </select>
+                                                <label for="floatingSelect">Country</label>
+                                             </div>
+                                        </div>
+                                    </div>
+                                    <div class="sf-w-form-item">
+                                        <div class="sf-w-form-box">
+                                            <div class="form-floating custom-form-floating xl-size">
+                                                <input type="text" class="form-control" id="state" value="Texas">
+                                                <label for="state">State</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="sf-w-form-item">
+                                        <div class="sf-w-form-box">
+                                            <div class="form-floating custom-form-floating xl-size">
+                                                <input type="text" class="form-control" id="city" value="City">
+                                                <label for="city">City</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-col-holder">
+                                <div class="sf-w-form-list d-flex flex-wrap">
+                                    <div class="sf-w-form-item">
+                                        <div class="sf-w-form-box">
+                                            <div class="form-floating custom-form-floating xl-size">
+                                                <input type="text" class="form-control" id="sustainability" value="Sustainability page">
+                                                <label for="sustainability">Sustainability Page (if exists)</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="sf-w-form-item">
+                                        <div class="sf-w-form-box">
+                                            <div class="form-floating custom-form-floating xl-size">
+                                                <input type="text" class="form-control" id="tagline" value="Aviation AI Sustainability Page (default tag)">
+                                                <label for="tagline">Tagline</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-col-holder">
+                            <div class="sf-w-form-list d-flex flex-wrap">                              
+                                    <div class="sf-w-form-item">
+                                        <div class="sf-w-form-box">
+                                            <div class="form-floating custom-form-floating xl-size">
+                                                <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2"></textarea>
+                                                <label for="floatingTextarea2">About your Business</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-col-holder">
+                                <div class="pick-animals-wrapper">
+                                    <div class="pick-animals-select">
+                                        <div class="form-floating custom-form-floating xl-size">
+                                            <select class="form-select" id="countrySelect">
+                                               <option selected="">Please select Animal</option>
+                                               <option value="1">One</option>
+                                               <option value="2">Two</option>
+                                               <option value="3">Three</option>
+                                            </select>
+                                            <label for="floatingSelect">Pick Animal</label>
+                                         </div> 
+                                    </div>
+                                    <div class="selected-animals-block">
+                                        <div class="selected-label">Selected Animals</div>
+                                        <div class="selected-animals-list d-flex flex-wrap">
+                                            <div class="selected-animals-item">
+                                                <div class="selected-animals-box w-100 h-100 d-flex">
+                                                    <div class="selected-animals-img flex-shrink-0"><img src="include/images/search-anim-img-1.jpg" alt=""></div>
+                                                    <div class="selected-animals-name flex-grow-1">Black-Footed Ferret</div>
+                                                    <button type="button" class="close-sf-btn flex-shrink-0"><i class="fa-solid fa-xmark"></i></button>
+                                                </div>
+                                            </div>
+                                            <div class="selected-animals-item">
+                                                <div class="selected-animals-box w-100 h-100 d-flex">
+                                                    <div class="selected-animals-img flex-shrink-0"><img src="include/images/search-anim-img-2.jpg" alt=""></div>
+                                                    <div class="selected-animals-name flex-grow-1">Giant Panda</div>
+                                                    <button type="button" class="close-sf-btn flex-shrink-0"><i class="fa-solid fa-xmark"></i></button>
+                                                </div>
+                                            </div>
+                                            <div class="selected-animals-item">
+                                                <div class="selected-animals-box w-100 h-100 d-flex">
+                                                    <div class="selected-animals-img flex-shrink-0"><img src="include/images/search-anim-img-3.jpg" alt=""></div>
+                                                    <div class="selected-animals-name flex-grow-1">Ridley Turtle</div>
+                                                    <button type="button" class="close-sf-btn flex-shrink-0"><i class="fa-solid fa-xmark"></i></button>
+                                                </div>
+                                            </div>
+                                            <div class="selected-animals-item">
+                                                <div class="selected-animals-box w-100 h-100 d-flex">
+                                                    <div class="selected-animals-img flex-shrink-0"><img src="include/images/search-anim-img-4.jpg" alt=""></div>
+                                                    <div class="selected-animals-name flex-grow-1">African Penguin</div>
+                                                    <button type="button" class="close-sf-btn flex-shrink-0"><i class="fa-solid fa-xmark"></i></button>
+                                                </div>
+                                            </div>
+                                        </div>
+    
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sf-btn-wrap">
+                            <a href="#!" class="btn btn-dark-green-outline large-btn">Preview</a>
+                            <a href="#!" class="btn btn-default large-btn">Submit Payment</a>
+                        </div>
+                    </form>  
+                </div>
+            </div>
+        </div>
+    </div>
+  <!-- ========================== Sponsor Form end ======================== -->
+
+      <!--============================== Footer Start ==============================-->
+      <footer id="footer">
+         <div class="container container1">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="footer-container d-flex flex-wrap">
+                     <div class="fc-left">
+                        <div class="footer-logo"><a href="#!"><img src="include/images/logo-bw.svg" alt=""></a></div>
+                        <p>440 Louisiana Street Suite 550,<br> Houston, TX 77002 </p>
+                        <!-- <ul class="social-media-list d-flex flex-wrap">
+                           <li class="social-media-item">
+                              <a href="#" class="social-media-box"><i class="fab fa-twitter"></i></a>
+                           </li>
+                           <li class="social-media-item">
+                              <a href="#" class="social-media-box"><i class="fab fa-instagram"></i></a>
+                           </li>
+                           <li class="social-media-item">
+                              <a href="#" class="social-media-box"><i class="fab fa-facebook-f"></i></a>
+                           </li>
+                           </ul> -->
+                     </div>
+                     <div class="fc-right d-flex flex-wrap">
+                        <div class="footer-menu-content fc-right1">
+                           <h6>Contact Us</h6>
+                           <ul class="footer-menu-list">
+                              <li class="footer-menu-item">
+                                 <a href="tel:7132299000" class="footer-menu-box">Phone : 713 229 9000 </a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Fax : 973 556 1328</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="mailto:info@environmentalInclusion.com" class="footer-menu-box">Email :
+                                 info@environmentalInclusion.com</a>
+                              </li>
+                           </ul>
+                        </div>
+                        <div class="footer-menu-content fc-right2">
+                           <h6>Support</h6>
+                           <ul class="footer-menu-list">
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Terms & Condition</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Privacy Policy</a>
+                              </li>
+                           </ul>
+                        </div>
+                        <div class="footer-menu-content fc-right3">
+                           <h6>Menu</h6>
+                           <ul class="footer-menu-list">
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Endangered Species</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Region</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Organisations</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Zoos</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">War on the Environment</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Science & Education</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">News</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Blogs</a>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="footer-credit d-flex justify-content-between align-items-center">
+                     <p>Powered By Salvex</p>
+                     <p> &copy; Environmental Inclusion. All Rights Reserved.</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </footer>
+      <!--============================== Footer End ==============================-->
+      <script src="../include/js/jquery.min.js"></script>
+      <script src="../include/js/bootstrap.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
+      <!-- <script src="include/js/main.js"></script> -->
+      <script src="include/js/custom.js"></script>
+   
+   </body>
+</html>

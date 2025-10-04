@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+        <title>Modal</title>
+        <meta name="author" content="">
+        <meta name="description" content="">
+        <meta name="keywords" content="">
+        <link rel="icon" href="include/images/favicon.png" sizes="32x32">
+        <!-- Bootstrap Css -->
+        <link rel="stylesheet" href="include/css/bootstrap.min.css" type="text/css">
+        <!-- Swiper Css -->
+        <link rel="stylesheet" href="include/css/swiper-bundle.min.css" type="text/css">
+        <!-- Write your Css here -->
+        <link href="include/css/style.css" rel="stylesheet" type="text/css">
+        <!-- Write your Css here -->
+        <link href="include/css/header.css" rel="stylesheet" type="text/css">
+        <!-- Script for Font Awesome icons-->
+        <script src="https://kit.fontawesome.com/db98e7ed59.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+      <div class="content-contaner d-flex align-items-center">
+         <div class="container">
+            <div class="row">
+               <div class="col-sm-5 col-md-4 col-lg-3 mx-auto"> 
+                  <a class="btn btn-primary d-block mb-4 w-auto" data-bs-toggle="modal" data-bs-target="#AddEmployees">Add Employees</a>  
+                  <a class="btn btn-primary d-block mb-4 w-auto" data-bs-toggle="modal" data-bs-target="#addnewBuyer1">Step 1 - Add New Buyer</a>  
+                  <a class="btn btn-primary d-block mb-4 w-auto" data-bs-toggle="modal" data-bs-target="#addnewBuyer2">Step 2 - Add New Buyer</a>  
+                  <a class="btn btn-primary d-block mb-4 w-auto" data-bs-toggle="modal" data-bs-target="#addnewBuyer3">Step 2 - Add New Buyer (2)</a>  
+               </div>
+            </div>
+         </div>
+      </div>  
+
+      <!-- Modal -->
+      <div class="profile-modal modal fade" id="AddEmployees" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="modal-header">
+                     <h5 class="modal-title" id="exampleModalLabel">Add Employees</h5>
+                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+               </div>
+               <div class="modal-body">
+                  <form class="row g-3">
+                     <div class="col-12">
+                        <label for="fullName" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="fullName" placeholder="Enter Name">
+                     </div>
+                     <div class="col-md-12">
+                        <label class="form-label">Title</label>
+                        <select class="form-select" aria-label="Default select example">
+                              <option selected>Select Title</option>
+                              <option value="1">One</option>
+                              <option value="2">Two</option>
+                              <option value="3">Three</option>
+                        </select>
+                     </div>
+                     <div class="col-md-12">
+                        <label for="Phone" class="form-label">Phone</label>
+                        <input type="number" class="form-control" id="Phone" placeholder="Enter Phone">
+                     </div>
+                     <div class="col-md-12">
+                        <label for="eMail" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="eMail" placeholder="Enter Email">
+                     </div>  
+                     <div class="col-md-12">
+                        <div class="profile-modal-cta d-flex justify-content-end">
+                           <a href="#!" class="btn min-w-auto">Cancel</a>
+                           <a href="#!" class="btn btn-default">ADD</a>
+                        </div>
+                     </div>
+                  </form>
+               </div> 
+            </div>
+         </div>
+      </div>
+      <!-- Modal -->
+      <div class="profile-modal modal fade" id="addnewBuyer1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="modal-header">
+                     <h5 class="modal-title" id="exampleModalLabel">Step 1 - Add New Buyer</h5>
+                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+               </div>
+               <div class="modal-body">
+                  <div class="profile-modal-content">
+                     <h6>Buyer Email Address</h6>
+                     <p>Please enter the email address, first. The buyer you are trying to add may already be in our system</p>
+                  </div>
+                  <form class="row g-3"> 
+                     <div class="col-12">
+                        <label for="eMail" class="form-label">Checking Existing Entries</label>
+                        <input type="email" class="form-control" id="eMail" placeholder="Enter Email Address">
+                     </div>  
+                     <div class="col-12">
+                        <div class="profile-modal-cta d-flex justify-content-end">
+                           <a href="#!" class="btn min-w-auto">Cancel</a>
+                           <a href="#!" class="btn btn-default">Proceed</a>
+                        </div>
+                     </div>
+                  </form>
+               </div> 
+            </div>
+         </div>
+      </div>
+      <!-- Modal -->
+      <div class="profile-modal modal fade" id="addnewBuyer2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="modal-header">
+                     <h5 class="modal-title" id="exampleModalLabel">Step 2 - Add New Buyer</h5>
+                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+               </div>
+               <div class="modal-body">
+                  <div class="profile-modal-content">
+                     <h6>Existing Buyers</h6>
+                     <p>We've found 1 record(s) in the database which match(es) the email address you've entered. Please select one</p>
+                  </div> 
+                     <div class="existing-buyers-table table-responsive">
+                        <table class="table  table-bordered custom-accordion-table mb-0">
+                           <thead>
+                              <tr>
+                                 <th>Name</th>
+                                 <th>Company</th> 
+                             </tr>                                               
+                           </thead>
+                           <tbody>
+                              <tr>  
+                                 <td><div class="existing-buyer">Bernardo Stephano</div></td> 
+                                 <td>N/A</td> 
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div> 
+                  <div class="profile-modal-cta d-flex justify-content-end">
+                     <a href="#!" class="btn min-w-auto">Back</a>
+                     <a href="#!" class="btn btn-default">Add User</a>
+                  </div>
+               </div> 
+            </div>
+         </div>
+      </div>
+
+      <!-- Modal -->
+      <div class="profile-modal modal fade" id="addnewBuyer3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+         <div class="modal-dialog modal-dialog-cent ered">
+            <div class="modal-content">
+               <div class="modal-header">
+                     <h5 class="modal-title" id="exampleModalLabel">Step 2 - Add New Buyer</h5>
+                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+               </div>
+               <div class="modal-body">
+                  <form class="row g-3">
+                     <div class="col-lg-6">
+                        <label for="firstName" class="form-label">First Name</label>
+                        <input type="text" class="form-control" id="firstName">
+                     </div>
+                     <div class="col-lg-6">
+                        <label for="lastName" class="form-label">Last Name</label>
+                        <input type="text" class="form-control" id="lastName">
+                     </div>
+                     <div class="col-lg-6">
+                        <label for="companyName" class="form-label">Company Name</label>
+                        <input type="text" class="form-control" id="companyName">
+                     </div>
+                     <div class="col-lg-6">
+                        <label for="Address" class="form-label">Address</label>
+                        <input type="text" class="form-control" id="Address">
+                     </div>
+                     <div class="col-lg-6">
+                        <label for="eMail" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="eMail" placeholder="Enter Email">
+                     </div> 
+                     <div class="col-lg-6">
+                        <label for="Phone" class="form-label">Phone</label>
+                        <input type="number" class="form-control" id="Phone" placeholder="Enter Phone">
+                     </div> 
+                     <div class="col-lg-6">
+                        <label for="companyName2" class="form-label">Company</label>
+                        <input type="text" class="form-control" id="companyName2">
+                     </div>
+                     <div class="col-lg-6">
+                        <label for="Address2" class="form-label">Address Line 1</label>
+                        <input type="text" class="form-control" id="Address2">
+                     </div>
+                     <div class="col-lg-6">
+                        <label for="city" class="form-label">City</label>
+                        <input type="text" class="form-control" id="city">
+                     </div> 
+                     <div class="col-lg-6">
+                        <label for="postalCode" class="form-label">Postal Code</label>
+                        <input type="text" class="form-control" id="postalCode">
+                     </div>
+                     <div class="col-lg-6">
+                        <label class="form-label">Country</label>
+                        <select class="form-select" aria-label="Default select example">
+                              <option selected> </option>
+                              <option value="1">One</option>
+                              <option value="2">Two</option>
+                              <option value="3">Three</option>
+                        </select>
+                     </div> 
+                     <div class="col-lg-6">
+                        <label class="form-label">State</label>
+                        <select class="form-select" aria-label="Default select example">
+                              <option selected> </option>
+                              <option value="1">One</option>
+                              <option value="2">Two</option>
+                              <option value="3">Three</option>
+                        </select>
+                     </div> 
+                     <div class="col-lg-12">
+                        <div class="profile-modal-cta d-flex justify-content-end"> 
+                           <a href="#!" class="btn btn-default">Proceed</a>
+                        </div>
+                     </div>
+                  </form>
+               </div> 
+            </div>
+         </div>
+      </div>
+
+      
+ 
+ 
+
+      <!--  jquery Js  -->
+      <script src="include/js/jquery-3.7.1.min.js"></script>
+      <!--  Bootstrap Js  -->
+      <script src="include/js/bootstrap.bundle.min.js"></script>
+      <!-- Swiper JS -->
+      <script src="include/js/swiper-bundle.min.js"></script>
+      <!--  Write you custom Js here -->
+      <script src="include/js/custom.js"></script> 
+   </body>
+</html>

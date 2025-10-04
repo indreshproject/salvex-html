@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>Environmental Inclusion</title>
+      <link rel="icon" type="image/x-icon" href="include/images/fav-icon.svg">
+      <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+   </head>
+   <body>
+      <div class="page-outer-wrapper font-family-poppins grey-bg min-vh-100">
+         <!--============================== Header Start ==============================-->
+         <header id="header">
+            <nav class="navbar navbar-expand-xl">
+               <div class="container">
+                  <div class="nav-inside d-flex align-items-center justify-content-between">
+                     <a class="navbar-brand" href="#"><img src="include/images/logo.svg" alt="" /></a>
+                     <div class="flex-step-list d-flex flex-wrap align-items-lg-center flex-lg-grow-1 justify-content-lg-between">
+                        <div class="flex-step-item position-relative current">
+                           <div class="flex-step-box overflo-hidden d-inline-block fw-medium text-nowrap h-100 position-relative">
+                              <div class="flex-step-count d-flex align-items-center justify-content-center rounded-circle">
+                                 <span>1</span>
+                                 <img class="check" src="include/images/check-14x14.svg" alt="check icon" />
+                              </div>
+                              <div class="flex-step-txt text-capitalize position-relative">Contact Info</div>
+                           </div>
+                        </div>
+                        <div class="flex-step-item position-relative">
+                           <div class="flex-step-box overflo-hidden d-inline-block fw-medium text-nowrap h-100 position-relative ">
+                              <div class="flex-step-count d-flex align-items-center justify-content-center rounded-circle"><span>2</span>
+                                 <img class="check" src="include/images/check-14x14.svg" alt="check icon" />
+                              </div>
+                              <div class="flex-step-txt text-capitalize position-relative">Verify Your Email</div>
+                           </div>
+                        </div>
+                        <div class="flex-step-item position-relative">
+                           <div class="flex-step-box overflo-hidden d-inline-block fw-medium text-nowrap  h-100 position-relative ">
+                              <div class="flex-step-count d-flex align-items-center justify-content-center rounded-circle"><span>3</span>
+                                 <img class="check" src="include/images/check-14x14.svg" alt="check icon" />
+                              </div>
+                              <div class="flex-step-txt text-capitalize position-relative">Choose Interests</div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </nav>
+         </header>
+         <!--============================== Header End ==============================-->
+         <div class="registration-flow-container fw-medium">
+            <div class="container">
+               <div class="row">
+                  <div class="col-md-12">
+                     <div class="rfc-content-holder mx-auto">
+                        <div class="rf-head-row">
+                           <div class="rf-step-count d-flex align-items-center">Step <span class="rf-current">01</span> <span class="rf-total">/ 03</span></div>
+                           <h1>Create an account</h1>
+                           <div class="rf-label-box fw-medium text-green">Login Instead</div>
+                        </div>
+                        <form class="rf-form-row-group">
+                           <div class="form-floating-row d-flex flex-wrap">
+                              <div class="ff-column">                                 
+                                 <div class="form-floating custom-form-floating has-select-button">
+                                    <input type="text" class="form-control" id="regions" placeholder="Regions">
+                                    <label for="regions">Profile Picture</label>
+                                    <button type="button" class="select-button-box fw-medium text-green">
+                                       <input type="file" class="form-control" id="fileInput" aria-describedby="fileHelp" accept=".jpg, .jpeg, .png">Browse</button>
+                                 </div>
+                              </div>                              
+                           </div>
+                           <div class="form-floating-row d-flex flex-wrap">
+                              <div class="ff-column">
+                                 <div class="form-floating custom-form-floating">
+                                    <input type="text" class="form-control" id="firstName" value="First name" placeholder="First name">
+                                    <label for="firstName">First name</label>
+                                 </div>
+                              </div>
+                              <div class="ff-column">
+                                 <div class="form-floating custom-form-floating">
+                                    <input type="text" class="form-control" id="lastName" value="Last name" placeholder="Last name">
+                                    <label for="lastName">Last name</label>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="form-floating-row d-flex flex-wrap">
+                              <div class="ff-column">
+                                 <div class="form-floating custom-form-floating is-invalid">
+                                    <input type="email" class="form-control is-invalid" id="emailAddress" placeholder="Email Address">
+                                    <label for="emailAddress">Email Address</label>
+                                 </div>
+                                 <div class="invalid-feedback">Email Address</div>
+                              </div>                              
+                           </div>
+                           <div class="form-floating-row d-flex flex-wrap">
+                              <div class="ff-column">
+                                 <div class="form-floating custom-form-floating">
+                                    <select class="form-select" id="citySelect">
+                                       <option selected>City</option>
+                                       <option value="1">One</option>
+                                       <option value="2">Two</option>
+                                       <option value="3">Three</option>
+                                    </select>
+                                    <label for="floatingSelect">City</label>
+                                 </div>
+                              </div>
+                              <div class="ff-column">
+                                 <div class="form-floating custom-form-floating">
+                                    <select class="form-select" id="stateSelect">
+                                       <option selected>State</option>
+                                       <option value="1">One</option>
+                                       <option value="2">Two</option>
+                                       <option value="3">Three</option>
+                                    </select>
+                                    <label for="floatingSelect">State</label>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="form-floating-row d-flex flex-wrap">                              
+                              <div class="ff-column">
+                                 <div class="form-floating custom-form-floating">
+                                    <select class="form-select" id="countrySelect">
+                                       <option selected>Country</option>
+                                       <option value="1">One</option>
+                                       <option value="2">Two</option>
+                                       <option value="3">Three</option>
+                                    </select>
+                                    <label for="floatingSelect">Country</label>
+                                 </div>
+                              </div>
+                           </div>                           
+                           <div class="form-floating-row d-flex flex-wrap">
+                              <div class="ff-column">
+                                 <div class="form-floating custom-form-floating">
+                                    <input type="text" class="form-control" id="website" value="Website" placeholder="Website">
+                                    <label for="website">Website</label>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="form-floating-row d-flex flex-wrap">
+                              <div class="ff-column">
+                                 <div class="form-floating custom-form-floating">
+                                    <input type="password" class="form-control" id="floatingPassword"  placeholder="Password">
+                                    <label for="floatingPassword">Password</label>
+                                    <button type="button" class="show-password-btn" data-target="floatingPassword"><img src="include/images/eye-d.svg" alt="eye d"></button>
+                                 </div>
+                              </div>
+                              <div class="ff-column">
+                                 <div class="form-floating custom-form-floating">
+                                    <input type="password" class="form-control" id="floatingPassword2"  placeholder="Password">
+                                    <label for="floatingPassword">Confirm Password</label>
+                                    <button type="button" class="show-password-btn" data-target="floatingPassword2"><img src="include/images/eye-d.svg" alt="eye d"></button>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="rf-form-btn d-flex align-items-center justify-content-end">
+                              <a href="#" class="btn btn-default btn-lg">Continue</a>
+                           </div>
+                        </form>
+                     </div>                     
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <script src="include/js/jquery.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>

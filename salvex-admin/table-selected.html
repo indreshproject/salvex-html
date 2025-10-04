@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Salvex - Admin pannel</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+      <link href="include/css/style.css" rel="stylesheet" type="text/css">
+   </head>
+   <body>
+      <!--============================== Header Start ==============================-->
+      <header id="header">
+         <nav class="navbar navbar-expand-xl">
+            <div class="container-fluid">
+               <div class="nav-inside d-flex align-items-center justify-content-between">
+                  <a class="navbar-brand" href="#!"><img src="include/images/logo.svg" alt="" /></a>
+                  <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="mainNav">
+                     <div class="navbar-inside w-100 d-flex align-items-center">
+                        <ul class="navbar-nav">
+                           <li class="nav-item"><a class="nav-link" href="#!">Menu 1</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#!">Menu 2</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#!">Menu 3</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#!">Menu 4</a></li>
+                        </ul>
+                        <div class="header-search-box position-relative">
+                           <input class="w-100" type="search" placeholder="Enter Auction ID" />
+                           <img class="search__icon" src="include/images/search.svg" alt="" />
+                        </div>
+                     </div>
+                  </div>
+                  <div class="header-right d-flex flex-wrap">
+                     <div class="header-icon-item">
+                        <div class="header-notify-box w-100 h-100 position-relative">
+                           <span class="notify-count">12</span>
+                           <img src="include/images/bell.svg" alt="" />
+                        </div>
+                     </div>
+                     <div class="header-name-box fw-medium dropdown">
+                        <span class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Welcome, Chance Schleifer!</span> 
+                        <ul class="dropdown-menu dropdown-menu-end">
+                           <li><a class="dropdown-item" href="#!">Option 1</a></li>
+                           <li><a class="dropdown-item" href="#!">Option 2</a></li>
+                           <li><a class="dropdown-item" href="#!">Option 3</a></li>
+                        </ul>
+                     </div> 
+                  </div>
+               </div>
+            </div>
+         </nav>
+      </header>
+      <!--============================== Header End ==============================-->
+      <!--============================== Filter Container Start ==============================-->
+      <div class="filter-container d-flex align-items-center sticky-top">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-md-12 d-flex align-items-center flex-wrap justify-content-between">
+                  <div class="filter-title fw-medium text-capitalize">All Listings</div>
+                  <div class="filter-widget-right d-flex align-items-center flex-wrap">
+                     <div class="fw-item">
+
+                        <div class="filter-row d-flex align-items-center" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight">
+                           <svg  viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M2.39767 16.5C2.07751 16.5 1.81796 16.2357 1.81796 15.9097V1.09032C1.81796 0.764295 2.07751 0.5 2.39767 0.5C2.71784 0.5 2.97738 0.764295 2.97738 1.09032V15.9097C2.97738 16.2357 2.71784 16.5 2.39767 16.5Z" fill="currentColor"/>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M13.0226 15.9097C13.0226 16.2357 13.2822 16.5 13.6023 16.5C13.9225 16.5 14.182 16.2357 14.182 15.9097V1.09032C14.182 0.764295 13.9225 0.5 13.6023 0.5C13.2822 0.5 13.0226 0.764295 13.0226 1.09032V15.9097ZM0.57971 13.18H4.21565C4.53582 13.18 4.79536 12.9158 4.79536 12.5897C4.79536 12.2637 4.53582 11.9994 4.21565 11.9994H0.57971C0.259545 11.9994 0 12.2637 0 12.5897C0 12.9158 0.259545 13.18 0.57971 13.18Z" fill="currentColor"/>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M7.42029 15.9097C7.42029 16.2357 7.67983 16.5 8 16.5C8.32016 16.5 8.57971 16.2357 8.57971 15.9097V1.09032C8.57971 0.764295 8.32016 0.5 8 0.5C7.67983 0.5 7.42029 0.764295 7.42029 1.09032V15.9097ZM11.7843 13.18H15.4203C15.7405 13.18 16 12.9158 16 12.5897C16 12.2637 15.7405 11.9994 15.4203 11.9994H11.7843C11.4642 11.9994 11.2046 12.2637 11.2046 12.5897C11.2046 12.9158 11.4642 13.18 11.7843 13.18Z" fill="currentColor"/>
+                              <path d="M9.81798 5.00058H6.18204C5.86187 5.00058 5.60233 4.73629 5.60233 4.41027C5.60233 4.08424 5.86187 3.81995 6.18204 3.81995H9.81798C10.1381 3.81995 10.3977 4.08424 10.3977 4.41027C10.3977 4.73629 10.1381 5.00058 9.81798 5.00058Z" fill="currentColor"/>
+                           </svg>
+                           <span>Filters</span>                                    
+                        </div>
+                     </div>
+                     <div class="fw-item">
+                        <a href="#!" class="btn btn-default"><img src="include/images/plus-icon.svg" alt="" />Add a Listing</a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!--============================== Filter Container End ==============================-->
+      <!-- ============================= Table Container Start ============================ -->
+      <div class="table-container">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="tb-filter-row d-flex align-items-start justify-content-between">
+                     <div class="filter-tags d-flex align-items-start">
+                        <div class="filter-tag-title">Filters Applied :</div>
+                        <div class="tags">
+                           <span class="badge">Location : <span>United States</span>
+                           <img class="tag-close-icon" src="include/images/close-icon.svg" alt="">
+                           </span>
+                           <span class="badge">Date Added : <span>21/12/2021</span>
+                           <img class="tag-close-icon" src="include/images/close-icon.svg" alt="">
+                           </span> 
+                           <!-- <span class="badge">Date Added : <span>21/12/2021</span>
+                           <img class="tag-close-icon" src="include/images/close-icon.svg" alt="">
+                           </span>                              -->
+                        </div>
+                     </div>
+                     <div class="tb-filter-right d-flex align-items-center justify-content-end">
+                        <div class="showing-result-text">Showing 55 of 55 total results</div>
+                        <select class="form-select">
+                           <option selected>100</option>
+                           <option value="1">One</option>
+                           <option value="2">Two</option>
+                           <option value="3">Three</option>
+                        </select>
+                     </div>
+                  </div>
+                  <div class="selected-table-row d-flex justify-content-between">
+                    <div class="str-left d-flex align-items-center">
+                        <div class="form-check tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="checkAll" />
+                           <label class="form-check-label" for="checkAll"></label>
+                        </div>
+                        <div class="str-text">2 selected</div>
+                        <div class="str-clear-btn"><a href="#!">Clear all</a></div> 
+                    </div>
+                    <div class="str-right">
+                        <a href="#!" class="btn btn-link btn-red"><img src="include/images/trash-icon.svg" alt=""> Delete Selected</a>
+                    </div>
+                  </div>
+
+
+                  <div class="table-responsive position-relative">
+                     <div class="table-selected-count d-none align-items-center justify-content-between" >
+                        <div class="tsc-check-label d-flex align-items-center">
+                           <div class="tsc-checkbox">
+                              <div class="form-check tick-checkbox">
+                                 <input class="form-check-input" type="checkbox" value="" id="checkAll" />
+                                 <label class="form-check-label" for="checkAll"></label>
+                              </div>
+                           </div>
+                           <div class="link-label fw-medium">2 Selected</div>
+                           <div class="link-clear fw-medium">Clear all</div>
+                        </div>
+                        <div class="tsc-del-label d-flex align-items-center fw-medium">
+                           <a href="#!" class="d-flex align-items-center"><img src="include/images/trash.svg" alt="" />Delete Selected</a>
+                        </div>
+                     </div>
+                     <table class="table align-middle table-collapse-table">
+                        <thead>
+                           <tr>
+                              <th style="width:9.9%;">
+                                 <div class="d-flex align-items-center">
+                                    <div class="form-check tick-checkbox">
+                                       <input class="form-check-input" type="checkbox" value="" id="checkOne" />
+                                       <label class="form-check-label" for="checkOne"></label>
+                                    </div>
+                                    <span>Actions</span>
+                                 </div>
+                              </th>
+                              <!-- <th style="width: 7.7%;"></th> -->
+                              <th style="width:38.5%;">
+                                 <a href="#!" class="sort-by">
+                                    Listing
+                                    <div class="ascending-icon"></div>
+                                    <div class="descending-icon"></div>
+                                 </a>
+                              </th>
+                              <th style="width: 11.2%;">
+                                 <a href="#!" class="sort-by">
+                                    Location
+                                    <div class="ascending-icon"></div>
+                                    <div class="descending-icon"></div>
+                                 </a>
+                              </th>
+                              <th>
+                                 <a href="#!" class="sort-by">
+                                    Photos/Videos
+                                    <div class="ascending-icon"></div>
+                                    <div class="descending-icon active"></div>
+                                 </a>
+                              </th>
+                              <th style="width:180px;">
+                                 <a href="#!" class="sort-by">
+                                    Start Date
+                                    <div class="ascending-icon"></div>
+                                    <div class="descending-icon"></div>
+                                 </a>
+                              </th>
+                              <th style="width:200px;">
+                                 <a href="#!" class="sort-by">
+                                    End Date
+                                    <div class="ascending-icon"></div>
+                                    <div class="descending-icon"></div>
+                                 </a>
+                              </th>
+                              <th style="width: 50px;"></th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr>
+                              <td colspan="8">
+                                 <table class="table2">
+                                    <tr>
+                                       <td style="width:9.9%;">
+                                          <div class="td-action-btn-group d-flex align-items-center justify-content-between">
+                                             <div class="form-check tick-checkbox">
+                                                <input class="form-check-input" type="checkbox" value="" id="checkTwo" />
+                                                <label class="form-check-label" for="checkTwo"></label>
+                                             </div>
+                                             <div class="dropdown">
+                                                <a class="td-a-icon dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><img src="include/images/more-icon.svg" alt="" /></a>
+                                                <ul class="dropdown-menu">
+                                                   <li><a class="dropdown-item" href="#!">Option 1</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 2</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 3</a></li>
+                                                </ul>
+                                             </div>
+                                             <a href="#!" class="td-a-icon"><img src="include/images/message-circle-icon.svg" alt="" /></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:38.5%;">
+                                          <div class="td-text-box">EB Switch Subs , Wiring Subs, Plug & Shoot Subs, Bull Plugs, Baker Firing Heads & More</div>
+                                       </td>
+                                       <td style="width: 11.2%;">United States</td>
+                                       <td>
+                                          <div class="td-img-group d-flex align-items-center">
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <a href="#!" class="td-link-text d-flex align-items-center justify-content-center fw-semibold"><u>+23</u></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:60px;">
+                                          <a href="#expand1" class="detailToggle d-flex align-content-center justify-content-center">
+                                             <div class="td-toggle-icon mx-auto">
+                                                <img src="include/images/row-close-icon.svg" class="row-close" alt="" />
+                                                <img src="include/images/row-open-icon.svg" class="row-open" alt="" />
+                                             </div>
+                                          </a>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="8" class="no-pad">
+                                          <div class="detail-container" id="expand1">
+                                             <div class="d-flex flex-wrap w-100">
+                                                <div class="dt-text">Trader : <span class="fw-semibold">Gustavo Press</span> <a href="tel:+18322395361">+1 832-239-5361</a></div>
+                                                <!-- <div class="dt-text">Trader : <span class="fw-semibold">Gustavo Press</span> <a href="tel:+18322395361">+1 832-239-5361</a></div> -->
+                                             </div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td colspan="8">
+                                 <table class="table2">
+                                    <tr>
+                                       <td style="width:9.9%;">
+                                          <div class="td-action-btn-group d-flex align-items-center justify-content-between">
+                                             <div class="form-check tick-checkbox">
+                                                <input class="form-check-input" type="checkbox" value="" id="checkThree" />
+                                                <label class="form-check-label" for="checkThree"></label>
+                                             </div>
+                                             <div class="dropdown">
+                                                <a class="td-a-icon dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><img src="include/images/more-icon.svg" alt="" /></a>
+                                                <ul class="dropdown-menu">
+                                                   <li><a class="dropdown-item" href="#!">Option 1</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 2</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 3</a></li>
+                                                </ul>
+                                             </div>
+                                             <a href="#!" class="td-a-icon"><img src="include/images/message-circle-icon.svg" alt="" /></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:38.5%;">
+                                          <div class="td-text-box">EB Switch Subs , Wiring Subs, Plug & Shoot Subs, Bull Plugs, Baker Firing Heads & More</div>
+                                       </td>
+                                       <td style="width: 11.2%;">United States</td>
+                                       <td>
+                                          <div class="td-img-group d-flex align-items-center">
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <a href="#!" class="td-link-text d-flex align-items-center justify-content-center fw-semibold"><u>+23</u></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:60px;">
+                                          <a href="#expand2" class="detailToggle d-flex align-content-center justify-content-center">
+                                             <div class="td-toggle-icon mx-auto">
+                                                <img src="include/images/row-close-icon.svg" class="row-close" alt="" />
+                                                <img src="include/images/row-open-icon.svg" class="row-open" alt="" />
+                                             </div>
+                                          </a>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="8" class="no-pad">
+                                          <div class="detail-container" id="expand2">
+                                             <div class="dt-text">Trader : <span class="fw-semibold">Gustavo Press</span> <a href="tel:+18322395361">+1 832-239-5361</a></div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td colspan="8">
+                                 <table class="table2">
+                                    <tr>
+                                       <td style="width:9.9%;">
+                                          <div class="td-action-btn-group d-flex align-items-center justify-content-between">
+                                             <div class="form-check tick-checkbox">
+                                                <input class="form-check-input" type="checkbox" value="" id="checkFour" />
+                                                <label class="form-check-label" for="checkFour"></label>
+                                             </div>
+                                             <div class="dropdown">
+                                                <a class="td-a-icon dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><img src="include/images/more-icon.svg" alt="" /></a>
+                                                <ul class="dropdown-menu">
+                                                   <li><a class="dropdown-item" href="#!">Option 1</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 2</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 3</a></li>
+                                                </ul>
+                                             </div>
+                                             <a href="#!" class="td-a-icon"><img src="include/images/message-circle-icon.svg" alt="" /></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:38.5%;">
+                                          <div class="td-text-box">EB Switch Subs , Wiring Subs, Plug & Shoot Subs, Bull Plugs, Baker Firing Heads & More</div>
+                                       </td>
+                                       <td style="width: 11.2%;">United States</td>
+                                       <td>
+                                          <div class="td-img-group d-flex align-items-center">
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <a href="#!" class="td-link-text d-flex align-items-center justify-content-center fw-semibold"><u>+23</u></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:60px;">
+                                          <a href="#expand3" class="detailToggle d-flex align-content-center justify-content-center">
+                                             <div class="td-toggle-icon mx-auto">
+                                                <img src="include/images/row-close-icon.svg" class="row-close" alt="" />
+                                                <img src="include/images/row-open-icon.svg" class="row-open" alt="" />
+                                             </div>
+                                          </a>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="8" class="no-pad">
+                                          <div class="detail-container" id="expand3">
+                                             <div class="dt-text">Trader : <span class="fw-semibold">Gustavo Press</span> <a href="tel:+18322395361">+1 832-239-5361</a></div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td colspan="8">
+                                 <table class="table2">
+                                    <tr>
+                                       <td style="width:9.9%;">
+                                          <div class="td-action-btn-group d-flex align-items-center justify-content-between">
+                                             <div class="form-check tick-checkbox">
+                                                <input class="form-check-input" type="checkbox" value="" id="checkFive" />
+                                                <label class="form-check-label" for="checkFive"></label>
+                                             </div>
+                                             <div class="dropdown">
+                                                <a class="td-a-icon dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><img src="include/images/more-icon.svg" alt="" /></a>
+                                                <ul class="dropdown-menu">
+                                                   <li><a class="dropdown-item" href="#!">Option 1</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 2</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 3</a></li>
+                                                </ul>
+                                             </div>
+                                             <a href="#!" class="td-a-icon"><img src="include/images/message-circle-icon.svg" alt="" /></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:38.5%;">
+                                          <div class="td-text-box">EB Switch Subs , Wiring Subs, Plug & Shoot Subs, Bull Plugs, Baker Firing Heads & More</div>
+                                       </td>
+                                       <td style="width: 11.2%;">United States</td>
+                                       <td>
+                                          <div class="td-img-group d-flex align-items-center">
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <a href="#!" class="td-link-text d-flex align-items-center justify-content-center fw-semibold"><u>+23</u></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:60px;">
+                                          <a href="#expand4" class="detailToggle d-flex align-content-center justify-content-center">
+                                             <div class="td-toggle-icon mx-auto">
+                                                <img src="include/images/row-close-icon.svg" class="row-close" alt="" />
+                                                <img src="include/images/row-open-icon.svg" class="row-open" alt="" />
+                                             </div>
+                                          </a>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="8" class="no-pad">
+                                          <div class="detail-container" id="expand4">
+                                             <div class="dt-text">Trader : <span class="fw-semibold">Gustavo Press</span> <a href="tel:+18322395361">+1 832-239-5361</a></div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td colspan="8">
+                                 <table class="table2">
+                                    <tr>
+                                       <td style="width:9.9%;">
+                                          <div class="td-action-btn-group d-flex align-items-center justify-content-between">
+                                             <div class="form-check tick-checkbox">
+                                                <input class="form-check-input" type="checkbox" value="" id="checkSix" />
+                                                <label class="form-check-label" for="checkSix"></label>
+                                             </div>
+                                             <div class="dropdown">
+                                                <a class="td-a-icon dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><img src="include/images/more-icon.svg" alt="" /></a>
+                                                <ul class="dropdown-menu">
+                                                   <li><a class="dropdown-item" href="#!">Option 1</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 2</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 3</a></li>
+                                                </ul>
+                                             </div>
+                                             <a href="#!" class="td-a-icon"><img src="include/images/message-circle-icon.svg" alt="" /></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:38.5%;">
+                                          <div class="td-text-box">EB Switch Subs , Wiring Subs, Plug & Shoot Subs, Bull Plugs, Baker Firing Heads & More</div>
+                                       </td>
+                                       <td style="width: 11.2%;">United States</td>
+                                       <td>
+                                          <div class="td-img-group d-flex align-items-center">
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <a href="#!" class="td-link-text d-flex align-items-center justify-content-center fw-semibold"><u>+23</u></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:60px;">
+                                          <a href="#expand5" class="detailToggle d-flex align-content-center justify-content-center">
+                                             <div class="td-toggle-icon mx-auto">
+                                                <img src="include/images/row-close-icon.svg" class="row-close" alt="" />
+                                                <img src="include/images/row-open-icon.svg" class="row-open" alt="" />
+                                             </div>
+                                          </a>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="8" class="no-pad">
+                                          <div class="detail-container" id="expand5">
+                                             <div class="dt-text">Trader : <span class="fw-semibold">Gustavo Press</span> <a href="tel:+18322395361">+1 832-239-5361</a></div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td colspan="8">
+                                 <table class="table2">
+                                    <tr>
+                                       <td style="width:9.9%;">
+                                          <div class="td-action-btn-group d-flex align-items-center justify-content-between">
+                                             <div class="form-check tick-checkbox">
+                                                <input class="form-check-input" type="checkbox" value="" id="checkSeven" />
+                                                <label class="form-check-label" for="checkSeven"></label>
+                                             </div>
+                                             <div class="dropdown">
+                                                <a class="td-a-icon dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><img src="include/images/more-icon.svg" alt="" /></a>
+                                                <ul class="dropdown-menu">
+                                                   <li><a class="dropdown-item" href="#!">Option 1</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 2</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 3</a></li>
+                                                </ul>
+                                             </div>
+                                             <a href="#!" class="td-a-icon"><img src="include/images/message-circle-icon.svg" alt="" /></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:38.5%;">
+                                          <div class="td-text-box">EB Switch Subs , Wiring Subs, Plug & Shoot Subs, Bull Plugs, Baker Firing Heads & More</div>
+                                       </td>
+                                       <td style="width: 11.2%;">United States</td>
+                                       <td>
+                                          <div class="td-img-group d-flex align-items-center">
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <a href="#!" class="td-link-text d-flex align-items-center justify-content-center fw-semibold"><u>+23</u></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:60px;">
+                                          <a href="#expand6" class="detailToggle d-flex align-content-center justify-content-center">
+                                             <div class="td-toggle-icon mx-auto">
+                                                <img src="include/images/row-close-icon.svg" class="row-close" alt="" />
+                                                <img src="include/images/row-open-icon.svg" class="row-open" alt="" />
+                                             </div>
+                                          </a>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="8" class="no-pad">
+                                          <div class="detail-container" id="expand6">
+                                             <div class="dt-text">Trader : <span class="fw-semibold">Gustavo Press</span> <a href="tel:+18322395361">+1 832-239-5361</a></div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td colspan="8">
+                                 <table class="table2">
+                                    <tr>
+                                       <td style="width:9.9%;">
+                                          <div class="td-action-btn-group d-flex align-items-center justify-content-between">
+                                             <div class="form-check tick-checkbox">
+                                                <input class="form-check-input" type="checkbox" value="" id="checkSeven" />
+                                                <label class="form-check-label" for="checkSeven"></label>
+                                             </div>
+                                             <div class="dropdown">
+                                                <a class="td-a-icon dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><img src="include/images/more-icon.svg" alt="" /></a>
+                                                <ul class="dropdown-menu">
+                                                   <li><a class="dropdown-item" href="#!">Option 1</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 2</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 3</a></li>
+                                                </ul>
+                                             </div>
+                                             <a href="#!" class="td-a-icon"><img src="include/images/message-circle-icon.svg" alt="" /></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:38.5%;">
+                                          <div class="td-text-box">EB Switch Subs , Wiring Subs, Plug & Shoot Subs, Bull Plugs, Baker Firing Heads & More</div>
+                                       </td>
+                                       <td style="width: 11.2%;">United States</td>
+                                       <td>
+                                          <div class="td-img-group d-flex align-items-center">
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <a href="#!" class="td-link-text d-flex align-items-center justify-content-center fw-semibold"><u>+23</u></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:60px;">
+                                          <a href="#expand7" class="detailToggle d-flex align-content-center justify-content-center">
+                                             <div class="td-toggle-icon mx-auto">
+                                                <img src="include/images/row-close-icon.svg" class="row-close" alt="" />
+                                                <img src="include/images/row-open-icon.svg" class="row-open" alt="" />
+                                             </div>
+                                          </a>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="8" class="no-pad">
+                                          <div class="detail-container" id="expand7">
+                                             <div class="dt-text">Trader : <span class="fw-semibold">Gustavo Press</span> <a href="tel:+18322395361">+1 832-239-5361</a></div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td colspan="8">
+                                 <table class="table2">
+                                    <tr>
+                                       <td style="width:9.9%;">
+                                          <div class="td-action-btn-group d-flex align-items-center justify-content-between">
+                                             <div class="form-check tick-checkbox">
+                                                <input class="form-check-input" type="checkbox" value="" id="checkSeven" />
+                                                <label class="form-check-label" for="checkSeven"></label>
+                                             </div>
+                                             <div class="dropdown">
+                                                <a class="td-a-icon dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><img src="include/images/more-icon.svg" alt="" /></a>
+                                                <ul class="dropdown-menu">
+                                                   <li><a class="dropdown-item" href="#!">Option 1</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 2</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 3</a></li>
+                                                </ul>
+                                             </div>
+                                             <a href="#!" class="td-a-icon"><img src="include/images/message-circle-icon.svg" alt="" /></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:38.5%;">
+                                          <div class="td-text-box">EB Switch Subs , Wiring Subs, Plug & Shoot Subs, Bull Plugs, Baker Firing Heads & More</div>
+                                       </td>
+                                       <td style="width: 11.2%;">United States</td>
+                                       <td>
+                                          <div class="td-img-group d-flex align-items-center">
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <a href="#!" class="td-link-text d-flex align-items-center justify-content-center fw-semibold"><u>+23</u></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:60px;">
+                                          <a href="#expand8" class="detailToggle d-flex align-content-center justify-content-center">
+                                             <div class="td-toggle-icon mx-auto">
+                                                <img src="include/images/row-close-icon.svg" class="row-close" alt="" />
+                                                <img src="include/images/row-open-icon.svg" class="row-open" alt="" />
+                                             </div>
+                                          </a>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="8" class="no-pad">
+                                          <div class="detail-container" id="expand8">
+                                             <div class="dt-text">Trader : <span class="fw-semibold">Gustavo Press</span> <a href="tel:+18322395361">+1 832-239-5361</a></div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td colspan="8">
+                                 <table class="table2">
+                                    <tr>
+                                       <td style="width:9.9%;">
+                                          <div class="td-action-btn-group d-flex align-items-center justify-content-between">
+                                             <div class="form-check tick-checkbox">
+                                                <input class="form-check-input" type="checkbox" value="" id="checkSeven" />
+                                                <label class="form-check-label" for="checkSeven"></label>
+                                             </div>
+                                             <div class="dropdown">
+                                                <a class="td-a-icon dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><img src="include/images/more-icon.svg" alt="" /></a>
+                                                <ul class="dropdown-menu">
+                                                   <li><a class="dropdown-item" href="#!">Option 1</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 2</a></li>
+                                                   <li><a class="dropdown-item" href="#!">Option 3</a></li>
+                                                </ul>
+                                             </div>
+                                             <a href="#!" class="td-a-icon"><img src="include/images/message-circle-icon.svg" alt="" /></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:38.5%;">
+                                          <div class="td-text-box">EB Switch Subs , Wiring Subs, Plug & Shoot Subs, Bull Plugs, Baker Firing Heads & More</div>
+                                       </td>
+                                       <td style="width: 11.2%;">United States</td>
+                                       <td>
+                                          <div class="td-img-group d-flex align-items-center">
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <div class="td-img">
+                                                <img src="include/images/photo_img.png" alt="" />
+                                             </div>
+                                             <a href="#!" class="td-link-text d-flex align-items-center justify-content-center fw-semibold"><u>+23</u></a>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:185px;">
+                                          <div class="small-text">
+                                             21/12/2021 <br />
+                                             <small>Tiana Schleifer</small>
+                                          </div>
+                                       </td>
+                                       <td style="width:60px;">
+                                          <a href="#expand9" class="detailToggle d-flex align-content-center justify-content-center">
+                                             <div class="td-toggle-icon mx-auto">
+                                                <img src="include/images/row-close-icon.svg" class="row-close" alt="" />
+                                                <img src="include/images/row-open-icon.svg" class="row-open" alt="" />
+                                             </div>
+                                          </a>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="8" class="no-pad">
+                                          <div class="detail-container" id="expand9">
+                                             <div class="dt-text">Trader : <span class="fw-semibold">Gustavo Press</span> <a href="tel:+18322395361">+1 832-239-5361</a></div>
+                                          </div>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <div class="table-pagination">
+                    <ul class="pagination  justify-content-end">
+                     <li class="page-item">
+                       <a class="page-link disabled" href="#" aria-label="Previous">
+                         <svg width="8" height="14" viewBox="0 0 8 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                             <path d="M7 13L1 7L7 1"  stroke-linecap="round" stroke-linejoin="round"/>
+                          </svg>
+                       </a>
+                     </li>
+                     <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                     <li class="page-item"><a class="page-link" href="#">2</a></li>
+                     <li class="page-item">
+                       <a class="page-link" href="#" aria-label="Next">
+                         <svg width="8" height="14" viewBox="0 0 8 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                             <path d="M1 13L7 7L1 1"  stroke-linecap="round" stroke-linejoin="round"/>
+                       </svg>
+
+                       </a>
+                     </li>
+                   </ul>
+                 </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ============================= Table Container End ============================ -->
+      
+ 
+
+      <!-- ===================== filter modal Start ============== -->
+        <div class="offcanvas offcanvas-end custom-offcanvas-sm" tabindex="-1" id="offcanvasRight"
+            aria-labelledby="offcanvasRightLabel">
+            <div class="offcanvas-header co-head">
+                <h6>Filters</h6>
+                <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body co-body">
+                <div class="form-group">
+                    <label for="keyword" class="form-label">Keyword</label>
+                    <input type="text" class="form-control" id="keyword">
+                </div>
+                <div class="form-group">
+                    <label for="type" class="form-label">Type</label>
+                    <input type="text" class="form-control" id="type">
+                </div>
+                <div class="form-group">
+                    <label for="date" class="form-label">Date</label>
+                    <input type="text" class="form-control" id="date">
+                </div>
+            </div>
+            <div class="offcanvas-footer">
+                <a href="#!" class="btn btn-default btn-block">Apply Filters</a>
+            </div>
+        </div>
+      <!-- ===================== filter modal End ================ -->
+
+
+
+      <script src="include/js/jquery.min.js"></script>
+      <script src="include/js/bootstrap.bundle.min.js"></script>
+      <script src="include/js/main.js"></script> 
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>

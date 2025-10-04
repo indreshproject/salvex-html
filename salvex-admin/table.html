@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Salvex - Admin pannel</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+      <link href="include/css/style.css" rel="stylesheet" type="text/css">
+   </head>
+   <body>
+      <!--============================== Header Start ==============================-->
+      <header id="header">
+         <nav class="navbar navbar-expand-xl">
+            <div class="container-fluid">
+               <div class="nav-inside d-flex align-items-center justify-content-between">
+                  <a class="navbar-brand" href="#!"><img src="include/images/logo.svg" alt="" /></a>
+                  <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="mainNav">
+                     <div class="navbar-inside w-100 d-flex align-items-center">
+                        <ul class="navbar-nav">
+                           <li class="nav-item"><a class="nav-link" href="#!">Menu 1</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#!">Menu 2</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#!">Menu 3</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#!">Menu 4</a></li>
+                        </ul>
+                        <div class="header-search-box position-relative">
+                           <input class="w-100" type="search" placeholder="Enter Auction ID" />
+                           <img class="search__icon" src="include/images/search.svg" alt="" />
+                        </div>
+                     </div>
+                  </div>
+                  <div class="header-right d-flex flex-wrap">
+                     <div class="header-icon-item">
+                        <div class="header-notify-box w-100 h-100 position-relative">
+                           <span class="notify-count">12</span>
+                           <img src="include/images/bell.svg" alt="" />
+                        </div>
+                     </div>
+                     <div class="header-name-box fw-medium dropdown">
+                        <span class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Welcome, Chance Schleifer!</span> 
+                        <ul class="dropdown-menu dropdown-menu-end">
+                           <li><a class="dropdown-item" href="#!">Option 1</a></li>
+                           <li><a class="dropdown-item" href="#!">Option 2</a></li>
+                           <li><a class="dropdown-item" href="#!">Option 3</a></li>
+                        </ul>
+                     </div> 
+                  </div>
+               </div>
+            </div>
+         </nav>
+      </header>
+      <!--============================== Header End ==============================-->
+      <!--============================== Filter Container Start ==============================-->
+      <div class="filter-container d-flex align-items-center sticky-top">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-md-12 d-flex align-items-center flex-wrap justify-content-between">
+                  <div class="filter-title fw-medium text-capitalize">All Listings</div>
+                  <div class="filter-widget-right d-flex align-items-center flex-wrap">
+                     <div class="fw-item">
+
+                        <div class="filter-row d-flex align-items-center" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight">
+                           <svg  viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M2.39767 16.5C2.07751 16.5 1.81796 16.2357 1.81796 15.9097V1.09032C1.81796 0.764295 2.07751 0.5 2.39767 0.5C2.71784 0.5 2.97738 0.764295 2.97738 1.09032V15.9097C2.97738 16.2357 2.71784 16.5 2.39767 16.5Z" fill="currentColor"/>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M13.0226 15.9097C13.0226 16.2357 13.2822 16.5 13.6023 16.5C13.9225 16.5 14.182 16.2357 14.182 15.9097V1.09032C14.182 0.764295 13.9225 0.5 13.6023 0.5C13.2822 0.5 13.0226 0.764295 13.0226 1.09032V15.9097ZM0.57971 13.18H4.21565C4.53582 13.18 4.79536 12.9158 4.79536 12.5897C4.79536 12.2637 4.53582 11.9994 4.21565 11.9994H0.57971C0.259545 11.9994 0 12.2637 0 12.5897C0 12.9158 0.259545 13.18 0.57971 13.18Z" fill="currentColor"/>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M7.42029 15.9097C7.42029 16.2357 7.67983 16.5 8 16.5C8.32016 16.5 8.57971 16.2357 8.57971 15.9097V1.09032C8.57971 0.764295 8.32016 0.5 8 0.5C7.67983 0.5 7.42029 0.764295 7.42029 1.09032V15.9097ZM11.7843 13.18H15.4203C15.7405 13.18 16 12.9158 16 12.5897C16 12.2637 15.7405 11.9994 15.4203 11.9994H11.7843C11.4642 11.9994 11.2046 12.2637 11.2046 12.5897C11.2046 12.9158 11.4642 13.18 11.7843 13.18Z" fill="currentColor"/>
+                              <path d="M9.81798 5.00058H6.18204C5.86187 5.00058 5.60233 4.73629 5.60233 4.41027C5.60233 4.08424 5.86187 3.81995 6.18204 3.81995H9.81798C10.1381 3.81995 10.3977 4.08424 10.3977 4.41027C10.3977 4.73629 10.1381 5.00058 9.81798 5.00058Z" fill="currentColor"/>
+                           </svg>
+                           <span>Filters</span>                                    
+                        </div>
+                     </div>
+                     <div class="fw-item">
+                        <a href="#!" class="btn btn-default"><img src="include/images/plus-icon.svg" alt="" />Add a Listing</a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!--============================== Filter Container End ==============================-->
+      <!-- ============================= Table Container Start ============================ -->
+      <div class="table-container">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="tb-filter-row d-flex align-items-start justify-content-between">
+                     <div class="filter-tags d-flex align-items-start">
+                        <div class="filter-tag-title">Filters Applied :</div>
+                        <div class="tags">
+                           <span class="badge">Location : <span>United States</span>
+                           <img class="tag-close-icon" src="include/images/close-icon.svg" alt="">
+                           </span>
+                           <span class="badge">Date Added : <span>21/12/2021</span>
+                           <img class="tag-close-icon" src="include/images/close-icon.svg" alt="">
+                           </span> 
+                           <!-- <span class="badge">Date Added : <span>21/12/2021</span>
+                           <img class="tag-close-icon" src="include/images/close-icon.svg" alt="">
+                           </span>                              -->
+                        </div>
+                     </div>
+                     <div class="tb-filter-right d-flex align-items-center justify-content-end">
+                        <div class="showing-result-text">Showing 55 of 55 total results</div>
+                        <select class="form-select">
+                           <option selected>100</option>
+                           <option value="1">One</option>
+                           <option value="2">Two</option>
+                           <option value="3">Three</option>
+                        </select>
+                     </div>
+                  </div>
+                  <div class="table-responsive position-relative mt-3">
+                    <table class="table table-bordered custom-table mb-0">                        
+                        <thead>
+                          <tr>
+                            <th colspan="4" style="width:15.2%;">                                
+                                <div class="form-check tick-checkbox d-flex align-items-center">
+                                    <input class="form-check-input" type="checkbox" value="" id="checkOne" />
+                                    <label class="form-check-label" for="checkOne">Actions</label>
+                                </div>                                
+                            </th>
+                            <th style="width: 18.5%;">
+                                <a href="#!" class="sort-by">
+                                    Listing
+                                    <div class="ascending-icon"></div>
+                                    <div class="descending-icon"></div>
+                                </a>
+                            </th>
+                            <th style="width:200px;min-width: 195px;">
+                                <a href="#!" class="sort-by">
+                                    Trader
+                                    <div class="ascending-icon"></div>
+                                    <div class="descending-icon"></div>
+                                </a>
+                            </th>
+                            <th style="width:200px;min-width: 195px;">
+                                <a href="#!" class="sort-by">
+                                    Title
+                                    <div class="ascending-icon"></div>
+                                    <div class="descending-icon"></div>
+                                </a>
+                            </th>
+                            <th style="width:200px;min-width: 195px;">
+                                <a href="#!" class="sort-by">
+                                    Title
+                                    <div class="ascending-icon"></div>
+                                    <div class="descending-icon"></div>
+                                </a>
+                            </th>
+                            <th style="width: 70px;" class="text-end">
+                                <a href="#!" class="sort-by">
+                                    Title
+                                    <div class="ascending-icon"></div>
+                                    <div class="descending-icon"></div>
+                                </a>
+                            </th>
+                            <th style="width: 5.5%;" class="text-end">
+                                <a href="#!" class="sort-by">
+                                    Title
+                                    <div class="ascending-icon"></div>
+                                    <div class="descending-icon"></div>
+                                </a>
+                            </th>
+                            <th style="width: 8%;" class="text-end">
+                                <a href="#!" class="sort-by">
+                                    Title
+                                    <div class="ascending-icon"></div>
+                                    <div class="descending-icon"></div>
+                                </a>
+                            </th>
+                            <th class="text-end">
+                                Title
+                            </th>
+                            <th class="text-end">
+                                Title
+                            </th>
+                            <th>
+                                <a href="#!" class="sort-by">
+                                    Title
+                                    <div class="ascending-icon"></div>
+                                    <div class="descending-icon"></div>
+                                </a>
+                            </th>
+                            <th style="min-width:100px;width: 100px;">
+                                <a href="#!" class="sort-by">
+                                    Title
+                                    <div class="ascending-icon"></div>
+                                    <div class="descending-icon"></div>
+                                </a>
+                            </th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>
+                                <div class="d-flex align-items-center">
+                                    <div class="form-check tick-checkbox">
+                                        <input class="form-check-input" type="checkbox" value="" id="checkTwo" />
+                                        <label class="form-check-label" for="checkTwo"></label>
+                                    </div>
+                                    <div class="td-action-btn-group d-flex align-items-center justify-content-between">
+                                        <div class="dropdown">
+                                           <a class="td-a-icon dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><img src="include/images/more-icon.svg" alt="" /></a>
+                                           <ul class="dropdown-menu">
+                                               <li><a class="dropdown-item" href="#!">Option 1</a></li>
+                                               <li><a class="dropdown-item" href="#!">Option 2</a></li>
+                                               <li><a class="dropdown-item" href="#!">Option 3</a></li>
+                                             </ul>
+                                        </div> 
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="td-image-td"><img src="include/images/image--90.jpg" alt="" /></div>
+                            </td>
+                            <td>
+                                <div class="fw-medium"><em>Invoiced</em></div>
+                                <div class="td-tag">BD</div>
+                            </td>
+                            <td>
+                                <a href="#!" class="btn btn-primary btn-sm">More</a>
+                            </td>
+                            <td>
+                                <div class="fw-medium green-text">16" 109# Q125HC SLSF R3 Surplus Casing (16,184 Feet / 800 Metric Tons)</div>
+                                <p>16,184 Feet</p>
+                            </td>
+                            <td>
+                                <div class="fw-medium green-text">Michael Calcagno</div>
+                                <div>ENI</div>
+                                <div class="d-text-list d-flex align-items-center">
+                                    <div class="d-text-item"><em>50.85%</em></div>
+                                    <div class="d-text-item"><em>30/59</em></div>
+                                    <div class="d-text-item"><img src="include/images/green-mail.svg" alt="" /></div>
+                                </div>
+                                <div class="td-button-group">
+                                    <span class="tag-label rounded-pill green">60%</span>
+                                    <span class="tag-label rounded-pill blue">100%</span>
+                                    <span class="tag-label rounded-pill red">10%</span>
+                                </div>
+                                <div>EP Oil and Gas Managed</div>
+                                <div class="td-icon-list d-flex flex-wrap align-items-center">
+                                    <div class="td-icon-item">
+                                        <div class="td-icon-box"><img src="include/images/icon___1.svg" alt=""></div>
+                                    </div>
+                                    <div class="td-icon-item">
+                                        <div class="td-icon-box"><img src="include/images/icon__2.svg" alt=""></div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="table-responsive mb-0">
+                                    <table class="table table-borderless fw-medium no-padd-table">
+                                        <tr>
+                                            <td>T</td>
+                                            <td>:</td>
+                                            <td><em>Jose Garcia</em></td>
+                                        </tr>
+                                        <tr>
+                                            <td>TM</td>
+                                            <td>:</td>
+                                            <td><em>Tim Nguyen</em></td>
+                                        </tr>
+                                        <tr>
+                                            <td>BDM</td>
+                                            <td>:</td>
+                                            <td><em>Ben Williams</em></td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="fw-medium green-text">Gustavo Herwitz</div>
+                                <div>ENI</div>
+                                <div class="d-text-list d-flex align-items-center">
+                                    <div class="d-text-item fw-medium green-text-label"><em>100% (1)</em></div>
+                                    <div class="d-text-item fw-medium grey-text-label"><em>0% (0)</em></div>
+                                    <div class="d-text-item fw-medium red-text-label"><em>0% (0)</em></div>
+                                    <div class="d-text-item fw-medium"><img src="include/images/green-mail.svg" alt="" /></div>
+                                </div>
+                                
+                                <div class="td-button-group">
+                                    <span class="tag-label rounded-pill green">60%</span>
+                                    <span class="tag-label rounded-pill blue">100%</span>
+                                    <span class="tag-label rounded-pill red">10%</span>
+                                </div>
+                                <div>Houston, Texas</div>
+                            </td>
+                            <td class="text-end">63</td>
+                            <td class="text-end">N/A</td>
+                            <td>
+                                <div class="text-end">
+                                    <div class="fw-medium">$1,400,000.00</div>
+                                    <div class="td-light-text">11/03/22</div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="flex-table-row">
+                                    <div class="flex-table-item d-flex flex-nowrap align-items-start">
+                                        <div class="ft-txt-start">HB</div>
+                                        <div class="ft-dot">:</div>
+                                        <div class="ft-txt-end">
+                                            <div class="text-end w-100 d-flex flex-column">
+                                                <div class="fw-medium">$1,400,000.00</div>
+                                                <div class="td-light-text">11/03/22</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex-table-item d-flex flex-nowrap align-items-start">
+                                        <div class="ft-txt-start">SR</div>
+                                        <div class="ft-dot">:</div>
+                                        <div class="ft-txt-end">
+                                            <div class="text-end w-100 d-flex flex-column">
+                                                <div class="fw-medium">$1,400,000.00</div>
+                                                <div class="td-light-text">11/03/22</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex-table-item d-flex flex-nowrap align-items-start">
+                                        <div class="ft-txt-start">RV</div>
+                                        <div class="ft-dot">:</div>
+                                        <div class="ft-txt-end">
+                                            <div class="text-end w-100 d-flex flex-column">
+                                                <div class="fw-medium">$60,012.75</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="text-end">1%</td>
+                            <td>
+                                <div class="fw-medium">Amelia,</div>
+                                <div class="td-light-text">Louisiana</div>
+                            </td>
+                            <td>
+                                <div class="fw-medium">Casing and Tubulars</div>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td>
+                                <div class="d-flex align-items-center">
+                                    <div class="form-check tick-checkbox">
+                                        <input class="form-check-input" type="checkbox" value="" id="checkTwo" />
+                                        <label class="form-check-label" for="checkTwo"></label>
+                                    </div>
+                                    <div class="td-action-btn-group d-flex align-items-center justify-content-between">
+                                        <div class="dropdown">
+                                           <a class="td-a-icon dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><img src="include/images/more-icon.svg" alt="" /></a>
+                                           <ul class="dropdown-menu">
+                                               <li><a class="dropdown-item" href="#!">Option 1</a></li>
+                                               <li><a class="dropdown-item" href="#!">Option 2</a></li>
+                                               <li><a class="dropdown-item" href="#!">Option 3</a></li>
+                                             </ul>
+                                        </div> 
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="td-image-td"><img src="include/images/image--90.jpg" alt="" /></div>
+                            </td>
+                            <td>
+                                <div class="fw-medium"><em>Active</em></div>
+                                <div class="td-tag">BD</div>
+                            </td>
+                            <td>
+                                <a href="#!" class="btn btn-primary btn-sm">More</a>
+                            </td>
+                            <td>
+                                <div class="fw-medium green-text">12.9MW Kawasaki HFO/LNG Gas Turbine Plant (Complete Plant)</div>
+                                <p>1 Units</p>
+                            </td>
+                            <td>
+                                <div class="fw-medium green-text">Michael Calcagno</div>
+                                <div>MitoAuto Trading Co.,Ltd.</div>
+                                <div class="d-text-list d-flex align-items-center">
+                                    <div class="d-text-item"><em>0.00%</em></div>
+                                    <div class="d-text-item"><em>0/0</em></div>
+                                    <div class="d-text-item"><img src="include/images/green-mail.svg" alt="" /></div>
+                                </div>
+                                <div class="td-button-group">
+                                    <span class="tag-label rounded-pill green">100%</span>
+                                    <span class="tag-label rounded-pill blue">100%</span>
+                                    <span class="tag-label rounded-pill red disabled">0%</span>
+                                </div>
+                                <div>Energy</div>                                
+                            </td>
+                            <td>
+                                <div class="table-responsive mb-0">
+                                    <table class="table table-borderless fw-medium no-padd-table">
+                                        <tr>
+                                            <td>T</td>
+                                            <td>:</td>
+                                            <td><em>Ateeq Asar</em></td>
+                                        </tr>
+                                        <tr>
+                                            <td>BD</td>
+                                            <td>:</td>
+                                            <td><em>Business Development Pool</em></td>
+                                        </tr>
+                                        <tr>
+                                            <td>TM</td>
+                                            <td>:</td>
+                                            <td><em>Tim Nguyen</em></td>
+                                        </tr>
+                                        <tr>
+                                            <td>BDM</td>
+                                            <td>:</td>
+                                            <td><em>Ben Williams</em></td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="fw-medium green-text">Gustavo Herwitz</div>
+                                <div>ENI</div>
+                                <div class="d-text-list d-flex align-items-center">
+                                    <div class="d-text-item fw-medium green-text-label"><em>56% (10)</em></div>
+                                    <div class="d-text-item fw-medium grey-text-label"><em>11% (2)</em></div>
+                                    <div class="d-text-item fw-medium red-text-label"><em>33% (6)</em></div>
+                                    <div class="d-text-item fw-medium"><img src="include/images/green-mail.svg" alt="" /></div>
+                                </div>
+                                
+                                <div class="td-button-group">
+                                    <span class="tag-label rounded-pill green">60%</span>
+                                    <span class="tag-label rounded-pill blue">100%</span>
+                                    <span class="tag-label rounded-pill red">10%</span>
+                                </div>
+                                <div>Witham, United Kingdom</div>
+                            </td>
+                            <td class="text-end">39</td>
+                            <td class="text-end">$550,000.00</td>
+                            <td>
+                                <div class="text-end">
+                                    <div class="fw-medium">$0.00</div>
+                                    <div class="td-light-text">11/03/22</div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="flex-table-row">
+                                    <div class="flex-table-item d-flex flex-nowrap align-items-start">
+                                        <div class="ft-txt-start">HB</div>
+                                        <div class="ft-dot">:</div>
+                                        <div class="ft-txt-end">
+                                            <div class="text-end w-100 d-flex flex-column">
+                                                <div class="fw-medium">$1,700,000.00</div>
+                                                <div class="td-light-text">08/26/22</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex-table-item d-flex flex-nowrap align-items-start">
+                                        <div class="ft-txt-start">SR</div>
+                                        <div class="ft-dot">:</div>
+                                        <div class="ft-txt-end">
+                                            <div class="text-end w-100 d-flex flex-column">
+                                                <div class="fw-medium">$1,150,000.00</div>
+                                                <div class="td-light-text">08/04/21</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex-table-item d-flex flex-nowrap align-items-start">
+                                        <div class="ft-txt-start">WV</div>
+                                        <div class="ft-dot">:</div>
+                                        <div class="ft-txt-end">
+                                            <div class="text-end w-100 d-flex flex-column">
+                                                <div class="fw-medium">$15,000,000.00</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex-table-item d-flex flex-nowrap align-items-start">
+                                        <div class="ft-txt-start">RV</div>
+                                        <div class="ft-dot">:</div>
+                                        <div class="ft-txt-end">
+                                            <div class="text-end w-100 d-flex flex-column">
+                                                <div class="fw-medium">$50,000.00</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="text-end">0%</td>
+                            <td>
+                                <div class="fw-medium">Kasama-shi,</div>
+                                <div class="td-light-text">Japan</div>
+                            </td>
+                            <td>
+                                <div class="fw-medium">Gas Turbines and Generators</div>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td>
+                                <div class="d-flex align-items-center">
+                                    <div class="form-check tick-checkbox">
+                                        <input class="form-check-input" type="checkbox" value="" id="checkTwo" />
+                                        <label class="form-check-label" for="checkTwo"></label>
+                                    </div>
+                                    <div class="td-action-btn-group d-flex align-items-center justify-content-between">
+                                        <div class="dropdown">
+                                           <a class="td-a-icon dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><img src="include/images/more-icon.svg" alt="" /></a>
+                                           <ul class="dropdown-menu">
+                                               <li><a class="dropdown-item" href="#!">Option 1</a></li>
+                                               <li><a class="dropdown-item" href="#!">Option 2</a></li>
+                                               <li><a class="dropdown-item" href="#!">Option 3</a></li>
+                                             </ul>
+                                        </div> 
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="td-image-td"><img src="include/images/image--90.jpg" alt="" /></div>
+                            </td>
+                            <td>
+                                <div class="fw-medium"><em>Invoiced</em></div>
+                                <div class="td-tag">BD</div>
+                            </td>
+                            <td>
+                                <a href="#!" class="btn btn-primary btn-sm">More</a>
+                            </td>
+                            <td>
+                                <div class="fw-medium green-text">16" 109# Q125HC SLSF R3 Surplus Casing (16,184 Feet / 800 Metric Tons)</div>
+                                <p>16,184 Feet</p>
+                            </td>
+                            <td>
+                                <div class="fw-medium green-text">Michael Calcagno</div>
+                                <div>ENI</div>
+                                <div class="d-text-list d-flex align-items-center">
+                                    <div class="d-text-item"><em>50.85%</em></div>
+                                    <div class="d-text-item"><em>30/59</em></div>
+                                    <div class="d-text-item"><img src="include/images/green-mail.svg" alt="" /></div>
+                                </div>
+                                <div class="td-button-group">
+                                    <span class="tag-label rounded-pill green">60%</span>
+                                    <span class="tag-label rounded-pill blue">100%</span>
+                                    <span class="tag-label rounded-pill red">10%</span>
+                                </div>
+                                <div>EP Oil and Gas Managed</div>
+                                <div class="td-icon-list d-flex flex-wrap align-items-center">
+                                    <div class="td-icon-item">
+                                        <div class="td-icon-box"><img src="include/images/icon___1.svg" alt=""></div>
+                                    </div>
+                                    <div class="td-icon-item">
+                                        <div class="td-icon-box"><img src="include/images/icon__2.svg" alt=""></div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="table-responsive mb-0">
+                                    <table class="table table-borderless fw-medium no-padd-table">
+                                        <tr>
+                                            <td>T</td>
+                                            <td>:</td>
+                                            <td><em>Jose Garcia</em></td>
+                                        </tr>
+                                        <tr>
+                                            <td>TM</td>
+                                            <td>:</td>
+                                            <td><em>Tim Nguyen</em></td>
+                                        </tr>
+                                        <tr>
+                                            <td>BDM</td>
+                                            <td>:</td>
+                                            <td><em>Ben Williams</em></td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="fw-medium green-text">Gustavo Herwitz</div>
+                                <div>ENI</div>
+                                <div class="d-text-list d-flex align-items-center">
+                                    <div class="d-text-item fw-medium green-text-label"><em>100% (1)</em></div>
+                                    <div class="d-text-item fw-medium grey-text-label"><em>0% (0)</em></div>
+                                    <div class="d-text-item fw-medium red-text-label"><em>0% (0)</em></div>
+                                    <div class="d-text-item fw-medium"><img src="include/images/green-mail.svg" alt="" /></div>
+                                </div>
+                                
+                                <div class="td-button-group">
+                                    <span class="tag-label rounded-pill green">60%</span>
+                                    <span class="tag-label rounded-pill blue">100%</span>
+                                    <span class="tag-label rounded-pill red">10%</span>
+                                </div>
+                                <div>Houston, Texas</div>
+                            </td>
+                            <td class="text-end">63</td>
+                            <td class="text-end">N/A</td>
+                            <td>
+                                <div class="text-end">
+                                    <div class="fw-medium">$1,400,000.00</div>
+                                    <div class="td-light-text">11/03/22</div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="flex-table-row">
+                                    <div class="flex-table-item d-flex flex-nowrap align-items-start">
+                                        <div class="ft-txt-start">HB</div>
+                                        <div class="ft-dot">:</div>
+                                        <div class="ft-txt-end">
+                                            <div class="text-end w-100 d-flex flex-column">
+                                                <div class="fw-medium">$1,400,000.00</div>
+                                                <div class="td-light-text">11/03/22</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex-table-item d-flex flex-nowrap align-items-start">
+                                        <div class="ft-txt-start">SR</div>
+                                        <div class="ft-dot">:</div>
+                                        <div class="ft-txt-end">
+                                            <div class="text-end w-100 d-flex flex-column">
+                                                <div class="fw-medium">$1,400,000.00</div>
+                                                <div class="td-light-text">11/03/22</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex-table-item d-flex flex-nowrap align-items-start">
+                                        <div class="ft-txt-start">RV</div>
+                                        <div class="ft-dot">:</div>
+                                        <div class="ft-txt-end">
+                                            <div class="text-end w-100 d-flex flex-column">
+                                                <div class="fw-medium">$60,012.75</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="text-end">1%</td>
+                            <td>
+                                <div class="fw-medium">Amelia,</div>
+                                <div class="td-light-text">Louisiana</div>
+                            </td>
+                            <td>
+                                <div class="fw-medium">Casing and Tubulars</div>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td>
+                                <div class="d-flex align-items-center">
+                                    <div class="form-check tick-checkbox">
+                                        <input class="form-check-input" type="checkbox" value="" id="checkTwo" />
+                                        <label class="form-check-label" for="checkTwo"></label>
+                                    </div>
+                                    <div class="td-action-btn-group d-flex align-items-center justify-content-between">
+                                        <div class="dropdown">
+                                           <a class="td-a-icon dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><img src="include/images/more-icon.svg" alt="" /></a>
+                                           <ul class="dropdown-menu">
+                                               <li><a class="dropdown-item" href="#!">Option 1</a></li>
+                                               <li><a class="dropdown-item" href="#!">Option 2</a></li>
+                                               <li><a class="dropdown-item" href="#!">Option 3</a></li>
+                                             </ul>
+                                        </div> 
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="td-image-td"><img src="include/images/image--90.jpg" alt="" /></div>
+                            </td>
+                            <td>
+                                <div class="fw-medium"><em>Invoiced</em></div>
+                                <div class="td-tag">BD</div>
+                            </td>
+                            <td>
+                                <a href="#!" class="btn btn-primary btn-sm">More</a>
+                            </td>
+                            <td>
+                                <div class="fw-medium green-text">16" 109# Q125HC SLSF R3 Surplus Casing (16,184 Feet / 800 Metric Tons)</div>
+                                <p>16,184 Feet</p>
+                            </td>
+                            <td>
+                                <div class="fw-medium green-text">Michael Calcagno</div>
+                                <div>ENI</div>
+                                <div class="d-text-list d-flex align-items-center">
+                                    <div class="d-text-item"><em>50.85%</em></div>
+                                    <div class="d-text-item"><em>30/59</em></div>
+                                    <div class="d-text-item"><img src="include/images/green-mail.svg" alt="" /></div>
+                                </div>
+                                <div class="td-button-group">
+                                    <span class="tag-label rounded-pill green">60%</span>
+                                    <span class="tag-label rounded-pill blue">100%</span>
+                                    <span class="tag-label rounded-pill red">10%</span>
+                                </div>
+                                <div>EP Oil and Gas Managed</div>
+                                <div class="td-icon-list d-flex flex-wrap align-items-center">
+                                    <div class="td-icon-item">
+                                        <div class="td-icon-box"><img src="include/images/icon___1.svg" alt=""></div>
+                                    </div>
+                                    <div class="td-icon-item">
+                                        <div class="td-icon-box"><img src="include/images/icon__2.svg" alt=""></div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="table-responsive mb-0">
+                                    <table class="table table-borderless fw-medium no-padd-table">
+                                        <tr>
+                                            <td>T</td>
+                                            <td>:</td>
+                                            <td><em>Jose Garcia</em></td>
+                                        </tr>
+                                        <tr>
+                                            <td>TM</td>
+                                            <td>:</td>
+                                            <td><em>Tim Nguyen</em></td>
+                                        </tr>
+                                        <tr>
+                                            <td>BDM</td>
+                                            <td>:</td>
+                                            <td><em>Ben Williams</em></td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="fw-medium green-text">Gustavo Herwitz</div>
+                                <div>ENI</div>
+                                <div class="d-text-list d-flex align-items-center">
+                                    <div class="d-text-item fw-medium green-text-label"><em>100% (1)</em></div>
+                                    <div class="d-text-item fw-medium grey-text-label"><em>0% (0)</em></div>
+                                    <div class="d-text-item fw-medium red-text-label"><em>0% (0)</em></div>
+                                    <div class="d-text-item fw-medium"><img src="include/images/green-mail.svg" alt="" /></div>
+                                </div>
+                                
+                                <div class="td-button-group">
+                                    <span class="tag-label rounded-pill green">60%</span>
+                                    <span class="tag-label rounded-pill blue">100%</span>
+                                    <span class="tag-label rounded-pill red">10%</span>
+                                </div>
+                                <div>Houston, Texas</div>
+                            </td>
+                            <td class="text-end">63</td>
+                            <td class="text-end">N/A</td>
+                            <td>
+                                <div class="text-end">
+                                    <div class="fw-medium">$1,400,000.00</div>
+                                    <div class="td-light-text">11/03/22</div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="flex-table-row">
+                                    <div class="flex-table-item d-flex flex-nowrap align-items-start">
+                                        <div class="ft-txt-start">HB</div>
+                                        <div class="ft-dot">:</div>
+                                        <div class="ft-txt-end">
+                                            <div class="text-end w-100 d-flex flex-column">
+                                                <div class="fw-medium">$1,400,000.00</div>
+                                                <div class="td-light-text">11/03/22</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex-table-item d-flex flex-nowrap align-items-start">
+                                        <div class="ft-txt-start">SR</div>
+                                        <div class="ft-dot">:</div>
+                                        <div class="ft-txt-end">
+                                            <div class="text-end w-100 d-flex flex-column">
+                                                <div class="fw-medium">$1,400,000.00</div>
+                                                <div class="td-light-text">11/03/22</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex-table-item d-flex flex-nowrap align-items-start">
+                                        <div class="ft-txt-start">RV</div>
+                                        <div class="ft-dot">:</div>
+                                        <div class="ft-txt-end">
+                                            <div class="text-end w-100 d-flex flex-column">
+                                                <div class="fw-medium">$60,012.75</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="text-end">1%</td>
+                            <td>
+                                <div class="fw-medium">Amelia,</div>
+                                <div class="td-light-text">Louisiana</div>
+                            </td>
+                            <td>
+                                <div class="fw-medium">Casing and Tubulars</div>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                  </div>
+                  <div class="table-pagination mt-5">
+                    <ul class="pagination  justify-content-end">
+                     <li class="page-item">
+                       <a class="page-link disabled" href="#" aria-label="Previous">
+                         <svg width="8" height="14" viewBox="0 0 8 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                             <path d="M7 13L1 7L7 1"  stroke-linecap="round" stroke-linejoin="round"/>
+                          </svg>
+                       </a>
+                     </li>
+                     <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                     <li class="page-item"><a class="page-link" href="#">2</a></li>
+                     <li class="page-item">
+                       <a class="page-link" href="#" aria-label="Next">
+                         <svg width="8" height="14" viewBox="0 0 8 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                             <path d="M1 13L7 7L1 1"  stroke-linecap="round" stroke-linejoin="round"/>
+                       </svg>
+
+                       </a>
+                     </li>
+                   </ul>
+                 </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ============================= Table Container End ============================ -->
+      
+ 
+
+
+
+
+      <script src="include/js/jquery.min.js"></script>
+      <script src="include/js/bootstrap.bundle.min.js"></script>
+      <script src="include/js/main.js"></script> 
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>

@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="utf-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Salvex</title>
+   <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+   <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+   <!-- Swiper Css -->
+   <link rel="stylesheet" href="include/css/swiper-bundle.min.css" type="text/css" />
+   <link href="include/css/default.css" rel="stylesheet" type="text/css">
+   <link href="include/css/header.css" rel="stylesheet" type="text/css">
+   <link href="include/css/footer.css" rel="stylesheet" type="text/css">
+   <link href="include/css/style.css" rel="stylesheet" type="text/css">
+   <link href="include/css/brand.css" rel="stylesheet" type="text/css">
+   <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+   <style>
+      :root {
+         --brand-color1: #1A2981;
+         --brand-color2: #009EDE;
+         --brand-color3: #ccecf8;
+         --btn-text-color1: #FFF;
+         --btn-text-color2: #FFF;
+         --btn-text-color3: #000;
+      }
+   </style>
+</head>
+
+<body>
+   <!--============================== CONTENT CONTAINER START ==================================-->
+   <div class="content-contaner d-flex align-items-center">
+      <div class="container">
+         <div class="row">
+            <div class="col-sm-5 col-md-4 col-lg-3 mx-auto">
+               <a class="btn btn-brand-color1 d-block mb-4 w-auto" data-bs-toggle="offcanvas" href="#offcanvasChat"
+                  aria-controls="offcanvasChat">Chat Box</a>
+               <a class="btn btn-brand-color1 d-block mb-4 w-auto" data-bs-toggle="offcanvas" href="#offcanvasEdit1"
+                  aria-controls="offcanvasEdit1">Edit Listing</a>
+               <a class="btn btn-brand-color1 d-block mb-4 w-auto" data-bs-toggle="offcanvas" href="#offcanvasView"
+                  aria-controls="offcanvasView">View Listing</a>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!--============================== CONTENT CONTAINER END ====================================-->
+   <!--============================== Modal 1 Start ==============================-->
+   <div class="offcanvas offcanvas-dashboard offcanvas-end" tabindex="-1" id="offcanvasChat"
+      aria-labelledby="offcanvasRightLabel">
+      <div class="offcanvas-header">
+         <h5 id="offcanvasRightLabel">183044416-Caterpillar Excavator - Fire Damaged</h5>
+         <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body bg-grey">
+         ...
+      </div>
+   </div>
+   <!--============================== Modal 1 End ==============================-->
+   <!--============================== Modal 2 start ==============================-->
+   <div class="offcanvas offcanvas-dashboard offcanvas-end" tabindex="-1" id="offcanvasEdit1"
+      aria-labelledby="offcanvasRightLabel">
+      <div class="offcanvas-header justify-content-between">
+         <h5 id="offcanvasRightLabel">Edit Listing</h5>
+         <div class="d-flex align-items-center">
+            <a href="#!" class="btn btn-offcanvas">save</a>
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+         </div>
+      </div>
+      <div class="offcanvas-body p-0">
+         <div class="offcanvas-dashboard-tab">
+            <nav>
+               <div class="nav nav-tabs" id="nav-tab" role="tablist">
+                  <div class="nav-link active" id="nav-odt1-tab" data-bs-toggle="tab" data-bs-target="#nav-odt1"
+                     role="tab" aria-controls="nav-odt1" aria-selected="true">Product Information</div>
+                  <div class="nav-link" id="nav-odt2-tab" data-bs-toggle="tab" data-bs-target="#nav-odt2" role="tab"
+                     aria-controls="nav-odt2" aria-selected="false">Product Location</div>
+                  <div class="nav-link" id="nav-odt3-tab" data-bs-toggle="tab" data-bs-target="#nav-odt3" role="tab"
+                     aria-controls="nav-odt3" aria-selected="false">Product Pricing and Reserve</div>
+                  <div class="nav-link" id="nav-odt4-tab" data-bs-toggle="tab" data-bs-target="#nav-odt4" role="tab"
+                     aria-controls="nav-odt4" aria-selected="false">Images</div>
+                  <div class="nav-link" id="nav-odt5-tab" data-bs-toggle="tab" data-bs-target="#nav-odt5" role="tab"
+                     aria-controls="nav-odt5" aria-selected="false">Documents</div>
+               </div>
+            </nav>
+            <div class="tab-content" id="nav-tabContent">
+               <div class="tab-pane fade show active" id="nav-odt1" role="tabpanel" aria-labelledby="nav-odt1-tab">
+                  <div class="offcanvas-dashboard-body">
+                     <form class="row g-4">
+                        <div class="col-12">
+                           <label for="inputTitle" class="form-label">Title of Item</label>
+                           <input type="text" class="form-control" id="inputTitle">
+                        </div>
+                        <div class="col-md-6">
+                           <label for="inputQuantity" class="form-label">Quantity</label>
+                           <input type="number" class="form-control" id="inputQuantity">
+                        </div>
+                        <div class="col-md-6">
+                           <label for="inputUnit" class="form-label">Unit</label>
+                           <input type="number" class="form-control" id="inputUnit">
+                        </div>
+                        <div class="col-md-12">
+                           <label class="form-label">
+                              Description
+                              <span>Please provide a detailed description of the item you are selling. If you do not
+                                 have a detailed description or
+                                 you have submitted the information via email, please provide a brief description of the
+                                 item.</span>
+                           </label>
+                           <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                        </div>
+                        <div class="col-md-12">
+                           <label class="form-label">Condition</label>
+                           <select class="form-select" aria-label="Default select example">
+                              <option selected> </option>
+                              <option value="1">One</option>
+                              <option value="2">Two</option>
+                              <option value="3">Three</option>
+                           </select>
+                        </div>
+                        <div class="col-md-12">
+                           <label class="form-label">
+                              Condition Description
+                              <span>Please provide a brief description of why the item is available, any present damage,
+                                 age and how long it has been stored.</span>
+                           </label>
+                           <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                        </div>
+                     </form>
+                  </div>
+               </div>
+               <div class="tab-pane fade" id="nav-odt2" role="tabpanel" aria-labelledby="nav-odt2-tab">
+                  <div class="offcanvas-dashboard-body">
+                     <form class="row g-4">
+                        <div class="col-md-6">
+                           <label for="inputTitle1" class="form-label">Contact</label>
+                           <input type="text" class="form-control" id="inputTitle1">
+                        </div>
+                        <div class="col-md-6">
+                           <label for="inputTitle2" class="form-label">Company</label>
+                           <input type="text" class="form-control" id="inputTitle2">
+                        </div>
+                        <div class="col-md-6">
+                           <label for="inputPhone" class="form-label">Phone</label>
+                           <input type="number" class="form-control" id="inputPhone">
+                        </div>
+                        <div class="col-md-6">
+                           <label for="inputFax" class="form-label">Fax</label>
+                           <input type="number" class="form-control" id="inputFax">
+                        </div>
+                        <div class="col-md-6">
+                           <label for="inputEmail" class="form-label">Email</label>
+                           <input type="email" class="form-control" id="inputEmail">
+                        </div>
+                        <div class="col-md-6">
+                           <label for="inputAddress" class="form-label">Address</label>
+                           <input type="text" class="form-control" id="inputAddress">
+                        </div>
+                        <div class="col-md-6">
+                           <label for="inputCity" class="form-label">City</label>
+                           <input type="text" class="form-control" id="inputCity">
+                        </div>
+                        <div class="col-md-6">
+                           <label for="inputZip" class="form-label">Zip</label>
+                           <input type="number" class="form-control" id="inputZip">
+                        </div>
+                        <div class="col-md-6">
+                           <label class="form-label">State</label>
+                           <select class="form-select" aria-label="Default select example">
+                              <option selected> </option>
+                              <option value="1">One</option>
+                              <option value="2">Two</option>
+                              <option value="3">Three</option>
+                           </select>
+                        </div>
+                        <div class="col-md-6">
+                           <label class="form-label">Country</label>
+                           <select class="form-select" aria-label="Default select example">
+                              <option selected> </option>
+                              <option value="1">One</option>
+                              <option value="2">Two</option>
+                              <option value="3">Three</option>
+                           </select>
+                        </div>
+                     </form>
+                  </div>
+               </div>
+               <div class="tab-pane fade" id="nav-odt3" role="tabpanel" aria-labelledby="nav-odt3-tab">
+                  <div class="offcanvas-dashboard-body">
+                     <form class="row g-4">
+                        <div class="col-md-6">
+                           <label for="inputWholesaleValue" class="form-label">Wholesale Value</label>
+                           <div class="form-control-outer position-relative"><input type="text" class="form-control"
+                                 id="inputWholesaleValue">
+                              <div class="input-currency-tag">USD</div>
+                           </div>
+                        </div>
+                        <div class="col-md-6">
+                           <label for="inputRetailValue" class="form-label">Retail Value</label>
+                           <div class="form-control-outer position-relative"><input type="text" class="form-control"
+                                 id="inputRetailValue">
+                              <div class="input-currency-tag">USD</div>
+                           </div>
+                        </div>
+                        <div class="col-md-6">
+                           <label for="inputClaimPrice" class="form-label">Claim Price</label>
+                           <div class="form-control-outer position-relative"><input type="text" class="form-control"
+                                 id="inputClaimPrice">
+                              <div class="input-currency-tag">USD</div>
+                           </div>
+                        </div>
+                        <div class="col-md-6">
+                           <label for="inputReservePrice" class="form-label">Reserve Price</label>
+                           <div class="form-control-outer position-relative"><input type="text" class="form-control"
+                                 id="inputReservePrice">
+                              <div class="input-currency-tag">USD</div>
+                           </div>
+                        </div>
+                     </form>
+                  </div>
+               </div>
+               <div class="tab-pane fade" id="nav-odt4" role="tabpanel" aria-labelledby="nav-odt4-tab">
+                  <div class="offcanvas-dashboard-body">
+                     <div class="image-upload-box">
+                        <h6>Upload Images</h6>
+                        <div class="image-upload-input position-relative">
+                           <div class="image-upload-input-text text-center">
+                              <h6>+ Upload Images</h6>
+                              <p>Supported file format : Jpeg, Png</p>
+                           </div>
+                           <input class="form-control" type="file">
+                        </div>
+                        <div class="d-flex justify-content-end mt-4">
+                           <a href="#!" class="btn btn-brand-color2">Upload</a>
+                        </div>
+                     </div>
+                     <div class="offcanvas-body-divider"></div>
+                     <div class="uploaded-image-container">
+                        <h6>All Images</h6>
+                        <div class="uploaded-image-list d-flex flex-wrap">
+                           <div class="uploaded-image-item">
+                              <div class="uploaded-image-box">
+                                 <div class="uib-img position-relative"><img src="include/images/brand/uib-img.jpg"
+                                       alt="">
+                                    <div class="uib-img-title">Example_Title</div>
+                                 </div>
+                                 <div class="uib-icons-list d-flex flex-wrap">
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-1.svg"
+                                          alt=""></a>
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-2.svg"
+                                          alt=""></a>
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-3.svg"
+                                          alt=""></a>
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-4.svg"
+                                          alt=""></a>
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-5.svg"
+                                          alt=""></a>
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-6.svg"
+                                          alt=""></a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="uploaded-image-item">
+                              <div class="uploaded-image-box">
+                                 <div class="uib-img position-relative"><img src="include/images/brand/uib-img.jpg"
+                                       alt="">
+                                    <div class="uib-img-title">Example_Title</div>
+                                 </div>
+                                 <div class="uib-icons-list d-flex flex-wrap">
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-1.svg"
+                                          alt=""></a>
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-2.svg"
+                                          alt=""></a>
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-3.svg"
+                                          alt=""></a>
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-4.svg"
+                                          alt=""></a>
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-5.svg"
+                                          alt=""></a>
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-6.svg"
+                                          alt=""></a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="uploaded-image-item">
+                              <div class="uploaded-image-box">
+                                 <div class="uib-img position-relative"><img src="include/images/brand/uib-img.jpg"
+                                       alt="">
+                                    <div class="uib-img-title">Example_Title</div>
+                                 </div>
+                                 <div class="uib-icons-list d-flex flex-wrap">
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-1.svg"
+                                          alt=""></a>
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-2.svg"
+                                          alt=""></a>
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-3.svg"
+                                          alt=""></a>
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-4.svg"
+                                          alt=""></a>
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-5.svg"
+                                          alt=""></a>
+                                    <a href="#!" class="uib-icon-box"><img src="include/images/brand/uib-icon-6.svg"
+                                          alt=""></a>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="tab-pane fade" id="nav-odt5" role="tabpanel" aria-labelledby="nav-odt5-tab">
+                  <div class="offcanvas-dashboard-body">
+                     <form class="row g-4">
+                        <div class="col-md-12">
+                           <label class="form-label">Select a File Type</label>
+                           <select class="form-select" aria-label="Default select example">
+                              <option selected> </option>
+                              <option value="1">One</option>
+                              <option value="2">Two</option>
+                              <option value="3">Three</option>
+                           </select>
+                        </div>
+                        <div class="col-12">
+                           <label for="formFile" class="form-label">Select Document</label>
+                           <div class="custom-type-file position-relative d-flex flex-wrap">
+                              <div class="ctf-badge d-flex flex-wrap flex-grow-1">
+                                 <div class="ctf-badge-inner">File_type.PDF</div>
+                              </div>
+                              <a href="#!" class="ctf-cta flex-shrink-0">Upload</a>
+                              <input class="form-control" type="file" id="formFile">
+                           </div>
+                        </div>
+                        <div class="col-md-12">
+                           <label for="inputDocTitle" class="form-label">Document Title</label>
+                           <input type="text" class="form-control" id="inputDocTitle">
+                        </div>
+                        <div class="d-flex justify-content-end mt-4">
+                           <a href="#!" class="btn btn-brand-color2">Upload</a>
+                        </div>
+                     </form>
+                     <div class="offcanvas-body-divider"></div>
+                     <div class="uploaded-file-container">
+                        <h6>All Documents</h6>
+                        <div class="uploaded-file-list">
+                           <div class="uploaded-file-item">
+                              <div class="uploaded-file-box d-flex justify-content-between">
+                                 <div class="ufb-content d-flex flex-grow-1">
+                                    <div class="ufb-icon"><img src="include/images/brand/pdf-icon.svg" alt=""></div>
+                                    <div class="ufb-file-name align-self-center">Filename..._01.pdf</div>
+                                 </div>
+                                 <a href="#!" class="ufb-trash-box align-self-center flex-shrink-0"><img
+                                       src="include/images/brand/trash.svg" alt=""></a>
+                              </div>
+                           </div>
+                           <div class="uploaded-file-item">
+                              <div class="uploaded-file-box d-flex justify-content-between">
+                                 <div class="ufb-content d-flex flex-grow-1">
+                                    <div class="ufb-icon"><img src="include/images/brand/pdf-icon.svg" alt=""></div>
+                                    <div class="ufb-file-name align-self-center">Filename..._01.pdf</div>
+                                 </div>
+                                 <a href="#!" class="ufb-trash-box align-self-center flex-shrink-0"><img
+                                       src="include/images/brand/trash.svg" alt=""></a>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!--============================== Modal 2 end ==============================-->
+   <!--============================== Modal 3 start ==============================-->
+   <div class="offcanvas offcanvas-dashboard offcanvas-end" tabindex="-1" id="offcanvasView"
+      aria-labelledby="offcanvasRightLabel">
+      <div class="offcanvas-header border-bottom">
+         <h5 id="offcanvasRightLabel">183034235 - MIRO: BSM Ball Jacket Valves</h5>
+         <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body p-0">
+         <div class="offcanvas-view-listing">
+            <div class="ovl-content-outer">
+               <div class="ovl-content d-flex flex-wrap">
+                  <div class="ovl-box w-100">
+                     <h6>Title of Item</h6>
+                     <p>MIRO: BSM Ball Jacket Valves</p>
+                  </div>
+                  <div class="ovl-box w-100">
+                     <h6>Description</h6>
+                     <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown
+                        printer took a galley of type and scrambled it to make a type specimen book.</p>
+                  </div>
+                  <div class="ovl-box">
+                     <h6>Posted On</h6>
+                     <p>Jul-11-2023, 9:37:2 9 AM CST</p>
+                  </div>
+                  <div class="ovl-box">
+                     <h6>Quantity</h6>
+                     <p>18 Piece</p>
+                  </div>
+                  <div class="ovl-box">
+                     <h6>Status</h6>
+                     <p>Active</p>
+                  </div>
+                  <div class="ovl-box">
+                     <h6>Category</h6>
+                     <p>MIRO</p>
+                  </div>
+                  <div class="ovl-box w-100">
+                     <h6>Condition</h6>
+                     <p>sv</p>
+                     <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown
+                        printer took a galley of type and scrambled it to make a type specimen book.</p>
+                  </div>
+                  <div class="ovl-box">
+                     <h6>Carbon Footprint</h6>
+                     <p>96.80 Tons CO2</p>
+                  </div>
+                  <div class="ovl-box">
+                     <h6>Business Unit</h6>
+                     <p>USA Texas</p>
+                  </div>
+               </div>
+            </div>
+            <div class="ovl-content-outer">
+               <h5>Product Location</h5>
+               <div class="ovl-content d-flex flex-wrap">
+                  <div class="ovl-box w-100">
+                     <h6>Ryan Schleifer</h6>
+                     <p>Vallourec</p>
+                  </div>
+                  <div class="ovl-box">
+                     <h6>Phone</h6>
+                     <p>+1 333 333 4444</p>
+                  </div>
+                  <div class="ovl-box">
+                     <h6>Email</h6>
+                     <p>RyanSchleifer@email.com</p>
+                  </div>
+                  <div class="ovl-box">
+                     <h6>Address</h6>
+                     <p>203, Address Line 1,<br>
+                        City_name, State_name 100001, United States</p>
+                  </div>
+               </div>
+            </div>
+            <div class="ovl-content-outer">
+               <h5>Product Pricing and Reserve</h5>
+               <div class="ovl-content d-flex flex-wrap">
+                  <div class="ovl-box">
+                     <h6>Wholesale Value</h6>
+                     <p>$50,000</p>
+                  </div>
+                  <div class="ovl-box">
+                     <h6>Retail Value</h6>
+                     <p>$70,000</p>
+                  </div>
+                  <div class="ovl-box">
+                     <h6>Claim Price</h6>
+                     <p>$55,000</p>
+                  </div>
+                  <div class="ovl-box">
+                     <h6>Reserve Price</h6>
+                     <p>$60,000</p>
+                  </div>
+               </div>
+            </div>
+            <div class="ovl-content-outer">
+               <h5>Images</h5>
+               <div class="uploaded-image-list d-flex flex-wrap">
+                  <div class="uploaded-image-item">
+                     <div class="uploaded-image-box">
+                        <div class="uib-img position-relative"><img src="include/images/brand/uib-img.jpg" alt="">
+                           <div class="uib-img-title">Example_Title</div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="uploaded-image-item">
+                     <div class="uploaded-image-box">
+                        <div class="uib-img position-relative"><img src="include/images/brand/uib-img.jpg" alt="">
+                           <div class="uib-img-title">Example_Title</div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="uploaded-image-item">
+                     <div class="uploaded-image-box">
+                        <div class="uib-img position-relative"><img src="include/images/brand/uib-img.jpg" alt="">
+                           <div class="uib-img-title">Example_Title</div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="uploaded-image-item">
+                     <div class="uploaded-image-box">
+                        <div class="uib-img position-relative"><img src="include/images/brand/uib-img.jpg" alt="">
+                           <div class="uib-img-title">Example_Title</div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="ovl-content-outer">
+               <h5>Documents</h5>
+               <div class="uploaded-file-list">
+                  <div class="uploaded-file-item">
+                     <div class="uploaded-file-box d-flex justify-content-between">
+                        <div class="ufb-content d-flex flex-grow-1">
+                           <div class="ufb-icon"><img src="include/images/brand/pdf-icon.svg" alt=""></div>
+                           <div class="ufb-file-name align-self-center">Filename..._01.pdf</div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="uploaded-file-item">
+                     <div class="uploaded-file-box d-flex justify-content-between">
+                        <div class="ufb-content d-flex flex-grow-1">
+                           <div class="ufb-icon"><img src="include/images/brand/pdf-icon.svg" alt=""></div>
+                           <div class="ufb-file-name align-self-center">Filename..._01.pdf</div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!--============================== Modal 3 End ==============================-->
+
+   <a href="#!" class="go-top show" hidden><img src="include/images/arrow-up.svg" alt="" /></a>
+   <script src="include/js/main.js"></script>
+   <script src="include/js/bootstrap.min.js"></script>
+   <!-- Swiper JS -->
+   <script src="include/js/swiper-bundle.min.js"></script>
+   <script src="include/js/custom.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,2371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="utf-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Salvex</title>
+   <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+   <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+   <!-- Swiper Css -->
+   <link rel="stylesheet" href="include/css/swiper-bundle.min.css" type="text/css" />
+   <link href="include/css/default.css" rel="stylesheet" type="text/css">
+   <link href="include/css/header.css" rel="stylesheet" type="text/css">
+   <link href="include/css/footer.css" rel="stylesheet" type="text/css">
+   <link href="include/css/style.css" rel="stylesheet" type="text/css">
+   <link href="include/css/brand.css" rel="stylesheet" type="text/css">
+   <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+   <style>
+      :root {
+         --brand-color1: #1A2981;
+         --brand-color2: #009EDE;
+         --brand-color3: #ccecf8;
+         --btn-text-color1: #FFF;
+         --btn-text-color2: #FFF;
+         --btn-text-color3: #000;
+      }
+   </style>
+</head>
+
+<body>
+   <!--============================== Header Start ==============================-->
+   <header id="brandHeader">
+      <div class="header-main-container">
+         <nav class="navbar navbar-expand-xl">
+            <div class="container-fluid">
+               <div class="nav-inside position-relative flex-wrap d-flex align-items-center">
+                  <a class="navbar-brand" href="#!">
+                     <img src="include/images/brand/vallourec-logo.svg" alt="" />
+                  </a>
+                  <button class="nav-icon" type="button" data-bs-toggle="modal" data-bs-target="#categoriesCollapse">
+                     <span></span>
+                     <span></span>
+                     <span></span>
+                     <span></span>
+                     <span></span>
+                     <span></span>
+                  </button>
+                  <div class="navbar-collapse flex-grow-0 d-none d-xl-block">
+                     <div class="navbar-inside ml-auto">
+                        <ul class="navbar-nav">
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!" onclick="toggleVisibility('dropDownCategories');">
+                                 Categories
+                                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3.5 7.25L7 10.75L10.5 7.25" stroke-linecap="round"
+                                       stroke-linejoin="round" />
+                                 </svg>
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!" onclick="toggleVisibility('dropDownRegions');">
+                                 Regions
+                                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3.5 7.25L7 10.75L10.5 7.25" stroke-linecap="round"
+                                       stroke-linejoin="round" />
+                                 </svg>
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">About Us</a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">Sustainability</a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="search-box-icon d-xl-none d-flex">
+                     <div class="sbi-search-icon align-items-center justify-content-center">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path
+                              d="M9.16667 15.8333C12.8486 15.8333 15.8333 12.8486 15.8333 9.16667C15.8333 5.48477 12.8486 2.5 9.16667 2.5C5.48477 2.5 2.5 5.48477 2.5 9.16667C2.5 12.8486 5.48477 15.8333 9.16667 15.8333Z"
+                              stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                           <path d="M17.5 17.5L13.875 13.875" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                              stroke-linejoin="round" />
+                        </svg>
+                     </div>
+                     <div class="sbi-close-icon align-items-center justify-content-center">
+                        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path d="M13.8477 1.23047L1.84766 13.2305" stroke="white" stroke-width="1.5"
+                              stroke-linecap="round" stroke-linejoin="round" />
+                           <path d="M1.84766 1.23047L13.8477 13.2305" stroke="white" stroke-width="1.5"
+                              stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                     </div>
+                  </div>
+                  <div class="header-right d-flex align-items-center flex-grow-1">
+                     <div class="header-search-box flex-grow-1 ms-auto dropdown position-static">
+                        <div class="header-search-box d-flex align-items-center flex-grow-1 ms-auto dropdown-toggle"
+                           data-bs-toggle="dropdown" aria-expanded="false">
+                           <svg viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <g>
+                                 <path
+                                    d="M9.20475 15.8333C12.8867 15.8333 15.8714 12.8486 15.8714 9.16667C15.8714 5.48477 12.8867 2.5 9.20475 2.5C5.52285 2.5 2.53809 5.48477 2.53809 9.16667C2.53809 12.8486 5.52285 15.8333 9.20475 15.8333Z"
+                                    stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                 <path d="M17.5381 17.5L13.9131 13.875" stroke-width="1.5" stroke="white"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                              </g>
+                           </svg>
+                           <input type="text" class="search-input" placeholder="Search Commercial Products for Sale" />
+                        </div>
+                        <div class="dropdown-menu full-width-dropdown-menu dropdown-menu-end">
+                           <div class="fwdm-head">
+                              <h3>Test</h3>
+                           </div>
+                           <div class="fwdm-body" data-simplebar>
+                              <div class="fwdm-inner-content d-flex flex-wrap">
+                                 <div class="fwdm-box">
+                                    <h4>Search in Category</h4>
+                                    <ul class="fwdm-list">
+                                       <li><a href="#!">Agriculture and Food (40)</a></li>
+                                       <li><a href="#!">Aviation (525)</a></li>
+                                       <li><a href="#!">Building Materials (123)</a></li>
+                                       <li><a href="#!">Chemicals, Minerals, Fertilizers and Plastics
+                                             (81)</a></li>
+                                       <li><a href="#!">Commercial Equipment (365)</a></li>
+                                       <li><a href="#!">Computers & Peripherals (48)</a></li>
+                                       <li><a href="#!">Consumer Goods (235)</a></li>
+                                       <li><a href="#!">Electrical Utilities & Downstream (111)</a></li>
+                                       <li><a href="#!">Heavy Equipment (127)</a></li>
+                                       <li><a href="#!">Marine (61)</a></li>
+                                       <li><a href="#!">Metals (29)</a></li>
+                                       <li><a href="#!">Oil and Gas (1226)</a></li>
+                                       <li><a href="#!">Paper & Pulp (7)</a></li>
+                                       <li><a href="#!">Pipe (605)</a></li>
+                                       <li><a href="#!">Refinery Plant (1)</a></li>
+                                    </ul>
+                                 </div>
+                                 <div class="fwdm-box">
+                                    <h4>Search in Region</h4>
+                                    <ul class="fwdm-list">
+                                       <li><a href="#!">United States (1505)</a></li>
+                                       <li><a href="#!">Africa (196)</a></li>
+                                       <li><a href="#!">Americas (282)</a></li>
+                                       <li><a href="#!">Asia-Pacific (265)</a></li>
+                                       <li><a href="#!">Europe (401)</a></li>
+                                       <li><a href="#!">Middle East (232)</a></li>
+                                       <li><a href="#!">South America (20)</a></li>
+                                       <li><a href="#!">Central America (45)</a></li>
+                                    </ul>
+                                 </div>
+                                 <div class="fwdm-box">
+                                    <h4>Search in Manufacturer</h4>
+                                    <ul class="fwdm-list">
+                                       <li><a href="#!">Airbus (38)</a></li>
+                                       <li><a href="#!">ATR (10)</a></li>
+                                       <li><a href="#!">Baker Hughes (15)</a></li>
+                                       <li><a href="#!">BMW (13)</a></li>
+                                       <li><a href="#!">Boeing (97)</a></li>
+                                       <li><a href="#!">Bombardier (10)</a></li>
+                                       <li><a href="#!">Cameron (15)</a></li>
+                                       <li><a href="#!">Caterpillar (20)</a></li>
+                                       <li><a href="#!">Cessna Aircraft Company (13)</a></li>
+                                       <li><a href="#!">CFM International (14)</a></li>
+                                       <li><a href="#!">Eaton (13)</a></li>
+                                       <li><a href="#!">General Electric (22)</a></li>
+                                       <li><a href="#!">Honeywell (41)</a></li>
+                                       <li><a href="#!">HONEYWELL AEROSPACE (15)</a></li>
+                                       <li><a href="#!">NOV (15)</a></li>
+                                    </ul>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <a href="#!" class="header-btn d-none d-xl-block">
+                        Login
+                     </a>
+                  </div>
+               </div>
+            </div>
+         </nav>
+      </div>
+      <div class="header-dashboard d-flex align-items-center">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-12">
+                  <div class="hd-container d-flex justify-content-between align-items-center">
+                     <div class="hd-left">
+                        <div class="hd-text">Welcome, Ankur</div>
+                     </div>
+                     <div class="hd-right">
+                        <ul class="header-dashboard-nav navbar-nav flex-row">
+                           <li class="nav-item header-dashboard-nav-item">
+                              <a href="#!" class="header-dashboard-nav-link nav-link">Dashboard</a>
+                           </li>
+                           <li class="nav-item header-dashboard-nav-item dropdown">
+                              <a class="header-dashboard-nav-link nav-link" href="#">My Account</a>
+                              <ul class="dropdown-menu">
+                                 <li><a class="dropdown-item" href="#">Dropdown 1</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 2</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 3</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 4</a></li>
+                              </ul>
+                           </li>
+                           <li class="nav-item header-dashboard-nav-item dropdown">
+                              <a class="header-dashboard-nav-link nav-link" href="#">Selling</a>
+                              <ul class="dropdown-menu">
+                                 <li><a class="dropdown-item" href="#">Dropdown 1</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 2</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 3</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 4</a></li>
+                              </ul>
+                           </li>
+                           <li class="nav-item header-dashboard-nav-item dropdown">
+                              <a class="header-dashboard-nav-link nav-link" href="#">Company</a>
+                              <ul class="dropdown-menu">
+                                 <li><a class="dropdown-item" href="#">Dropdown 1</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 2</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 3</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 4</a></li>
+                              </ul>
+                           </li>
+                           <li class="nav-item header-dashboard-nav-item">
+                              <a href="#!" class="header-dashboard-nav-link nav-link">Logout</a>
+                           </li>
+                        </ul>
+
+                        <div class="header-dashboard-cta d-xl-none" type="button" data-bs-toggle="modal"
+                           data-bs-target="#categoriesCollapse">
+                           Dashboard
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </header>
+   <!-- =========================== categories dropdown start ========================= -->
+   <div class="custom-dropdown-menu" id="dropDownCategories">
+      <div class="cdm-upper">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-md-12">
+                  <ul class="categories-nav-list d-flex flex-wrap">
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Agriculture and Food (36)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">Beer, Wine & Spirits <span>(4)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Beverage Products Retail Pack <span>(4)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Coffee & Tea <span>(2)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Food Additive & Ingredients <span>(2)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Grocery Store <span>(2)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Aviation (554)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">Aircraft Parts <span>(442)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Boeing 737 <span>(9)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Planes & Jets <span>(33)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Building Materials (105)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">A/C Units<span>(12)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Flooring Materials<span>(8)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Tile<span>(13)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Chemicals, Minerals, Fertilizers and Plastics (93)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">A/C Units<span>(12)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Flooring Materials<span>(8)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Tile<span>(13)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Aviation (554)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">Aircraft Parts <span>(442)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Boeing 737 <span>(9)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Planes & Jets <span>(33)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Agriculture and Food (36)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">Beer, Wine & Spirits <span>(4)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Beverage Products Retail Pack <span>(4)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Coffee & Tea <span>(2)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Food Additive & Ingredients <span>(2)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Grocery Store <span>(2)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Aviation (554)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">Aircraft Parts <span>(442)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Boeing 737 <span>(9)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Planes & Jets <span>(33)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Building Materials (105)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">A/C Units<span>(12)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Flooring Materials<span>(8)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Tile<span>(13)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Agriculture and Food (36)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">Beer, Wine & Spirits <span>(4)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Beverage Products Retail Pack <span>(4)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Coffee & Tea <span>(2)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Food Additive & Ingredients <span>(2)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Grocery Store <span>(2)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Aviation (554)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">Aircraft Parts <span>(442)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Boeing 737 <span>(9)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Planes & Jets <span>(33)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Building Materials (105)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">A/C Units<span>(12)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Flooring Materials<span>(8)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Tile<span>(13)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Aviation (554)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">Aircraft Parts <span>(442)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Boeing 737 <span>(9)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Planes & Jets <span>(33)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="cdm-lower">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-md-12 text-center">
+                  <a href="#!" class="btn-link text-brand-color2 fs-6 fw-semibold lh-1">VIEW ALL CATEGORIES</a>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- =========================== categories dropdown end ========================= -->
+   <!-- =========================== Regions dropdown start ========================= -->
+   <div class="custom-dropdown-menu" id="dropDownRegions">
+      <div class="cdm-upper p-0">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-md-12">
+                  <ul class="cdm-menu-list d-md-flex flex-md-wrap">
+                     <li class="cdm-menu-item">
+                        <a href="#!" class="cdm-menu-link">
+                           <div class="cdm-map-img"><img src="include/images/map-img-1.png" alt="" /></div>
+                           <span>Europe (363)</span>
+                        </a>
+                     </li>
+                     <li class="cdm-menu-item">
+                        <a href="#!" class="cdm-menu-link">
+                           <div class="cdm-map-img"><img src="include/images/map-img-2.png" alt="" /></div>
+                           <span>Middle East (207)</span>
+                        </a>
+                     </li>
+                     <li class="cdm-menu-item">
+                        <a href="#!" class="cdm-menu-link">
+                           <div class="cdm-map-img"><img src="include/images/map-img-3.png" alt="" /></div>
+                           <span>South America (96)</span>
+                        </a>
+                     </li>
+                     <li class="cdm-menu-item">
+                        <a href="#!" class="cdm-menu-link">
+                           <div class="cdm-map-img"><img src="include/images/map-img-4.png" alt="" /></div>
+                           <span>Central America (7)</span>
+                        </a>
+                     </li>
+                     <li class="cdm-menu-item">
+                        <a href="#!" class="cdm-menu-link">
+                           <div class="cdm-map-img"><img src="include/images/map-img-5.png" alt="" /></div>
+                           <span>United States (1602)</span>
+                        </a>
+                     </li>
+                     <li class="cdm-menu-item">
+                        <a href="#!" class="cdm-menu-link">
+                           <div class="cdm-map-img"><img src="include/images/map-img-6.png" alt="" /></div>
+                           <span>Caribbean (9)</span>
+                        </a>
+                     </li>
+                     <li class="cdm-menu-item">
+                        <a href="#!" class="cdm-menu-link">
+                           <div class="cdm-map-img"><img src="include/images/map-img-7.png" alt="" /></div>
+                           <span>Asia-Pacific (246)</span>
+                        </a>
+                     </li>
+                     <li class="cdm-menu-item">
+                        <a href="#!" class="cdm-menu-link">
+                           <div class="cdm-map-img"><img src="include/images/map-img-8.png" alt="" /></div>
+                           <span>Africa (201)</span>
+                        </a>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="cdm-lower">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-md-12 text-center">
+                  <a href="#!" class="btn-link text-brand-color2 fs-6 fw-semibold lh-1">VIEW ALL REGIONS</a>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!--============================== Regions End ==============================-->
+   <div class="flex-grow-1 bg-danger"></div>
+   <!-- =============================  page top wrapper start ========================  -->
+   <div class="page-top-wrapper w-100 d-flex flex-wrap justify-content-end">
+      <div class="container-fluid">
+         <div class="row">
+            <div class="page-row d-flex flex-nowrap">
+               <div class="page-left-column d-flex flex-column justify-content-between">
+                  <div class="page-w-row overflow-hidden d-flex flex-wrap">
+                     <div class="page-w-left-column position-relative">
+                        <div class="page-w-image"><img src="include/images/brand/ptm-left-icon-1.jpg" alt="" /></div>
+                     </div>
+                     <div class="page-w-right-column">10</div>
+                  </div>
+                  <div class="page-w-row overflow-hidden d-flex flex-wrap">
+                     <div class="page-w-left-column position-relative">
+                        <div class="page-w-icon w-100 h-100 d-flex align-items-center justify-content-center"><img
+                              src="include/images/brand/ptm-left-icon-2.svg" alt="" /></div>
+                     </div>
+                     <div class="page-w-right-column ptm-red-bg">0</div>
+                  </div>
+                  <div class="page-w-row overflow-hidden d-flex flex-wrap">
+                     <div class="page-w-left-column position-relative">
+                        <div class="page-w-icon w-100 h-100 d-flex align-items-center justify-content-center"><img
+                              src="include/images/brand/ptm-left-icon-2.svg" alt="" /></div>
+                     </div>
+                     <div class="page-w-right-column">10</div>
+                  </div>
+               </div>
+               <div class="page-middle-column flex-grow-1">
+                  <div class="pc-content-box">
+                     <div class="pc-heading">183022523 - Portable Power Stations 300/500/10000W - Used to Charge
+                        Electric Bikes (1489 Units)</div>
+                     <div class="page-cat-list d-flex flex-wrap">
+                        <div class="page-cat-item">
+                           <div class="page-cat-box ptm-green-bg">Location : Middlesbrough, United Kingdom</div>
+                        </div>
+                        <div class="page-cat-item">
+                           <div class="page-cat-box">Status : Active</div>
+                        </div>
+                        <div class="page-cat-item">
+                           <div class="page-cat-box">Sale Type : Surplus Inventory</div>
+                        </div>
+                        <div class="page-cat-item">
+                           <div class="page-cat-box ptm-green-bg d-flex align-items-center">
+                              Quantity : 49 Joints
+                              <div class="ptm-mb-icon d-flex align-items-center justify-content-center"><img
+                                    src="include/images/brand/ptm-mb-check-icon.svg" alt="" /></div>
+                           </div>
+                        </div>
+                        <div class="page-cat-item">
+                           <div class="page-cat-box">Featured</div>
+                        </div>
+                        <div class="page-cat-item">
+                           <div class="page-cat-box">Quick Summary</div>
+                        </div>
+                     </div>
+                     <div class="page-cat-list d-flex flex-wrap">
+                        <div class="page-cat-item">
+                           <div class="page-cat-box ptm-green-bg">Category : Casing and Tubulars</div>
+                        </div>
+                        <div class="page-cat-item">
+                           <div class="page-cat-box ptm-green-bg">Manufacture : Vallourec</div>
+                        </div>
+                        <div class="page-cat-item">
+                           <div class="page-cat-box ptm-green-bg">Model : 489</div>
+                        </div>
+                        <div class="page-cat-item">
+                           <div class="page-cat-box ptm-red-bg">Condition : TBD</div>
+                        </div>
+                        <div class="page-cat-item">
+                           <div class="page-cat-box ptm-red-bg">Loading Costs : TBD</div>
+                        </div>
+                        <div class="page-cat-item">
+                           <div class="page-cat-box ptm-green-bg">Description</div>
+                        </div>
+                     </div>
+                     <div class="page-cat-list d-flex flex-wrap">
+                        <div class="page-cat-item">
+                           <div class="page-cat-box">Date Created : 25 Dec 2023</div>
+                        </div>
+                        <div class="page-cat-item">
+                           <div class="page-cat-box">Auction End Date : 25 Dec 2023</div>
+                        </div>
+                        <div class="page-cat-item">
+                           <div class="page-cat-box ptm-green-bg">AI Description</div>
+                        </div>
+                        <div class="page-cat-item">
+                           <div class="page-cat-box ptm-red-bg">AI Manufacturer</div>
+                        </div>
+                        <div class="page-cat-item">
+                           <div class="page-cat-box ptm-green-bg">AI Carbon Footprint</div>
+                        </div>
+                        <div class="page-cat-item">
+                           <div class="page-cat-box ptm-red-bg">EI Animal : TBD</div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- =============================  page top wrapper end ==========================  -->
+   <!-- ============================== Profile Listing Container start =========================== -->
+   <div class="profile-listing-container">
+      <div class="container-fluid">
+         <div class="row">
+            <div class="col-12">
+               <div class="plc-main">
+                  <div class="plc-left">
+                     <div class="dpc-col-row d-flex flex-wrap">
+                        <div class="dpc-col-column w-100">
+                           <div class="details-page-widget-block">
+                              <div class="product-overview-container d-flex">
+                                 <div class="poc-left">
+                                    <div class="poc-badge-list d-flex flex-wrap">
+                                       <a href="#! d-block" class="poc-badge">
+                                          <div class="poc-badge-text">Redeployment Push</div>
+                                          <div class="tooltip-icon-box d-flex align-items-center justify-content-center"
+                                             data-bs-custom-class="custom-tooltip-popover"
+                                             data-bs-toggle="customTooltip" data-bs-trigger="hover focus"
+                                             data-bs-content="Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley">
+                                             <img src="include/images/brand/help-circle-cw.svg" alt="">
+                                          </div>
+                                       </a>
+                                       <a href="#! d-block" class="poc-badge dark">
+                                          <div class="poc-badge-text">Send to My Buyers</div>
+                                          <div class="tooltip-icon-box d-flex align-items-center justify-content-center"
+                                             data-bs-custom-class="custom-tooltip-popover"
+                                             data-bs-toggle="customTooltip" data-bs-trigger="hover focus"
+                                             data-bs-content="Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley">
+                                             <img src="include/images/brand/help-circle-cw.svg" alt="">
+                                          </div>
+                                       </a>
+                                       <a href="#! d-block" class="poc-badge">
+                                          <div class="poc-badge-text">Industry Trader Assistance</div>
+                                          <div class="tooltip-icon-box d-flex align-items-center justify-content-center"
+                                             data-bs-custom-class="custom-tooltip-popover"
+                                             data-bs-toggle="customTooltip" data-bs-trigger="hover focus"
+                                             data-bs-content="Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley">
+                                             <img src="include/images/brand/help-circle-cw.svg" alt="">
+                                          </div>
+                                       </a>
+                                       <a href="#! d-block" class="poc-badge dark">
+                                          <div class="poc-badge-text">Logistics Support</div>
+                                          <div class="tooltip-icon-box d-flex align-items-center justify-content-center"
+                                             data-bs-custom-class="custom-tooltip-popover"
+                                             data-bs-toggle="customTooltip" data-bs-trigger="hover focus"
+                                             data-bs-content="Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley">
+                                             <img src="include/images/brand/help-circle-cw.svg" alt="">
+                                          </div>
+                                       </a>
+                                       <a href="#! d-block" class="poc-badge">
+                                          <div class="poc-badge-text">Donate Asset</div>
+                                          <div class="tooltip-icon-box d-flex align-items-center justify-content-center"
+                                             data-bs-custom-class="custom-tooltip-popover"
+                                             data-bs-toggle="customTooltip" data-bs-trigger="hover focus"
+                                             data-bs-content="Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley">
+                                             <img src="include/images/brand/help-circle-cw.svg" alt="">
+                                          </div>
+                                       </a>
+                                       <a href="#! d-block" class="poc-badge dark">
+                                          <div class="poc-badge-text">Scrap Asset</div>
+                                          <div class="tooltip-icon-box d-flex align-items-center justify-content-center"
+                                             data-bs-custom-class="custom-tooltip-popover"
+                                             data-bs-toggle="customTooltip" data-bs-trigger="hover focus"
+                                             data-bs-content="Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley">
+                                             <img src="include/images/brand/help-circle-cw.svg" alt="">
+                                          </div>
+                                       </a>
+                                    </div>
+                                 </div>
+                                 <div class="poc-right">
+                                    <div class="product-bid-status-list">
+                                       <div class="product-bid-status-box lg purple-bg">
+                                          Apr 14 2024 1:54 PM CST Bid <span>$1,000.00</span> <strong>Accepted</strong>
+                                       </div>
+                                       <div class="product-bid-status-box bg-brand-color2">
+                                          High Bid : <span>$2,500.00</span>
+                                       </div>
+                                       <div class="product-bid-status-box grey-bg">
+                                          Public Asking Price : <span>$0 ($0 Per Unit)</span>
+                                       </div>
+                                       <div class="product-bid-status-box red-bg">
+                                          Wholesale Value : <span>$0.00</span>
+                                       </div>
+                                    </div>
+                                    <div class="product-price-history">
+                                       <form class="product-price-history-form d-flex">
+                                          <div class="pph-form-group">
+                                             <label for="inputTitle1" class="form-label">High Public Asking
+                                                Price</label>
+                                             <input type="number" class="form-control" id="inputTitle1" value="100000">
+                                             <div class="pph-text">$1,00,000</div>
+                                          </div>
+                                          <div class="pph-form-group">
+                                             <label for="inputTitle2" class="form-label">Low Public Asking Price</label>
+                                             <input type="number" class="form-control" id="inputTitle2" value="100000">
+                                             <div class="pph-text">$1,00,000</div>
+                                          </div>
+                                          <div class="pph-cta">
+                                             <div><a href="#!" class="btn-link text-brand-color2">History</a></div>
+                                             <a href="#!" class="btn btn-brand-color2 btn-sm">Save</a>
+                                          </div>
+                                       </form>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="dpc-col-column w-100">
+                           <div class="details-page-widget-block">
+                              <div class="page-widget-head d-flex align-items-center justify-content-between">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">High Bids </div>
+                                    <a href="#!" class="page-widget-head-cta">Click here to view all</a>
+                                 </div>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="high-bid-table table-responsive">
+                                    <table class="table table-bordered mb-0">
+                                       <thead>
+                                          <tr>
+                                             <th style="width: 22.5%;">Buyer</th>
+                                             <th style="width: 20.5%;">Company</th>
+                                             <th style="width: 19%;">Bid Date</th>
+                                             <th colspan="7">Original Bid</th>
+                                          </tr>
+                                       </thead>
+                                       <tbody>
+                                          <tr>
+                                             <td>
+                                                <h5><a href="#!" class="btn-link text-brand-color2">yegxo.crattpech</a>
+                                                </h5>
+                                                <p>Customer Ranking : <strong>284</strong></p>
+                                                <p>Managed By : <strong>N/a</strong></p>
+                                                <p><a href="tel:78775532455" class="btn-link text-black">787 755
+                                                      32455</a></p>
+                                                <p><a href="mailto:thwmobd.fdsmg@lginwoc.rix"
+                                                      class="btn-link text-brand-color2">thwmobd.fdsmg@lginwoc.rix</a>
+                                                </p>
+                                                <p>SHKCJNR, Algeria</p>
+                                                <p>Credit : <strong>$0.00</strong></p>
+                                                <div class="mt-2"><a href="#!"
+                                                      class="btn btn-sm bg-dark text-white">Email</a></div>
+                                             </td>
+                                             <td>
+                                                <p>DGPUVGR TFFBT</p>
+                                                <p><span>(12)</span></p>
+                                                <p>Bid Success : <strong>1.43%</strong></p>
+                                                <p>Total Sales : <strong>3</strong></p>
+                                                <p>Total Profits : <strong>$1,818.50</strong></p>
+                                             </td>
+                                             <td>
+                                                <p>Sep-14-2011, 10:47:41 AM CST</p>
+                                                <p><strong>Submitted</strong></p>
+                                                <a href="#!" class="btn btn-brand-color2 min-w-auto px-3">Max Bid?</a>
+                                             </td>
+                                             <td>
+                                                <h6>$3,000.00</h6>
+                                                <p><strong>Submitted</strong></p>
+                                             </td>
+                                             <td class="hb-table-icon"><a href="#!"><img
+                                                      src="include/images/brand/hb-table-icon-1.svg" alt=""></a></td>
+                                             <td class="hb-table-icon"><a href="#!"><img
+                                                      src="include/images/brand/hb-table-icon-2.svg" alt=""></a></td>
+                                             <td class="hb-table-icon"><a href="#!"><img
+                                                      src="include/images/brand/hb-table-icon-3.svg" alt=""></a></td>
+                                             <td class="hb-table-icon"><a href="#!"><img
+                                                      src="include/images/brand/hb-table-icon-4.svg" alt=""></a></td>
+                                             <td class="hb-table-icon"><a href="#!"><img
+                                                      src="include/images/brand/hb-table-icon-1.svg" alt=""></a></td>
+                                             <td class="hb-table-icon"><a href="#!"><img
+                                                      src="include/images/brand/hb-table-icon-5.svg" alt=""></a></td>
+                                          </tr>
+                                          <tr>
+                                             <td>
+                                                <h5><a href="#!" class="btn-link text-brand-color2">yegxo.crattpech</a>
+                                                </h5>
+                                                <p>Customer Ranking : <strong>284</strong></p>
+                                                <p>Managed By : <strong>N/a</strong></p>
+                                                <p><a href="tel:78775532455" class="btn-link text-black">787 755
+                                                      32455</a></p>
+                                                <p><a href="mailto:thwmobd.fdsmg@lginwoc.rix"
+                                                      class="btn-link text-brand-color2">thwmobd.fdsmg@lginwoc.rix</a>
+                                                </p>
+                                                <p>SHKCJNR, Algeria</p>
+                                                <p>Credit : <strong>$0.00</strong></p>
+                                                <div class="mt-2"><a href="#!"
+                                                      class="btn btn-sm bg-dark text-white">Email</a></div>
+                                             </td>
+                                             <td>
+                                                <p>DGPUVGR TFFBT</p>
+                                                <p><span>(12)</span></p>
+                                                <p>Bid Success : <strong>1.43%</strong></p>
+                                                <p>Total Sales : <strong>3</strong></p>
+                                                <p>Total Profits : <strong>$1,818.50</strong></p>
+                                             </td>
+                                             <td>
+                                                <p>Sep-14-2011, 10:47:41 AM CST</p>
+                                                <p><strong>Submitted</strong></p>
+                                                <a href="#!" class="btn btn-brand-color2 min-w-auto px-3">Max Bid?</a>
+                                             </td>
+                                             <td>
+                                                <h6>$3,000.00</h6>
+                                                <p><strong>Submitted</strong></p>
+                                             </td>
+                                             <td class="hb-table-icon"><a href="#!"><img
+                                                      src="include/images/brand/hb-table-icon-1.svg" alt=""></a></td>
+                                             <td class="hb-table-icon"><a href="#!"><img
+                                                      src="include/images/brand/hb-table-icon-2.svg" alt=""></a></td>
+                                             <td class="hb-table-icon"><a href="#!"><img
+                                                      src="include/images/brand/hb-table-icon-3.svg" alt=""></a></td>
+                                             <td class="hb-table-icon"><a href="#!"><img
+                                                      src="include/images/brand/hb-table-icon-4.svg" alt=""></a></td>
+                                             <td class="hb-table-icon"><a href="#!"><img
+                                                      src="include/images/brand/hb-table-icon-1.svg" alt=""></a></td>
+                                             <td class="hb-table-icon"><a href="#!"><img
+                                                      src="include/images/brand/hb-table-icon-5.svg" alt=""></a></td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="dpc-col-column w-100">
+                           <div class="details-page-widget-block">
+                              <div class="page-widget-head d-flex align-items-center justify-content-between">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Messages (2)</div>
+                                 </div>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="pwb-table table-responsive">
+                                    <table class="table table-bordered mb-0 messages-table">
+                                       <thead>
+                                          <tr>
+                                             <th style="width: 15%;">Name</th>
+                                             <th style="width: 22.5%;">Contact Info</th>
+                                             <th style="width: 41%;">Last Message</th>
+                                             <th style="width: 15.5%;">Last Message By</th>
+                                             <th>Action</th>
+                                          </tr>
+                                       </thead>
+                                       <tbody>
+                                          <tr>
+                                             <td>
+                                                <div class="dropdown __dropdown">
+                                                   <a class="td-a-icon dropdown-toggle btn-link text-brand-color2"
+                                                      data-bs-toggle="dropdown" aria-expanded="false">Deepak Pandey
+                                                      qq</a>
+                                                   <ul class="dropdown-menu p-3">
+                                                      <li><a class="dropdown-item fw-normal text-decoration-none"
+                                                            href="#!">Invoice Notes</a></li>
+                                                      <li><a class="dropdown-item fw-normal text-decoration-none"
+                                                            href="#!">Mark Paid</a></li>
+                                                      <li><a class="dropdown-item fw-normal text-decoration-none"
+                                                            href="#!">Refund</a></li>
+                                                      <li><a class="dropdown-item fw-normal text-decoration-none"
+                                                            href="#!">Resend</a></li>
+                                                      <li><a class="dropdown-item fw-normal text-decoration-none"
+                                                            href="#!">Collect</a></li>
+                                                      <li><a class="dropdown-item fw-normal text-decoration-none"
+                                                            href="#!">Deactivate and Rate</a></li>
+                                                      <li><a class="dropdown-item fw-normal text-decoration-none"
+                                                            href="#!">Deactivate</a></li>
+                                                   </ul>
+                                                </div>
+                                             </td>
+                                             <td>
+                                                <a href="mailto:deepakkumar@webexcellis.com"
+                                                   class="btn-link text-brand-color2">deepakkumar@webexcellis.com</a>
+                                                <br>
+                                                <a href="tel:345678909" class="btn-link text-black">345678909</a>
+
+                                             </td>
+                                             <td>
+                                                <span
+                                                   class="text-break">https://stackoverflow.com/questions/70386625/how-to-remove-overflow-hidden-placed-by-bootstrap-5-modal</span>
+                                                <br>
+                                                <span><a href="#!" class="btn-link text-brand-color2">View all 46
+                                                      messages</a></span>
+                                             </td>
+                                             <td>
+                                                <span>Super Admin</span><br>
+                                                <span>08-02-2024 11:25</span>
+                                             </td>
+                                             <td>
+                                                <a href="#!" class="btn-link text-brand-color2">View</a>
+                                             </td>
+                                          </tr>
+                                          <tr>
+                                             <td>
+                                                <div class="dropdown __dropdown">
+                                                   <a class="td-a-icon dropdown-toggle btn-link text-brand-color2"
+                                                      data-bs-toggle="dropdown" aria-expanded="false">Deepak Pandey
+                                                      qq</a>
+                                                   <ul class="dropdown-menu p-3">
+                                                      <li><a class="dropdown-item fw-normal text-decoration-none"
+                                                            href="#!">Invoice Notes</a></li>
+                                                      <li><a class="dropdown-item fw-normal text-decoration-none"
+                                                            href="#!">Mark Paid</a></li>
+                                                      <li><a class="dropdown-item fw-normal text-decoration-none"
+                                                            href="#!">Refund</a></li>
+                                                      <li><a class="dropdown-item fw-normal text-decoration-none"
+                                                            href="#!">Resend</a></li>
+                                                      <li><a class="dropdown-item fw-normal text-decoration-none"
+                                                            href="#!">Collect</a></li>
+                                                      <li><a class="dropdown-item fw-normal text-decoration-none"
+                                                            href="#!">Deactivate and Rate</a></li>
+                                                      <li><a class="dropdown-item fw-normal text-decoration-none"
+                                                            href="#!">Deactivate</a></li>
+                                                   </ul>
+                                                </div>
+                                             </td>
+                                             <td>
+                                                <a href="mailto:deepakkumar@webexcellis.com"
+                                                   class="btn-link text-brand-color2">deepakkumar@webexcellis.com</a>
+                                                <br>
+                                                <a href="tel:345678909" class="btn-link text-black">345678909</a>
+
+                                             </td>
+                                             <td>
+                                                <span
+                                                   class="text-break">https://stackoverflow.com/questions/70386625/how-to-remove-overflow-hidden-placed-by-bootstrap-5-modal</span>
+                                                <br>
+                                                <span><a href="#!" class="btn-link text-brand-color2">View all 46
+                                                      messages</a></span>
+                                             </td>
+                                             <td>
+                                                <span>Super Admin</span><br>
+                                                <span>08-02-2024 11:25</span>
+                                             </td>
+                                             <td>
+                                                <a href="#!" class="btn-link text-brand-color2">View</a>
+                                             </td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="dpc-col-column">
+                           <div class="details-page-widget-block">
+                              <div class="page-widget-head d-flex align-items-center justify-content-between">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Invoice</div>
+                                    <a href="#!" class="page-widget-head-cta">Click here to view all</a>
+                                 </div>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="pwb-table table-responsive">
+                                    <table class="table table-bordered mb-0 invoice-table">
+                                       <thead>
+                                          <tr>
+                                             <th style="width: 32px;"> </th>
+                                             <th style="width: 26.5%;">Invoice</th>
+                                             <th style="width: 28%;">Contact Info</th>
+                                             <th style="width: 20%;">Last Message</th>
+                                             <th>Amount</th>
+                                          </tr>
+                                       </thead>
+                                       <tbody>
+                                          <tr>
+                                             <td class="it-dropdown">
+                                                <div class="dropdown __dropdown">
+                                                   <a class="td-a-icon dropdown-toggle" data-bs-toggle="dropdown"
+                                                      aria-expanded="false"><img src="include/images/brand/t-icon-1.svg"
+                                                         alt=""></a>
+                                                   <ul class="dropdown-menu min-w-auto">
+                                                      <li><a class="dropdown-item" href="#!">Dropdown 1</a></li>
+                                                      <li><a class="dropdown-item" href="#!">Dropdown 2</a></li>
+                                                      <li><a class="dropdown-item" href="#!">Dropdown 3</a></li>
+                                                   </ul>
+                                                </div>
+                                             </td>
+                                             <td>
+                                                <div>182943924-1006340</div>
+                                                <div>yeqxo crxttpech</div>
+                                                <div>DGPUVGR TFFBT</div>
+                                                <a href="mailto:thwmabd.fdsmq@lglrwoc.rjx"
+                                                   class="btn-link text-brand-color2 text-break">thwmabd.fdsmq@lglrwoc.rjx</a>
+                                             </td>
+                                             <td>
+                                                <div><strong>Created</strong> : Sep-11-2024, 5:24:00 AM CST</div>
+                                                <div><strong>Last Sent</strong> : Sep-11-2024, 5:24:00 AM CST</div>
+                                             </td>
+                                             <td>
+                                                <div>Deposit : <span>No</span></div>
+                                                <div>Notice : <span>No</span></div>
+                                                <div>Viewed : <span>No</span></div>
+                                                <div>Paid : <span>No</span></div>
+                                             </td>
+                                             <td>$2.00</td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="details-page-widget-block">
+                              <div class="page-widget-head d-flex align-items-center justify-content-between">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Product Description</div>
+                                 </div>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when
+                                    an unknown printer took a galley of type and scrambled it to make a type specimen
+                                    book. It has survived not only five centuries, but also the leap into electronic
+                                    typesetting, remaining essentially unchanged. It was popularised in the 1960s with
+                                    the release of Letraset sheets containing Lorem Ipsum passages, and more recently
+                                    with desktop publishing software like Aldus PageMaker including versions of Lorem
+                                    Ipsum</p>
+                              </div>
+                           </div>
+                           <div class="details-page-widget-block">
+                              <div
+                                 class="page-widget-head d-flex align-items-xl-center justify-content-between  flex-column flex-xl-row">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Public Pictures</div>
+                                    <div class="tooltip-icon-box d-flex align-items-center justify-content-center"
+                                       data-bs-custom-class="custom-tooltip-popover" data-bs-toggle="customTooltip"
+                                       data-bs-trigger="hover focus"
+                                       data-bs-content="Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley">
+                                       <img src="include/images/brand/help-circle.svg" alt="">
+                                    </div>
+                                 </div>
+                                 <a href="#!" class="btn btn-brand-color2 btn-sm">Upload</a>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="grid-image-list-block mb-3">
+                                    <div class="grid-image-list d-flex flex-wrap">
+                                       <div class="grid-image-item">
+                                          <div class="grid-image-box w-100 h-100 overflow-hidden position-relative">
+                                             <img class="grid-image" src="include/images/brand/image-01.jpg" alt="">
+                                             <div
+                                                class="grid-hover d-flex flex-column align-items-center justify-content-center">
+                                                <div class="d-inline-block">
+                                                   <div class="grid-hover-label">Example_Title</div>
+                                                   <div class="grid-hover-list d-flex flex-wrap align-items-center">
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/star-white.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/edit-3.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/maximize-2.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/crop.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/rotate-cw.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/rotate-cw_2.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/trash-13x13.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                       <div class="grid-image-item">
+                                          <div class="grid-image-box w-100 h-100 overflow-hidden position-relative">
+                                             <img class="grid-image" src="include/images/brand/image-02.jpg" alt="">
+                                             <div
+                                                class="grid-hover d-flex flex-column align-items-center justify-content-center">
+                                                <div class="d-inline-block">
+                                                   <div class="grid-hover-label">Example_Title</div>
+                                                   <div class="grid-hover-list d-flex flex-wrap align-items-center">
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/star-white.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/edit-3.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/maximize-2.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/crop.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/rotate-cw.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/rotate-cw_2.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/trash-13x13.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                       <div class="grid-image-item">
+                                          <div class="grid-image-box w-100 h-100 overflow-hidden position-relative">
+                                             <img class="grid-image" src="include/images/brand/image-02.jpg" alt="">
+                                             <div
+                                                class="grid-hover d-flex flex-column align-items-center justify-content-center">
+                                                <div class="d-inline-block">
+                                                   <div class="grid-hover-label">Example_Title</div>
+                                                   <div class="grid-hover-list d-flex flex-wrap align-items-center">
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/star-white.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/edit-3.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/maximize-2.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/crop.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/rotate-cw.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/rotate-cw_2.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/trash-13x13.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                       <div class="grid-image-item">
+                                          <div class="grid-image-box w-100 h-100 overflow-hidden position-relative">
+                                             <img class="grid-image" src="include/images/brand/image-01.jpg" alt="">
+                                             <div
+                                                class="grid-hover d-flex flex-column align-items-center justify-content-center">
+                                                <div class="d-inline-block">
+                                                   <div class="grid-hover-label">Example_Title</div>
+                                                   <div class="grid-hover-list d-flex flex-wrap align-items-center">
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/star-white.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/edit-3.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/maximize-2.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/crop.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/rotate-cw.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/rotate-cw_2.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/trash-13x13.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                       <div class="grid-image-item">
+                                          <div class="grid-image-box w-100 h-100 overflow-hidden position-relative">
+                                             <img class="grid-image" src="include/images/brand/image-02.jpg" alt="">
+                                             <div
+                                                class="grid-hover d-flex flex-column align-items-center justify-content-center">
+                                                <div class="d-inline-block">
+                                                   <div class="grid-hover-label">Example_Title</div>
+                                                   <div class="grid-hover-list d-flex flex-wrap align-items-center">
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/star-white.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/edit-3.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/maximize-2.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/crop.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/rotate-cw.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/rotate-cw_2.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                      <div class="grid-hover-item">
+                                                         <div
+                                                            class="d-flex-img d-flex flex-wrap align-items-center justify-content-center overflow-hidden">
+                                                            <img src="include/images/brand/trash-13x13.svg" alt="">
+                                                         </div>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                       <div class="grid-image-item">
+                                          <div class="add-more-image-btn w-100 h-100 overflow-hidden position-relative">
+                                             <img class="grid-image" src="include/images/brand/add-button-image.png"
+                                                alt="">
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <a href="#!" class="btn btn-brand-color2 btn-block">View All Images</a>
+                              </div>
+                           </div>
+                           <div class="details-page-widget-block">
+                              <div
+                                 class="page-widget-head d-flex align-items-xl-center justify-content-between flex-column flex-xl-row">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Public Documents</div>
+                                    <div class="tooltip-icon-box d-flex align-items-center justify-content-center"
+                                       data-bs-custom-class="custom-tooltip-popover" data-bs-toggle="customTooltip"
+                                       data-bs-trigger="hover focus"
+                                       data-bs-content="Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley">
+                                       <img src="include/images/brand/help-circle.svg" alt="">
+                                    </div>
+                                 </div>
+                                 <a href="#!" class="btn btn-brand-color2 btn-sm">Upload</a>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="table-responsive mb-3">
+                                    <table class="table table-borderless publicDocTable align-middle mb-0">
+                                       <colgroup>
+                                          <col style="width:50px;">
+                                          <col>
+                                          <col style="width:24px;">
+                                       </colgroup>
+                                       <tbody>
+                                          <tr>
+                                             <td>
+                                                <div class="td-pdf-img-box"><img
+                                                      src="include/images/brand/pdf-file-icon.svg" alt=""></div>
+                                             </td>
+                                             <td>Filename..._01.pdf</td>
+                                             <td><button type="button"
+                                                   class="delete-td-icon d-flex align-items-center justify-content-center"><img
+                                                      src="include/images/brand/trash-24x24.svg" alt=""></button></td>
+                                          </tr>
+                                          <tr>
+                                             <td>
+                                                <div class="td-pdf-img-box"><img
+                                                      src="include/images/brand/pdf-file-icon.svg" alt=""></div>
+                                             </td>
+                                             <td>Filename..._02.pdf</td>
+                                             <td><button type="button"
+                                                   class="delete-td-icon d-flex align-items-center justify-content-center"><img
+                                                      src="include/images/brand/trash-24x24.svg" alt=""></button></td>
+                                          </tr>
+                                          <tr>
+                                             <td>
+                                                <div class="td-pdf-img-box"><img
+                                                      src="include/images/brand/pdf-file-icon.svg" alt=""></div>
+                                             </td>
+                                             <td>Filename..._03.pdf</td>
+                                             <td><button type="button"
+                                                   class="delete-td-icon d-flex align-items-center justify-content-center"><img
+                                                      src="include/images/brand/trash-24x24.svg" alt=""></button></td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                                 <div class="file-upload-block position-relative text-center mb-3">
+                                    <label for="formFileSm">Drag and Drop or Click to Upload</label>
+                                    <input class="position-absolute" id="formFileSm" type="file">
+                                 </div>
+                                 <div class="page-widget-button"><a href="#!"
+                                       class="btn btn-brand-color2 btn-block">Click
+                                       here to upload document</a></div>
+                              </div>
+                           </div>
+                           <div class="details-page-widget-block">
+                              <div
+                                 class="page-widget-head d-flex align-items-xl-center justify-content-between  flex-column flex-xl-row">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Private Documents</div>
+                                    <div class="tooltip-icon-box d-flex align-items-center justify-content-center"
+                                       data-bs-custom-class="custom-tooltip-popover" data-bs-toggle="customTooltip"
+                                       data-bs-trigger="hover focus"
+                                       data-bs-content="Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley">
+                                       <img src="include/images/brand/help-circle.svg" alt="">
+                                    </div>
+                                 </div>
+                                 <a href="#!" class="btn btn-brand-color2 btn-sm">Upload</a>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="table-responsive mb-3">
+                                    <table class="table table-borderless publicDocTable align-middle mb-0">
+                                       <colgroup>
+                                          <col style="width:50px;">
+                                          <col>
+                                          <col style="width:24px;">
+                                       </colgroup>
+                                       <tbody>
+                                          <tr>
+                                             <td>
+                                                <div class="td-pdf-img-box"><img
+                                                      src="include/images/brand/pdf-file-icon.svg" alt=""></div>
+                                             </td>
+                                             <td>Filename..._01.pdf</td>
+                                             <td><button type="button"
+                                                   class="delete-td-icon d-flex align-items-center justify-content-center"><img
+                                                      src="include/images/brand/trash-24x24.svg" alt=""></button></td>
+                                          </tr>
+                                          <tr>
+                                             <td>
+                                                <div class="td-pdf-img-box"><img
+                                                      src="include/images/brand/pdf-file-icon.svg" alt=""></div>
+                                             </td>
+                                             <td>Filename..._02.pdf</td>
+                                             <td><button type="button"
+                                                   class="delete-td-icon d-flex align-items-center justify-content-center"><img
+                                                      src="include/images/brand/trash-24x24.svg" alt=""></button></td>
+                                          </tr>
+                                          <tr>
+                                             <td>
+                                                <div class="td-pdf-img-box"><img
+                                                      src="include/images/brand/pdf-file-icon.svg" alt=""></div>
+                                             </td>
+                                             <td>Filename..._03.pdf</td>
+                                             <td><button type="button"
+                                                   class="delete-td-icon d-flex align-items-center justify-content-center"><img
+                                                      src="include/images/brand/trash-24x24.svg" alt=""></button></td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                                 <div class="file-upload-block position-relative text-center mb-3">
+                                    <label for="formFileSm">Drag and Drop or Click to Upload</label>
+                                    <input class="position-absolute" id="formFileSm" type="file">
+                                 </div>
+                                 <div class="page-widget-button"><a href="#!"
+                                       class="btn btn-brand-color2 btn-block">Click
+                                       here to upload document</a></div>
+                              </div>
+                           </div>
+                           <div class="details-page-widget-block">
+                              <div class="page-widget-head d-flex align-items-center justify-content-between">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Al Product Description</div>
+                                 </div>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="page-widget-empty-box text-uppercase">
+                                    <span>n/a</span>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="details-page-widget-block">
+                              <div class="page-widget-head d-flex align-items-center justify-content-between">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Al Manufacturer Description</div>
+                                 </div>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="page-widget-empty-box text-uppercase">
+                                    <span>n/a</span>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="details-page-widget-block">
+                              <div class="page-widget-head d-flex align-items-center justify-content-between">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Al Carbon Footprint Explanation</div>
+                                 </div>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="page-widget-empty-box text-uppercase">
+                                    <span>n/a</span>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="dpc-col-column">
+                           <div class="details-page-widget-block">
+                              <div class="page-widget-head d-flex align-items-center justify-content-between">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Qty & Pricing</div>
+                                 </div>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="table-responsive">
+                                    <table class="table mb-0 product-table">
+                                       <colgroup>
+                                          <col style="width: 37%;" />
+                                          <col />
+                                       </colgroup>
+                                       <tbody>
+                                          <tr>
+                                             <td>Quantity / Unit</td>
+                                             <td><strong>1560 Sets</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Public Asking Price</td>
+                                             <td><strong>$17,000.00</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Wholesale Price</td>
+                                             <td><strong>$17,000.00</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Retail Value</td>
+                                             <td><strong>$17,000.00</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Claim Value</td>
+                                             <td><strong>$17,000.00</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Recycle Value</td>
+                                             <td><strong>$17,000.00</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Bid Due to Seller</td>
+                                             <td><strong>Sep-6-2011, 5:01:00 AM CST</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Last Bid Sent</td>
+                                             <td><strong>$17,000.00</strong></td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="details-page-widget-block">
+                              <div class="page-widget-head d-flex align-items-center justify-content-between">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Category, Condition & Manufacturer
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="table-responsive">
+                                    <table class="table mb-0 product-table">
+                                       <colgroup>
+                                          <col style="width: 37%;">
+                                          <col>
+                                       </colgroup>
+                                       <tbody>
+                                          <tr>
+                                             <td>Category</td>
+                                             <td><strong>Chemicals, Minerals, Fertilizers and Plastics > General
+                                                   Chemicals</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Manufacturer</td>
+                                             <td><strong>N/A</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Condition</td>
+                                             <td><strong>New Surplus</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Description</td>
+                                             <td><strong>Unused and new. No damages. This material is packed in jumbo
+                                                   bags. It has no moisture. The colour is white & it is in lumps
+                                                   form.</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Scrap</td>
+                                             <td><strong>No</strong></td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                                 <div class="pwb-sub-title-box mt-4">
+                                    <div class="sub-title">Push Categories (4)</div>
+                                 </div>
+                                 <div class="table-responsive mt-3">
+                                    <table class="table mb-0 product-table">
+                                       <colgroup>
+                                          <col style="width: 37%;">
+                                          <col>
+                                       </colgroup>
+                                       <tbody>
+                                          <tr>
+                                             <td>Chemicals, Minerals, Fertilizers and Plastics</td>
+                                             <td><strong>Adhesives</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Chemicals, Minerals, Fertilizers and Plastics</td>
+                                             <td><strong>General Chemicals</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Chemicals, Minerals, Fertilizers and Plastics</td>
+                                             <td><strong>Paints and Coatings</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Consumer Goods</td>
+                                             <td><strong>Wax</strong></td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+
+                              </div>
+                           </div>
+                           <div class="details-page-widget-block">
+                              <div
+                                 class="page-widget-head d-flex align-items-xl-center justify-content-between flex-column flex-xl-row">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Product Location</div>
+                                    <div class="tooltip-icon-box d-flex align-items-center justify-content-center"
+                                       data-bs-custom-class="custom-tooltip-popover" data-bs-toggle="customTooltip"
+                                       data-bs-trigger="hover focus"
+                                       data-bs-content="Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley">
+                                       <img src="include/images/brand/help-circle.svg" alt="">
+                                    </div>
+                                 </div>
+                                 <div class="d-flex gap-3">
+                                    <a href="#" class="btn btn-brand-color2 btn-sm">Upload Photo</a>
+                                    <a href="#" class="btn btn-brand-color1 btn-sm">edit</a>
+                                 </div>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="page-widget-body mt-3">
+                                    <div class="pl-flex-row">
+                                       <div class="pl-flex-head text-center">Oregon, United States</div>
+                                       <div class="table-responsive">
+                                          <table class="table product-table fs-14">
+                                             <colgroup>
+                                                <col style="width:32%;">
+                                                <col>
+                                             </colgroup>
+                                             <tbody>
+                                                <tr>
+                                                   <td><span>Location Security </span></td>
+                                                   <td>
+                                                      <div class="td-radio-group">
+                                                         <div class="form-check radio">
+                                                            <input class="form-check-input" type="radio"
+                                                               name="flexRadioDefault" id="continent">
+                                                            <label class="form-check-label" for="continent">Continent
+                                                            </label>
+                                                         </div>
+                                                         <div class="form-check radio">
+                                                            <input class="form-check-input" type="radio"
+                                                               name="flexRadioDefault" id="region" checked="">
+                                                            <label class="form-check-label" for="region">Region
+                                                            </label>
+                                                         </div>
+                                                         <div class="form-check radio">
+                                                            <input class="form-check-input" type="radio"
+                                                               name="flexRadioDefault" id="cityStateCountry">
+                                                            <label class="form-check-label" for="cityStateCountry">City,
+                                                               State/Country
+                                                            </label>
+                                                         </div>
+                                                         <div class="form-check radio">
+                                                            <input class="form-check-input" type="radio"
+                                                               name="flexRadioDefault" id="exact">
+                                                            <label class="form-check-label" for="exact">Exact
+                                                            </label>
+                                                         </div>
+                                                      </div>
+                                                   </td>
+                                                </tr>
+                                             </tbody>
+                                          </table>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="details-page-widget-block">
+                              <div class="page-widget-head d-flex align-items-center justify-content-between">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Transportation & Storage</div>
+                                 </div>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="table-responsive">
+                                    <table class="table mb-0 product-table fs-14">
+                                       <colgroup>
+                                          <col style="width:37%;">
+                                          <col>
+                                       </colgroup>
+                                       <tbody>
+                                          <tr>
+                                             <td>Loading Costs</td>
+                                             <td><strong>N/A</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Storage Costs</td>
+                                             <td><strong>N/A</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Buyer is responsible to pay for Storage Costs?</td>
+                                             <td><strong>N/A</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Date Storage Costs Begin</td>
+                                             <td><strong>N/A</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Customs Duties</td>
+                                             <td><strong>N/A</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Taxes</td>
+                                             <td><strong>N/A</strong></td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="details-page-widget-block">
+                              <div class="page-widget-head d-flex align-items-center justify-content-between">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Transportation & Storage</div>
+                                 </div>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="table-responsive">
+                                    <table class="table mb-0 product-table fs-14">
+                                       <colgroup>
+                                          <col style="width:37%;">
+                                          <col>
+                                       </colgroup>
+                                       <tbody>
+                                          <tr>
+                                             <td>Sale Type</td>
+                                             <td><strong>N/A</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Auction End Date</td>
+                                             <td><strong>12/15/2022 09:00 AM</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Public Status</td>
+                                             <td><strong>Pending</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Project</td>
+                                             <td><strong>USA</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Date Created</td>
+                                             <td><strong>12/08/2022 12:16 AM</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Last Updated</td>
+                                             <td><strong>12/08/2022 12:16 AM</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Due Date to Seller</td>
+                                             <td><strong>01/01/1900 01:00 PM</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Vessel Name</td>
+                                             <td><strong>-</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>File Number</td>
+                                             <td><strong>-</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Big Deal</td>
+                                             <td><strong>No</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Top 5 Listing</td>
+                                             <td><strong>No</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Ready to Close</td>
+                                             <td><strong>No</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Location Security</td>
+                                             <td><strong>Region</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Private</td>
+                                             <td><strong>No</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Main Project Listing</td>
+                                             <td><strong>No</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Featured</td>
+                                             <td><strong>No</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Push Ready</td>
+                                             <td><strong>No</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Hold</td>
+                                             <td><strong>No</strong></td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="plc-right">
+                     <div class="dpc-col-row d-flex flex-wrap">
+                        <div class="dpc-col-column w-100">
+                           <div class="details-page-widget-block">
+                              <div class="page-widget-head d-flex align-items-center justify-content-between">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Comments and Notes</div>
+                                 </div>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="comments-notes-form">
+                                    <form class="row g-3">
+                                       <div class="col-12">
+                                          <div class="snf-checkbox-list d-flex flex-wrap gap-4 position-relative">
+                                             <div class="form-check custom-checkbox">
+                                                <input class="form-check-input" type="checkbox" id="gridCheck" checked>
+                                                <label class="form-check-label" for="gridCheck">
+                                                   Syama Sudheesh
+                                                </label>
+                                             </div>
+                                             <div class="form-check custom-checkbox">
+                                                <input class="form-check-input" type="checkbox" id="gridCheck2" checked>
+                                                <label class="form-check-label" for="gridCheck2">
+                                                   Salbin Zerin
+                                                </label>
+                                             </div>
+                                             <div class="form-check custom-checkbox">
+                                                <input class="form-check-input" type="checkbox" id="gridCheck3" checked>
+                                                <label class="form-check-label" for="gridCheck3">
+                                                   Raquel Machado
+                                                </label>
+                                             </div>
+                                             <a href="#!" class="snf-checkbox-edit"><img
+                                                   src="include/images/brand/edit-2.svg" alt=""></a>
+                                          </div>
+                                       </div>
+                                       <div class="col-12">
+                                          <a href="#!" class="fs-14 btn-link text-brand-color2">Click here to
+                                             add more recipients</a>
+                                       </div>
+                                       <div class="col-12">
+                                          <input type="text" class="form-control" placeholder="cc">
+                                       </div>
+                                       <div class="col-12">
+                                          <textarea class="form-control" placeholder="Enter your text here"></textarea>
+                                       </div>
+
+                                       <div class="col-12">
+                                          <div class="d-flex align-items-center justify-content-between">
+                                             <div class="form-check custom-checkbox">
+                                                <input class="form-check-input" type="checkbox" id="gridCheck4" checked>
+                                                <label class="form-check-label" for="gridCheck4">
+                                                   Send mail
+                                                </label>
+                                             </div>
+                                             <button type="submit" class="btn btn-brand-color2 btn-sm">Post
+                                                Message</button>
+                                          </div>
+                                       </div>
+                                    </form>
+                                 </div>
+
+                                 <div class="comments-notes-text mt-3">
+                                    <div class="cnt-header d-flex flex-wrap align-items-center justify-content-between">
+                                       <div class="cnt-header-label d-flex flex-wrap align-items-center">
+                                          <div class="fw-medium">Talan Vaccaro</div>
+                                          <span>12/02/2022 5:00</span>
+                                       </div>
+                                       <div class="cnt-right-box">
+                                          <button type="button" class="delete-button d-flex align-items-center"><img
+                                                src="include/images/brand/trash.svg" alt=""> Delete</button>
+                                       </div>
+                                    </div>
+                                    <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
+                                       when an unknown printer took a galley
+                                       of type and scrambled it to make a type specimen book. It has survived not only
+                                       five centuries, but also the leap
+                                       into electronic typesetting, remaining essentially unchanged. It was popularised
+                                       in the 1960s with the release of
+                                       Letraset sheets containing Lorem Ipsum passages, and more recently with desktop
+                                       publishing software like Aldus
+                                       PageMaker including versions of Lorem Ipsum</p>
+                                    <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
+                                       when an unknown printer took a galley
+                                       of type and scrambled it to make a type specimen book. It has survived not only
+                                       five centuries, but also the leap
+                                       into electronic typesetting, remaining essentially unchanged. It was popularised
+                                       in the 1960s with the release of
+                                       Letraset sheets containing Lorem Ipsum passages, and more recently with desktop
+                                       publishing software like Aldus
+                                       PageMaker including versions of Lorem IpsumLorem Ipsum has been the industry's
+                                       standard dummy text ever since the
+                                       1500s, when an unknown printer took a galley of type and scrambled it to make a
+                                       type specimen book. It has survived
+                                       not only five centuries, but also the leap into electronic typesetting, remaining
+                                       essentially unchanged. It was
+                                       popularised in the 1960s with the release of Letraset sheets containing Lorem
+                                       Ipsum passages, and more recently with
+                                       desktop publishing software like Aldus PageMaker including versions of Lorem
+                                       Ipsum</p>
+                                 </div>
+
+                                 <div class="comments-notes-text">
+                                    <div class="cnt-header d-flex flex-wrap align-items-center justify-content-between">
+                                       <div class="cnt-header-label d-flex flex-wrap align-items-center">
+                                          <div class="fw-medium">Aspen Lipshutz</div>
+                                          <span>12/02/2022 5:00</span>
+                                       </div>
+                                       <div class="cnt-right-box">
+                                          <button type="button" class="delete-button d-flex align-items-center"><img
+                                                src="include/images/brand/trash.svg" alt=""> Delete</button>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="details-page-widget-block">
+                              <div class="page-widget-head d-flex align-items-center justify-content-between">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Activity Per Country</div>
+                                 </div>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="pwd-image-box"><img src="include/images/brand/ps-map.png" alt=""></div>
+                              </div>
+                           </div>
+                           <div class="details-page-widget-block">
+                              <div class="page-widget-head d-flex align-items-center justify-content-between">
+                                 <div class="d-flex align-items-center">
+                                    <div class="page-widget-label text-capitalize">Proposed Asking Price History</div>
+                                 </div>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="pwd-image-box"><img src="include/images/brand/ps-graph.png" alt=""></div>
+                              </div>
+                           </div>
+                           <div class="details-page-widget-block">
+                              <div class="page-widget-head d-flex align-items-center justify-content-between">
+                                 <div
+                                    class="d-flex align-items-xl-center justify-content-between w-100 flex-column flex-xl-row gap-2">
+                                    <div class="page-widget-label text-capitalize">Sustainability Report</div>
+                                    <a href="#!" class="btn btn-brand-color2 btn-sm">Sustainability Report</a>
+                                 </div>
+                              </div>
+                              <div class="page-widget-body mt-3">
+                                 <div class="table-responsive">
+                                    <table class="table mb-0 product-table">
+                                       <colgroup>
+                                          <col style="width:37%;">
+                                          <col>
+                                       </colgroup>
+                                       <tbody>
+                                          <tr>
+                                             <td>Raw Materials Pct</td>
+                                             <td><strong>N/A</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Transportation Pct</td>
+                                             <td><strong>N/A</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>Assembly Pct</td>
+                                             <td><strong>N/A</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>CO2e Rate</td>
+                                             <td><strong>N/A</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>CO2e Rate Unit</td>
+                                             <td><strong>N/A</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>CO2e Qty</td>
+                                             <td><strong>N/A</strong></td>
+                                          </tr>
+                                          <tr>
+                                             <td>CO2e Total</td>
+                                             <td><strong>N/A</strong></td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                                 <div class="pwb-sub-title-box mt-3">
+                                    <div class="sub-title">Animal</div>
+                                 </div>
+                                 <div class="table-responsive mt-3">
+                                    <table class="table mb-0 product-table">
+                                       <colgroup>
+                                          <col style="width:37%;">
+                                          <col>
+                                       </colgroup>
+                                       <tbody>
+                                          <tr>
+                                             <td>Region</td>
+                                             <td>
+                                                <strong>India</strong>
+                                             </td>
+                                          </tr>
+                                          <tr>
+                                             <td>Category</td>
+                                             <td>
+                                                <strong>Mammals</strong>
+                                             </td>
+                                          </tr>
+                                          <tr>
+                                             <td>Animal</td>
+                                             <td>
+                                                <strong>Greater One-horned Rhino</strong>
+                                                <div class="product-table-img mt-2"><img
+                                                      src="include/images/brand/one-horned-rhino.jpg" alt=""></div>
+                                             </td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                                 <div class="pwb-sub-title-box mt-3">
+                                    <div class="sub-title">Environmental Organizations</div>
+                                 </div>
+                                 <div class="pwb-image-list d-flex flex-wrap mt-3">
+                                    <div class="pwb-image-item">
+                                       <div class="pwb-image-box"><img src="include/images/brand/pwb-img-1.jpg" alt="">
+                                       </div>
+                                    </div>
+                                    <div class="pwb-image-item">
+                                       <div class="pwb-image-box"><img src="include/images/brand/pwb-img-2.jpg" alt="">
+                                       </div>
+                                    </div>
+                                    <div class="pwb-image-item">
+                                       <div class="pwb-image-box"><img src="include/images/brand/pwb-img-3.jpg" alt="">
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ============================== Profile Listing Container End ==============================-->
+   <!--============================== Footer Start ==============================-->
+   <footer id="footer">
+      <div class="footer-upper">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-lg-4">
+                  <div class="footer-upper-left">
+                     <a href="#!" class="footer-logo">
+                        <img src="include/images/footer-logo.png" alt="" />
+                     </a>
+                     <address>
+                        440 Louisiana Street <br />
+                        Suite 550, Houston, TX 77002
+                     </address>
+                     <ul class="social-links d-lg-flex align-items-lg-center d-none">
+                        <li><a href="#!"><i class="fab fa-twitter"></i></a></li>
+                        <li><a href="#!"><i class="fab fa-instagram"></i></a></li>
+                        <li><a href="#!"><i class="fab fa-facebook-f"></i></a></li>
+                        <li><a href="#!"><i class="fab fa-linkedin-in"></i></a></li>
+                     </ul>
+                  </div>
+               </div>
+               <div class="col-lg-8">
+                  <div class="footer-upper-right d-flex flex-wrap">
+                     <div class="footer-box d-flex flex-column">
+                        <h4>ABOUT SALVEX</h4>
+                        <ul>
+                           <li><a href="#!">Company</a></li>
+                           <li><a href="#!">Impact</a></li>
+                           <li><a href="#!">Industries</a></li>
+                           <li><a href="#!">Careers</a></li>
+                           <li><a href="#!">Case Studies</a></li>
+                        </ul>
+                     </div>
+                     <div class="footer-box d-flex flex-column">
+                        <h4>CONTACT US</h4>
+                        <ul>
+                           <li><span>P :</span><a href="tel:7132299000">713.229.9000</a></li>
+                           <li><span>F :</span> 973.556.1328</li>
+                           <li><span>E :</span><a href="mailto:sales@salvex.com">sales@salvex.com</a></li>
+                        </ul>
+                        <div class="mob-social-box d-block d-lg-none">
+                           <ul class="social-links d-flex align-items-center">
+                              <li><a href="#!"><i class="fab fa-twitter"></i></a></li>
+                              <li><a href="#!"><i class="fab fa-instagram"></i></a></li>
+                              <li><a href="#!"><i class="fab fa-facebook-f"></i></a></li>
+                              <li><a href="#!"><i class="fab fa-linkedin-in"></i></a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="footer-lower">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-lg-12 d-lg-flex align-items-lg-center justify-content-lg-center">
+                  <ul class="footer-nav-list d-flex align-items-center">
+                     <li><a href="#!">Terms & Conditions</a></li>
+                     <li><a href="#!">Privacy Policy</a></li>
+                  </ul>
+                  <div class="copyright-box">
+                     <img src="include/images/white-copyright.svg" alt="" />
+                     2021 <a href="#!">Salvex Group</a>, Inc.
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <!--============================== Footer End ==============================-->
+   <!-- =================================  Categories Flyer start ==================================== -->
+   <div class="modal left-collapse fade modal-md mob-offcanvas-pannel-container menu-offcanvas-pannel"
+      id="categoriesCollapse" tabindex="-1" role="dialog">
+      <div class="modal-dialog" role="document">
+         <div class="modal-content">
+            <div class="modal-header d-flex align-items-center">
+               <h4>Welcome, Ankur</h4>
+               <div class="btn-close ms-auto" data-bs-dismiss="modal"></div>
+            </div>
+            <div class="modal-body">
+               <div class="menu-offcanvas-list">
+                  <div class="menu-offcanvas-item accordion-item">
+                     <div class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#ab1"
+                        aria-expanded="false" aria-controls="ab1">
+                        Categories
+                     </div>
+                     <div id="ab1" class="accordion-collapse collapse" data-bs-parent="#upcomingBids">
+                        <div class="accordion-body">
+                           <ul class="ct-list-mob">
+                              <li><a href="#!">Aviation (492)</a></li>
+                              <li><a href="#!">Building Materials (107)</a></li>
+                              <li><a href="#!">Chemicals, Minerals, Fertilizers and Plastics (89)</a></li>
+                              <li><a href="#!">Commercial Equipment (363)</a></li>
+                              <li><a href="#!">Computers & Peripherals (44)</a></li>
+                              <li><a href="#!">Consumer Goods (242)</a></li>
+                              <li><a href="#!">Electrical Utilities (114)</a></li>
+                              <li><a href="#!">Heavy Equipment (142)</a></li>
+                              <li><a href="#!">Marine (49)</a></li>
+                              <li><a href="#!">Metals (30)</a></li>
+                              <li><a href="#!">Oil and Gas (1247)</a></li>
+                              <li><a href="#!">Solar (98)</a></li>
+                              <li><a href="#!">Textiles (22)</a></li>
+                              <li><a href="#!">Transportation/ Vehicles/ Mobile Assets (220)</a></li>
+                              <li><a href="#!">Wind Energy (4)</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="menu-offcanvas-item accordion-item">
+                     <div class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#ab2"
+                        aria-expanded="false" aria-controls="ab2">
+                        Region
+                     </div>
+                     <div id="ab2" class="accordion-collapse collapse" data-bs-parent="#upcomingBids">
+                        <div class="accordion-body">
+                           <ul class="ct-list-mob">
+                              <li><a href="#!">Europe ( 2 )</a></li>
+                              <li><a href="#!">Middle East (248)</a></li>
+                              <li><a href="#!">South America (99)</a></li>
+                              <li><a href="#!">Central America (7)</a></li>
+                              <li><a href="#!">United States (1595)</a></li>
+                              <li><a href="#!">Caribbean (9)</a></li>
+                              <li><a href="#!">Asia-Pacific (254)</a></li>
+                              <li><a href="#!">Africa (200)</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="menu-offcanvas-item accordion-item">
+                     <div class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#ab3" aria-expanded="false" aria-controls="ab3">
+                        Manufacturer
+                     </div>
+                     <div id="ab3" class="accordion-collapse collapse" data-bs-parent="#upcomingBids">
+                        <div class="accordion-body">
+                           3
+                        </div>
+                     </div>
+                  </div>
+                  <div class="menu-offcanvas-item accordion-item">
+                     <div class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#ab4" aria-expanded="false" aria-controls="ab4">
+                        Manufacturer
+                     </div>
+                     <div id="ab4" class="accordion-collapse collapse" data-bs-parent="#upcomingBids">
+                        <div class="accordion-body">
+                           4
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="menu-offcanvas-list">
+                  <div class="menu-offcanvas-item">
+                     <a href="#!">Dashboard</a>
+                  </div>
+                  <div class="menu-offcanvas-item accordion-item">
+                     <div class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#ab5" aria-expanded="false" aria-controls="ab5">
+                        My Account
+                     </div>
+                     <div id="ab5" class="accordion-collapse collapse" data-bs-parent="#upcomingBids">
+                        <div class="accordion-body">
+                           3
+                        </div>
+                     </div>
+                  </div>
+                  <div class="menu-offcanvas-item accordion-item">
+                     <div class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#ab6" aria-expanded="false" aria-controls="ab6">
+                        Company
+                     </div>
+                     <div id="ab6" class="accordion-collapse collapse" data-bs-parent="#upcomingBids">
+                        <div class="accordion-body">
+                           4
+                        </div>
+                     </div>
+                  </div>
+                  <div class="menu-offcanvas-item">
+                     <a href="#!">Logout</a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- =================================  Categories Flyer end ==================================== -->
+   <a href="#!" class="go-top show" hidden><img src="include/images/arrow-up.svg" alt="" /></a>
+   <script src="include/js/main.js"></script>
+   <script src="include/js/bootstrap.min.js"></script>
+   <!-- Swiper JS -->
+   <script src="include/js/swiper-bundle.min.js"></script>
+   <script src="include/js/custom.js"></script>
+</body>
+
+</html>

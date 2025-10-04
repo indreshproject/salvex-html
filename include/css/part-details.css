@@ -1,0 +1,90 @@
+/* ============================ Part Details Css Start ================================== */
+.pd-bg-green{background: var(--secondary-color)!important;}
+.pd_product-details-container{background: var(--white-color);padding: 40px 0;margin-bottom: 10px;}
+.pd_product-details-container.has-large-padd{padding: 60px 0;}
+.pd_product-details-heading{font-size: 24px;font-weight: 700;line-height: 1.3;margin-bottom: 13px;}
+
+.pd_product-details-list{margin-top: 26px;}
+.pd_pdl-left{color: #FFF;font-size: 32px;font-weight: 700;line-height: 1.1; background: var(--secondary-color);padding: 24px 40px 14px 24px;border-radius: 10px;}
+.pd_pdl-left h6{color: #FFF;font-size: 14px;font-weight: 500;line-height: 1;margin-bottom: 17px;}
+
+.pd_pdl-right{padding-right: 3%;min-width: 40%;}
+.pd_pdl-activity-item:not(:last-child){border-right: 1px solid rgb(0 0 0 / 10%);}
+.pd_pdl-activity-box{font-size: 14px;font-weight: 400;line-height: 1;padding: 10px 40px;}
+.pd_pdl-activity-box h5{font-size: 32px;font-weight: 600;line-height: 1;margin-bottom: 12px;}
+.pd_pdl-activity-box h6{font-size: 16px;font-weight: 600;line-height: 1;margin-bottom: 5px;}
+.pd_btn-link{color: var(--secondary-color);font-size: 14px;font-weight: 500;line-height: 1;cursor: pointer;}
+.pd_btn-link:hover{color: var(--secondary-color);}
+
+.pd_new-table.table{border-collapse: separate;border-spacing: 0 4px;margin-bottom: 0;}
+.pd_new-table.table>:not(caption)>*>*{padding: 6px 20px;vertical-align: middle;white-space: nowrap;color: var(--black-color);}
+.pd_new-table.table  tbody tr td{font-size: 15px;font-weight: 500;line-height: 1.2;letter-spacing: -0.15px;background: linear-gradient(0deg, rgba(71, 173, 29, 0.04) 0%, rgba(71, 173, 29, 0.04) 100%), #FFF;}
+.pd_new-table.table  tbody tr td .pd_icon-box-btn{background: var(--white-color);}
+.pd_green-badge{color: #FFF;font-size: 14px;font-weight: 500;line-height: 1.2;background: var(--secondary-color);padding: 6px 12px;border-radius: 4px;width: max-content;}
+.pd_icon-box-btn{width: 44px;background: var(--gray-color); padding: 5px 12px;border-radius: 30px;border: 0;}
+.pd_icon-box-btn img{width: 100%;height: 100%;object-fit: cover;}
+
+.pd_product-details-col-left{width: 39.3%;}
+.pd_product-details-col-right{width: 60.7%;padding-left: 40px;}
+
+.pd_product-request-form-box{padding: 32px 25px;border: 1px solid #E4E4E4;border-radius: 10px;}
+.pd_product-request-form-box .pd_product-details-heading{margin-bottom: 19px;letter-spacing: -0.24px;}
+.pd_product-request-form-box .form-group{margin-bottom: 14px;}
+.pd_product-request-form-box .form-label{font-size: 14px;line-height: 1;margin-bottom: 6px;}
+.pd_product-request-form-box .form-label span{color: var(--red-color);}
+.pd_product-request-form-box textarea.form-control{height: 150px;}
+.pd_product-request-form-box .btn{min-width: 101px;padding: 16px;margin-top: 6px;}
+
+.pd_pd-parts-list{margin-top: 27px;}
+.pd_pd-parts-img{width: 90px;height: 72px;border-radius: 4px;overflow: hidden;}
+.pd_pd-parts-img img{width: 100%;height: 100%;object-fit: cover;}
+.pd_pd-parts-text{width: calc(100% - 90px);padding-left: 16px;font-size: 14px;font-weight: 500;line-height: 1.5;}
+.pd_pd-parts-text h5{font-size: 16px;font-weight: 600;line-height: 1.4;margin-bottom:6px;display: -webkit-box;-webkit-line-clamp: 2;-webkit-box-orient: vertical;overflow: hidden;}
+.pd_pd-parts-text h6{color: var(--primary-color);font-size: 14px;font-weight: 500;line-height: 1.2;margin-bottom:6px;}
+.pd_pd-parts-item:not(:last-child) .pd_pd-parts-text{position: relative;padding-bottom: 12px;margin-bottom: 12px;}
+.pd_pd-parts-item:not(:last-child) .pd_pd-parts-text::after{content: '';position: absolute;bottom: 0;right: 0;width: calc(100% - 35px);height: 1px;background: #E4E4E4;}
+
+.pd_pd-parts-body{font-size: 14px;padding-top: 40px;margin-top: 40px;border-top: 1px solid rgba(0, 0, 0, 0.5);}
+.pd_pd-parts-body h4{font-size: 24px;font-weight: 800;line-height: 1.3;margin-bottom: 15px;}
+
+.pd_pd-request-cta{line-height: 1.6;}
+.pd_pd-request-cta h4{color: var(--black-color);font-size: 32px;font-weight: 800;line-height: 1.3;margin-bottom: 10px;}
+
+.pd_other-pd-container .pd_product-details-heading{font-size: 32px;}
+.pd_other-pd-container .pagination-container{margin-top:40px;padding: 0 8px;}
+.pd_other-pd-container .pagination-container .page-item.active .page-link{background-color: var(--secondary-color);}
+.pd_new-table-bordered.table{border-collapse: separate;border-spacing: 0 4px;margin-bottom: 0;}
+.pd_new-table-bordered.table>:not(caption)>*>*{padding: 6px 16px;vertical-align: middle;white-space: nowrap;color: var(--black-color);}
+.pd_new-table-bordered.table>:not(:last-child)>:last-child>*{border-bottom-color: rgba(0, 0, 0, 0.10);}
+.pd_new-table-bordered.table tr td{font-size: 14px;font-weight: 500;line-height: 1.2;letter-spacing: -0.15px;border-color: rgba(0, 0, 0, 0.10);}
+.pd_new-table-bordered.table tr th:first-child, .pd_new-table-bordered.table tr td:first-child{padding-left: 0;}
+.pd_new-table-bordered.table tr th:last-child, .pd_new-table-bordered.table tr td:last-child{padding-right: 0;}
+/* ============================ Part Details Css End ================================== */
+
+
+@media (max-width:991.98px){
+.pd_pdl-left{font-size: 28px;padding: 24px;}
+.pd_pdl-right{padding-right: 0;}
+.pd_pdl-activity-box{padding: 10px 30px;}
+.pd_pdl-activity-box h5{font-size: 28px;}
+.pd_product-details-col-left{width: 100%;}
+.pd_product-details-col-right{width: 100%;padding-left: 0;margin-top: 30px;}
+}
+
+
+@media (max-width:767.98px){
+.pd_product-details-container.has-large-padd{padding: 30px 0;}
+.pd_pdl-left{width: 100%;font-size: 24px;padding: 20px 14px 14px;}
+.pd_pdl-left h6{margin-bottom: 12px;}
+.pd_pdl-right{width: 100%;margin-top: 30px;min-width: 100%;}
+.pd_pdl-activity-item{width: 100%;}
+.pd_pdl-activity-item:not(:last-child){padding-bottom: 26px;margin-bottom: 16px;}
+.pd_pdl-activity-box{padding: 0;}
+.pd_pdl-activity-box h5{font-size: 24px;}
+.pd_pdl-activity-item:not(:last-child){border: 0;border-bottom: 1px solid rgb(0 0 0 / 10%);}
+.pd_product-request-form-box{padding: 32px 15px;}
+.pd_pd-parts-item:not(:last-child) .pd_pd-parts-text::after{width: calc(100% - 16px);}
+.pd_pd-request-cta{font-size: 14px;}
+.pd_pd-request-cta h4{font-size: 24px;}
+.pd_other-pd-container .pd_product-details-heading{font-size: 24px;}
+}

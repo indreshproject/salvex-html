@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>Environmental Inclusion</title>
+      <link rel="icon" type="image/x-icon" href="../include/images/fav-icon.svg">
+      <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+      <link href="../include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/fontawesome.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+   </head>
+   <body>
+      <div class="page-holder-wrapper bg-gray min-vh-100">
+      <!--============================== Header Start ==============================-->
+      <!-- <header id="header">
+         <nav class="navbar navbar-expand-xl">
+            <div class="container">
+               <div class="nav-inside d-flex align-items-center justify-content-between">
+                  <a class="navbar-brand" href="#"><img src="include/images/logo.svg" alt="" /></a>
+                  <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse"
+                     data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false"
+                     aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                     <div class="navbar-inside ml-auto">
+                        <ul class="navbar-nav">
+                           <li class="nav-item"><a class="nav-link" href="#">Endangered Species</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#">Region </a></li>
+                           <li class="nav-item"><a class="nav-link" href="#">Organizations</a></li>
+                        </ul>
+                        <div class="nav-inside-content d-flex flex-column gap-4 d-md-none text-center">
+                            <a href="#" class="login-link-buttom">Login</a>
+                            <a href="#" class="btn btn-default btn-sm">Signup</a>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="header-right d-none d-md-block">
+                     <a href="#" class="login-link-buttom">Login</a>
+                     <a href="#" class="btn btn-default btn-sm">Signup</a>
+                  </div>
+               </div>
+            </div>
+         </nav>
+         </header> -->
+      <!--============================== Header End ==============================-->
+      <!--============================== Header Start ==============================-->
+      <header id="header">
+         <nav class="navbar navbar-expand-xl">
+            <div class="container container1">
+               <div class="nav-inside d-flex align-items-center justify-content-between">
+                  <a class="navbar-brand" href="#"><img src="include/images/logo.svg" alt="" /></a>
+                  <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse"
+                     data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false"
+                     aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                     <div class="navbar-inside ml-auto">
+                        <ul class="navbar-nav">
+                           <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#">Species</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#">Regions</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#">Environmental Press Corp</a></li>
+                        </ul>
+                        <div class="nav-inside-content d-block d-md-none text-center">
+                           <a href="#" class="btn btn-default header-btn">Volunteer</a>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="header-right d-flex align-items-center gap-4">
+                     <div class="d-none d-md-block">
+                        <div class="divider"></div>
+                     </div>
+                     <div>
+                        <div class="notify-toggle-button">
+                           <div class="notify-toggler-icon position-relative">
+                              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M19 9.50003C19.0034 10.8199 18.6951 12.1219 18.1 13.3C17.3944 14.7118 16.3098 15.8992 14.9674 16.7293C13.6251 17.5594 12.0782 17.9994 10.5 18C9.18013 18.0035 7.87812 17.6951 6.7 17.1L1 19L2.9 13.3C2.30493 12.1219 1.99656 10.8199 2 9.50003C2.00061 7.92179 2.44061 6.37488 3.27072 5.03258C4.10083 3.69028 5.28825 2.6056 6.7 1.90003C7.87812 1.30496 9.18013 0.996587 10.5 1.00003H11C13.0843 1.11502 15.053 1.99479 16.5291 3.47089C18.0052 4.94699 18.885 6.91568 19 9.00003V9.50003Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                              </svg>
+                              <span class="notify-count">0</span>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="d-none d-md-block"><a href="#" class="btn btn-outline-green header-btn">Volunteer</a></div>
+                     <div class="header-menu-area dropdown">
+                        <a class="dropdown-toggle d-flex align-items-center" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                           <div class="header-profile-img d-flex align-items-center justify-content-center">
+                              <img src="include/images/profile-img-01.jpg" alt="">
+                           </div>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end">
+                           <div class="dropdown-menu-items">
+                              <a href="#" class="dropdown-item d-flex align-items-center">
+                                 <div class="dropdown-item-icon d-flex align-items-center justify-content-center"><img src="include/images/user__header.svg" alt=""></div>
+                                 <div class="dropdown-item-text">View Account</div>
+                              </a>
+                           </div>
+                           <div class="dropdown-menu-items">
+                              <a href="#" class="dropdown-item d-flex align-items-center">
+                                 <div class="dropdown-item-icon d-flex align-items-center justify-content-center"><img src="include/images/log-out__header.svg" alt=""></div>
+                                 <div class="dropdown-item-text">Logout</div>
+                              </a>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </nav>
+      </header>
+      <!--============================== Header End ==============================-->
+      <!-- ========================== Search Pannel start ======================== -->
+      <div class="page-search-wrapper">
+         <div class="container container1">
+            <div class="row">
+               <div class="col-lg-12">
+                  <div class="psw-outer-wrapper d-flex align-items-center">
+                     <div class="psw-search flex-grow-1 position-relative">
+                        <div class="psw-box position-relative w-100 d-flex align-items-center overflow-hidden">
+                           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <g opacity="0.6">
+                                 <path
+                                    d="M9.16667 15.8333C12.8486 15.8333 15.8333 12.8486 15.8333 9.16667C15.8333 5.48477 12.8486 2.5 9.16667 2.5C5.48477 2.5 2.5 5.48477 2.5 9.16667C2.5 12.8486 5.48477 15.8333 9.16667 15.8333Z"
+                                    stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                 <path d="M17.5 17.5L13.875 13.875" stroke="black" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                              </g>
+                           </svg>
+                           <input type="text" class="psw-input w-100"
+                              placeholder="Search Species, Regions, Organizations etc">
+                           <select class="form-select psw-search-select" aria-label="Default select example">
+                              <option selected>All</option>
+                              <option value="1">One</option>
+                              <option value="2">Two</option>
+                              <option value="3">Three</option>
+                           </select>
+                        </div>
+                     </div>
+                     <div class="psw-btn-wrapper d-flex">
+                        <div class="psw-btn">
+                           <a href="#!" class="btn btn-green-white btn-xxl h-100">Search</a>
+                        </div>
+                        <div class="psw-select-outer w-100">
+                           <select class="form-select psw-select" aria-label="Default select example">
+                              <option selected>Selecione o idioma</option>
+                              <option value="1">One</option>
+                              <option value="2">Two</option>
+                              <option value="3">Three</option>
+                           </select>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ========================== Search Pannel end ======================== -->
+      <!--============================== sustainability hero Start ==============================-->
+      <div class="sustainability-hero-container d-flex align-items-end">
+         <div class="vc-bg"><img src="include/images/vallourec-hero.jpg" alt=""></div>
+         <div class="container">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="vallourec-hero-content d-flex">
+                     <div class="vallourec-hero-logo flex-shrink-0"><img src="include/images/vallourec-logo.jpg" alt=""></div>
+                     <div class="vallourec-hero-text flex-grow-1 d-flex align-items-end">
+                        <h1>Vallourec</h1>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!--============================== sustainability hero End ==============================-->
+      <!--============================== Content container Start ==============================-->
+      <div class="sustainability-content-container sustainability-intro-container">
+         <div class="container">
+            <div class="row">
+               <div class="col-lg-10 mx-auto">
+                  <div class="sustainability-intro-content">
+                     <p>Welcome the Vallourec Environmental Inclusion page where we sponsor endangered animals and the conservation efforts by the scientists, biologists,  journalists, conservation organizations, and non-profit to save these species from extinction.</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!--============================== Content container End ==============================-->
+      <!--============================== Content container Start ==============================-->
+      <div class="sustainability-content-container pt-0 sponsored-species-container">
+         <div class="container">
+            <div class="row">
+               <div class="col-lg-10 mx-auto">
+                  <div class="sponsored-species-head d-flex flex-column gap-4 flex-md-row justify-content-md-between">
+                     <div class="ss-left">
+                        <h2>Sponsored Species</h2>
+                     </div>
+                     <div class="ss-right">
+                        <div class="ss-list d-flex flex-wrap">
+                           <div class="ss-item">
+                              <div class="ss-box w-100 h-100 d-flex flex-column text-center">
+                                 <div class="ss-img"><img src="include/images/species-1.jpg" alt=""></div>
+                                 <p>Koala</p>
+                              </div>
+                           </div>
+                           <div class="ss-item">
+                              <div class="ss-box w-100 h-100 d-flex flex-column text-center">
+                                 <div class="ss-img"><img src="include/images/species-2.jpg"  alt=""></div>
+                                 <p>California Condor</p>
+                              </div>
+                           </div>
+                           <div class="ss-item">
+                              <div class="ss-box w-100 h-100 d-flex flex-column text-center">
+                                 <div class="ss-img"><img src="include/images/species-3.jpg"  alt=""></div>
+                                 <p>African Penguin</p>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="sponsored-species-body d-flex flex-column">
+                     <!-- ============ species profile widget ================ -->
+                     <div class="species-profile-widget d-flex flex-column flex-md-row">
+                        <div class="species-profile-overview flex-shrink-0">
+                           <div class="species-profile">
+                              <div class="species-profile-img"><img src="include/images/species-1.jpg" alt=""></div>
+                              <div class="species-profile-details">
+                                 <h3>Koala</h3>
+                                 <p>Corynorhinus townsendii virginianus</p>
+                                 <!-- <div class="badge-holder d-flex align-items-center flex-wrap">
+                                    <div class="badge green-badge">Virginia, USA</div>
+                                    <div class="badge green-badge">Serengeti, Tanzania</div>
+                                    <div class="badge green-badge">Galápagos Islands, Ecuador</div>
+                                    <div class="badge green-badge">+5</div>
+                                 </div> -->
+                                 <ul class="sc-origin-list d-flex flex-wrap">
+                                    <li>
+                                       <div class="sc-origin-box" style="color: #009EDE;">
+                                          <p>Virginia, USA</p>
+                                       </div>
+                                    </li>
+                                    <li>
+                                       <div class="sc-origin-box" style="color: #009EDE;">
+                                          <p>Serengeti, Tanzania</p>
+                                       </div>
+                                    </li>
+                                    <li>
+                                       <div class="sc-origin-box" style="color: #009EDE;">
+                                          <p>Galápagos Islands, Ecuador</p>
+                                       </div>
+                                    </li>
+                                    <li>
+                                       <div class="sc-origin-box" style="color: #009EDE;">
+                                          <p>+5</p>
+                                       </div>
+                                    </li>
+                                 </ul>
+                              </div>
+                              <div class="species-profile-bottom">
+                                 <div class="species-profile-name d-flex align-items-center">
+                                    <div class="spn-icon-box"><img src="include/images/union.svg" alt=""></div>
+                                    <div class="npm-name-box">Critically Endangered</div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="species-profile-description d-flex flex-column flex-grow-1">
+                           <!-- pannel start -->
+                           <div class="description-pannel">
+                              <div class="description-pannel-box">
+                                 <div class="description-pannel-header">
+                                    <h4>The Sleepy Lives of Koalas</h4>
+                                    <div class="dropdown-holder">
+                                       <!-- dorpdown -->
+                                       <div class="dropdown custom-dropdown">
+                                          <a class="ellipsis-dots dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                          <i class="fas fa-ellipsis-h"></i>
+                                          </a>
+                                          <ul class="dropdown-menu dropdown-menu-end">
+                                             <li><a class="dropdown-item" href="#">Action</a></li>
+                                             <li><a class="dropdown-item" href="#">Another action</a></li>
+                                             <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                          </ul>
+                                       </div>
+                                       <!-- dorpdown -->
+                                    </div>
+                                 </div>
+                                 <p>Koalas sleep up to 20 hours a day! Their energy comes from eucalyptus leaves, which provide minimal nutrients but keep them calm.</p>
+                                 <div class="description-pannel-btn"><a href="#" class="btn-read-more" style="color: #009EDE;">Read More</a></div>
+                              </div>
+                           </div>
+                           <!-- pannel end -->
+                           <!-- pannel start -->
+                           <div class="description-pannel">
+                              <div class="description-pannel-box">
+                                 <div class="description-pannel-header">
+                                    <h4>Koalas: The Eucalyptus Experts</h4>
+                                    <div class="dropdown-holder">
+                                       <!-- dorpdown -->
+                                       <div class="dropdown custom-dropdown">
+                                          <a class="ellipsis-dots dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                          <i class="fas fa-ellipsis-h"></i>
+                                          </a>
+                                          <ul class="dropdown-menu dropdown-menu-end">
+                                             <li><a class="dropdown-item" href="#">Action</a></li>
+                                             <li><a class="dropdown-item" href="#">Another action</a></li>
+                                             <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                          </ul>
+                                       </div>
+                                       <!-- dorpdown -->
+                                    </div>
+                                 </div>
+                                 <p>Did you know koalas can eat up to 1 kilogram of eucalyptus leaves daily? Their digestive system is specially adapted to break down the toxins.</p>
+                                 <div class="description-pannel-btn"><a href="#" class="btn-read-more" style="color: #009EDE;">Read More</a></div>
+                              </div>
+                           </div>
+                           <!-- pannel end -->
+                           <!-- pannel start -->
+                           <div class="description-pannel">
+                              <div class="description-pannel-box">
+                                 <div class="description-pannel-header">
+                                    <h4>Why Koalas Aren’t Bears</h4>
+                                    <div class="dropdown-holder">
+                                       <!-- dorpdown -->
+                                       <div class="dropdown custom-dropdown">
+                                          <a class="ellipsis-dots dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                          <i class="fas fa-ellipsis-h"></i>
+                                          </a>
+                                          <ul class="dropdown-menu dropdown-menu-end">
+                                             <li><a class="dropdown-item" href="#">Action</a></li>
+                                             <li><a class="dropdown-item" href="#">Another action</a></li>
+                                             <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                          </ul>
+                                       </div>
+                                       <!-- dorpdown -->
+                                    </div>
+                                 </div>
+                                 <p>Koalas are often called ‘koala bears,’ but they’re actually marsupials! They carry their babies, called joeys, in a pouch until they mature.</p>
+                                 <div class="description-pannel-btn"><a href="#" class="btn-read-more" style="color: #009EDE;">Read More</a></div>
+                              </div>
+                           </div>
+                           <!-- pannel end -->
+                           <div class="viewmore-post-btn">
+                              <a href="#!" class="btn btn-current-color btn-block" style="color: #009EDE;"><span>View More Post</span></a>
+
+                           </div>
+                        </div>
+                     </div>
+                     <!-- ============ species profile widget ================ -->
+                     <!-- ============ species profile widget ================ -->
+                     <div class="species-profile-widget d-flex flex-column flex-md-row">
+                        <div class="species-profile-overview flex-shrink-0">
+                           <div class="species-profile">
+                              <div class="species-profile-img"><img src="include/images/species-2.jpg" alt=""></div>
+                              <div class="species-profile-details">
+                                 <h3>California Condor</h3>
+                                 <p>Gymnogyps californianus. </p>
+                                 <!-- <div class="badge-holder d-flex align-items-center flex-wrap">
+                                    <div class="badge green-badge">Virginia, USA</div>
+                                    <div class="badge green-badge">Serengeti, Tanzania</div>
+                                    <div class="badge green-badge">Galápagos Islands, Ecuador</div>
+                                    <div class="badge green-badge">+5</div>
+                                 </div> -->
+                                 <ul class="sc-origin-list d-flex flex-wrap">
+                                    <li>
+                                       <div class="sc-origin-box" style="color: #009EDE;">
+                                          <p>Virginia, USA</p>
+                                       </div>
+                                    </li>
+                                    <li>
+                                       <div class="sc-origin-box" style="color: #009EDE;">
+                                          <p>Serengeti, Tanzania</p>
+                                       </div>
+                                    </li>
+                                    <li>
+                                       <div class="sc-origin-box" style="color: #009EDE;">
+                                          <p>Galápagos Islands, Ecuador</p>
+                                       </div>
+                                    </li>
+                                    <li>
+                                       <div class="sc-origin-box" style="color: #009EDE;">
+                                          <p>+5</p>
+                                       </div>
+                                    </li>
+                                 </ul>
+                              </div>
+                              <div class="species-profile-bottom">
+                                 <div class="species-profile-name d-flex align-items-center">
+                                    <div class="spn-icon-box"><img src="include/images/union.svg" alt=""></div>
+                                    <div class="npm-name-box">Critically Endangered</div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="species-profile-description d-flex flex-column flex-grow-1">
+                           <!-- pannel start -->
+                           <div class="description-pannel">
+                              <div class="description-pannel-box">
+                                 <div class="description-pannel-header">
+                                    <h4>The Majestic California Condor Takes Flight</h4>
+                                    <div class="dropdown-holder">
+                                       <!-- dorpdown -->
+                                       <div class="dropdown custom-dropdown">
+                                          <a class="ellipsis-dots dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                          <i class="fas fa-ellipsis-h"></i>
+                                          </a>
+                                          <ul class="dropdown-menu dropdown-menu-end">
+                                             <li><a class="dropdown-item" href="#">Action</a></li>
+                                             <li><a class="dropdown-item" href="#">Another action</a></li>
+                                             <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                          </ul>
+                                       </div>
+                                       <!-- dorpdown -->
+                                    </div>
+                                 </div>
+                                 <p>The California Condor, one of North America's largest birds, soars across skies with wingspans over 9 feet, embodying resilience as a conservation success story.</p>
+                                 <div class="description-pannel-btn"><a href="#" class="btn-read-more" style="color: #009EDE;">Read More</a></div>
+                              </div>
+                           </div>
+                           <!-- pannel end -->
+                           <!-- pannel start -->
+                           <div class="description-pannel">
+                              <div class="description-pannel-box">
+                                 <div class="description-pannel-header">
+                                    <h4>California Condor: A Comeback From the Brink</h4>
+                                    <div class="dropdown-holder">
+                                       <!-- dorpdown -->
+                                       <div class="dropdown custom-dropdown">
+                                          <a class="ellipsis-dots dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                          <i class="fas fa-ellipsis-h"></i>
+                                          </a>
+                                          <ul class="dropdown-menu dropdown-menu-end">
+                                             <li><a class="dropdown-item" href="#">Action</a></li>
+                                             <li><a class="dropdown-item" href="#">Another action</a></li>
+                                             <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                          </ul>
+                                       </div>
+                                       <!-- dorpdown -->
+                                    </div>
+                                 </div>
+                                 <p>Once on the edge of extinction, the California Condor has made an incredible recovery thanks to breeding programs, now inspiring hope for endangered species worldwide.</p>
+                                 <div class="description-pannel-btn"><a href="#" class="btn-read-more" style="color: #009EDE;">Read More</a></div>
+                              </div>
+                           </div>
+                           <!-- pannel end -->
+                           <!-- pannel start -->
+                           <div class="description-pannel">
+                              <div class="description-pannel-box">
+                                 <div class="description-pannel-header">
+                                    <h4>California Condor: Nature's Scavenger and Sky King</h4>
+                                    <div class="dropdown-holder">
+                                       <!-- dorpdown -->
+                                       <div class="dropdown custom-dropdown">
+                                          <a class="ellipsis-dots dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                          <i class="fas fa-ellipsis-h"></i>
+                                          </a>
+                                          <ul class="dropdown-menu dropdown-menu-end">
+                                             <li><a class="dropdown-item" href="#">Action</a></li>
+                                             <li><a class="dropdown-item" href="#">Another action</a></li>
+                                             <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                          </ul>
+                                       </div>
+                                       <!-- dorpdown -->
+                                    </div>
+                                 </div>
+                                 <p>This magnificent vulture is crucial to nature’s cleanup crew. The California Condor thrives in the wild, symbolizing the power of restoration and wildlife conservation.</p>
+                                 <div class="description-pannel-btn"><a href="#" class="btn-read-more" style="color: #009EDE;">Read More</a></div>
+                              </div>
+                           </div>
+                           <!-- pannel end -->
+                           <div class="viewmore-post-btn">
+                              <a href="#!" class="btn btn-current-color btn-block" style="color: #009EDE;"><span>View More Post</span></a>
+
+                           </div>
+                        </div>
+                     </div>
+                     <!-- ============ species profile widget ================ -->
+                     <!-- ============ species profile widget ================ -->
+                     <div class="species-profile-widget d-flex flex-column flex-md-row">
+                        <div class="species-profile-overview flex-shrink-0">
+                           <div class="species-profile">
+                              <div class="species-profile-img"><img src="include/images/species-3.jpg" alt=""></div>
+                              <div class="species-profile-details">
+                                 <h3>African Penguin</h3>
+                                 <p>Spheniscus Demersus </p>
+                                 <!-- <div class="badge-holder d-flex align-items-center flex-wrap">
+                                    <div class="badge green-badge">Virginia, USA</div>
+                                    <div class="badge green-badge">Serengeti, Tanzania</div>
+                                    <div class="badge green-badge">Galápagos Islands, Ecuador</div>
+                                    <div class="badge green-badge">+5</div>
+                                 </div> -->
+                                 <ul class="sc-origin-list d-flex flex-wrap">
+                                    <li>
+                                       <div class="sc-origin-box" style="color: #009EDE;">
+                                          <p>Virginia, USA</p>
+                                       </div>
+                                    </li>
+                                    <li>
+                                       <div class="sc-origin-box" style="color: #009EDE;">
+                                          <p>Serengeti, Tanzania</p>
+                                       </div>
+                                    </li>
+                                    <li>
+                                       <div class="sc-origin-box" style="color: #009EDE;">
+                                          <p>Galápagos Islands, Ecuador</p>
+                                       </div>
+                                    </li>
+                                    <li>
+                                       <div class="sc-origin-box" style="color: #009EDE;">
+                                          <p>+5</p>
+                                       </div>
+                                    </li>
+                                 </ul>
+                              </div>
+                              <div class="species-profile-bottom">
+                                 <div class="species-profile-name d-flex align-items-center">
+                                    <div class="spn-icon-box"><img src="include/images/union.svg" alt=""></div>
+                                    <div class="npm-name-box">Critically Endangered</div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="species-profile-description d-flex flex-column flex-grow-1">
+                           <!-- pannel start -->
+                           <div class="description-pannel">
+                              <div class="description-pannel-box">
+                                 <div class="description-pannel-header">
+                                    <h4>African Penguins: Coastal Wonders</h4>
+                                    <div class="dropdown-holder">
+                                       <!-- dorpdown -->
+                                       <div class="dropdown custom-dropdown">
+                                          <a class="ellipsis-dots dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                          <i class="fas fa-ellipsis-h"></i>
+                                          </a>
+                                          <ul class="dropdown-menu dropdown-menu-end">
+                                             <li><a class="dropdown-item" href="#">Action</a></li>
+                                             <li><a class="dropdown-item" href="#">Another action</a></li>
+                                             <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                          </ul>
+                                       </div>
+                                       <!-- dorpdown -->
+                                    </div>
+                                 </div>
+                                 <p>African penguins are native to southern Africa's coasts. Known for their black and white markings, they thrive in rocky habitats and love the cold waters.</p>
+                                 <div class="description-pannel-btn"><a href="#" class="btn-read-more" style="color: #009EDE;">Read More</a></div>
+                              </div>
+                           </div>
+                           <!-- pannel end -->
+                           <!-- pannel start -->
+                           <div class="description-pannel">
+                              <div class="description-pannel-box">
+                                 <div class="description-pannel-header">
+                                    <h4>Endangered African Penguins: Conservation Efforts</h4>
+                                    <div class="dropdown-holder">
+                                       <!-- dorpdown -->
+                                       <div class="dropdown custom-dropdown">
+                                          <a class="ellipsis-dots dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                          <i class="fas fa-ellipsis-h"></i>
+                                          </a>
+                                          <ul class="dropdown-menu dropdown-menu-end">
+                                             <li><a class="dropdown-item" href="#">Action</a></li>
+                                             <li><a class="dropdown-item" href="#">Another action</a></li>
+                                             <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                          </ul>
+                                       </div>
+                                       <!-- dorpdown -->
+                                    </div>
+                                 </div>
+                                 <p>African penguins face habitat loss and overfishing. Conservation programs aim to protect their breeding grounds and increase their dwindling population in the wild.</p>
+                                 <div class="description-pannel-btn"><a href="#" class="btn-read-more" style="color: #009EDE;">Read More</a></div>
+                              </div>
+                           </div>
+                           <!-- pannel end -->
+                           <!-- pannel start -->
+                           <div class="description-pannel">
+                              <div class="description-pannel-box">
+                                 <div class="description-pannel-header">
+                                    <h4>Unique Features of African Penguins</h4>
+                                    <div class="dropdown-holder">
+                                       <!-- dorpdown -->
+                                       <div class="dropdown custom-dropdown">
+                                          <a class="ellipsis-dots dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                          <i class="fas fa-ellipsis-h"></i>
+                                          </a>
+                                          <ul class="dropdown-menu dropdown-menu-end">
+                                             <li><a class="dropdown-item" href="#">Action</a></li>
+                                             <li><a class="dropdown-item" href="#">Another action</a></li>
+                                             <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                          </ul>
+                                       </div>
+                                       <!-- dorpdown -->
+                                    </div>
+                                 </div>
+                                 <p>With their distinct donkey-like brays and excellent underwater vision, African penguins are fascinating creatures that can dive up to 130 feet for food!</p>
+                                 <div class="description-pannel-btn"><a href="#" class="btn-read-more" style="color: #009EDE;">Read More</a></div>
+                              </div>
+                           </div>
+                           <!-- pannel end -->
+                           <div class="viewmore-post-btn">
+                              <a href="#!" class="btn btn-current-color btn-block" style="color: #009EDE;"><span>View More Post</span></a>
+
+                           </div>
+                        </div>
+                     </div>
+                     <!-- ============ species profile widget ================ -->
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!--============================== Content container End ==============================-->
+      <!--============================== Footer Start ==============================-->
+      <!-- <footer id="footerBar" class="font-family-poppins">
+         <div class="container">
+             <div class="row">
+                 <div class="col-md-12">
+                     <div class="footer-upper-bar d-flex flex-column align-items-center gap-3 gap-md-0 flex-md-row justify-content-between">
+                         <div class="footer-upper-bar-left"><a href="#!" class="footer-bar-logo"><img src="include/images/logo-bw.svg" alt=""></a></div>
+                         <div class="footer-upper-bar-middle align-self-center"><p>Address : P.O. Box G-3 Aspen, CO - 81611</p></div>
+                         <div class="footer-upper-bar-right">
+                             <ul class="social-media-list mt-0 d-flex flex-wrap">
+                                 <li class="social-media-item">
+                                    <a href="#" class="social-media-box"><i class="fa-brands fa-x-twitter"></i></a>
+                                 </li>
+                                 <li class="social-media-item">
+                                    <a href="#" class="social-media-box"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                                 </li>
+                                 <li class="social-media-item">
+                                    <a href="#" class="social-media-box"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                                 </li>
+                                 <li class="social-media-item">
+                                     <a href="#" class="social-media-box"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                                  </li>
+                             </ul>
+                         </div>
+                     </div>
+                     <div class="footer-lower-bar">
+                         <div class="footer-lower-bar-content d-flex flex-column-reverse flex-md-row gap-3 align-items-center justify-content-between">
+                             <div><div class="copyright">&copy; Environmental Inclusion. All Rights Reserved.</div></div>
+                             <div>
+                                 <ul class="footer-nav d-flex align-items-center">
+                                     <li><a href="#!">Terms & Condition</a></li>
+                                     <li><a href="#!">Privacy Policy</a></li>
+                                 </ul>
+                             </div>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+         </div>
+         </footer> -->
+      <!--============================== Footer End ==============================-->
+      <!--============================== Footer Start ==============================-->
+      <footer id="footer">
+         <div class="container container1">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="footer-container d-flex flex-wrap">
+                     <div class="fc-left">
+                        <div class="footer-logo"><a href="#!"><img src="include/images/logo-bw.svg" alt=""></a></div>
+                        <p>440 Louisiana Street Suite 550,<br> Houston, TX 77002 </p>
+                        <!-- <ul class="social-media-list d-flex flex-wrap">
+                           <li class="social-media-item">
+                              <a href="#" class="social-media-box"><i class="fab fa-twitter"></i></a>
+                           </li>
+                           <li class="social-media-item">
+                              <a href="#" class="social-media-box"><i class="fab fa-instagram"></i></a>
+                           </li>
+                           <li class="social-media-item">
+                              <a href="#" class="social-media-box"><i class="fab fa-facebook-f"></i></a>
+                           </li>
+                           </ul> -->
+                     </div>
+                     <div class="fc-right d-flex flex-wrap">
+                        <div class="footer-menu-content fc-right1">
+                           <h6>Contact Us</h6>
+                           <ul class="footer-menu-list">
+                              <li class="footer-menu-item">
+                                 <a href="tel:7132299000" class="footer-menu-box">Phone : 713 229 9000 </a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Fax : 973 556 1328</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="mailto:info@environmentalInclusion.com" class="footer-menu-box">Email :
+                                 info@environmentalInclusion.com</a>
+                              </li>
+                           </ul>
+                        </div>
+                        <div class="footer-menu-content fc-right2">
+                           <h6>Support</h6>
+                           <ul class="footer-menu-list">
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Terms & Condition</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Privacy Policy</a>
+                              </li>
+                           </ul>
+                        </div>
+                        <div class="footer-menu-content fc-right3">
+                           <h6>Menu</h6>
+                           <ul class="footer-menu-list">
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Endangered Species</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Region</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Organisations</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Zoos</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">War on the Environment</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Science & Education</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">News</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Blogs</a>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="footer-credit d-flex justify-content-between align-items-center">
+                     <p>Powered By Salvex</p>
+                     <p> &copy; Environmental Inclusion. All Rights Reserved.</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </footer>
+      <!--============================== Footer End ==============================-->
+      <script src="../include/js/jquery.min.js"></script>
+      <script src="../include/js/bootstrap.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
+      <!-- <script src="include/js/main.js"></script> -->
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>

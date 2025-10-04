@@ -1,0 +1,24 @@
+.ei__main-logo-area {width: 140px;}
+.ei__logo-area {width: 189px;}
+.ei__content-img {width: 46.5%;}
+.ei__content {width: 53.5%;padding-left: 8%;}
+.ei__content-image {border-radius: 20px;overflow: hidden;}
+.ei__union-icon {width: 52px;position: absolute;top: 24px;right: 20px;}
+.ei__content-inside p a {color: #47AD1D;text-decoration: underline;}
+.ei__content-inside p a:hover{text-decoration: none;}
+.ei__content-head {padding-bottom: 30px;font-family: "IBM Plex Sans", sans-serif;padding-right: 80px;font-size: 14px;line-height: 1.5;border-bottom: 1px solid #000;margin-bottom: 40px;}
+.ei__text-title {color: #FF4242;font-size: 16px;line-height: 1.6;}
+.ei__content-head h4 {font-size: 32px;line-height: 1.5;font-weight: 700;color: #1E1E1E;margin-bottom: 0;    font-family: "Poppins", sans-serif;}
+.ei__content-inside {font-size: 18px;line-height: 1.6;font-family: "Montserrat", sans-serif;}
+.ei__content-box{margin-top: 55px;}
+@media (max-width:991.98px){
+.ei__main-logo-area {width: 117px;}
+.ei__logo-area {width: 150px;}
+.ei__content-box{margin-top: 42px;}
+.ei__content-img {width: 100%;margin-bottom: 48px;}
+.ei__content {width: 100%;padding-left: 0;}
+
+}
+@media (max-width:410.98px){
+.ei__content-head h4 {font-size: 24px;}
+}

@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Environmental Inclusion </title>
+      <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+      <link href="include/css/style.css" rel="stylesheet" type="text/css">
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+   </head>
+   <body class="p-0">
+      <!-- ================================== Button Start Here ========================== -->
+      <div class="flex-button-row py-4">
+         <div class="container">
+            <div class="row">
+               <div class="col-md-12">
+                <div class="d-button-flex d-flex flex-wrap">
+                    <div class="flex-fill flex-shrink-1"><button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#addOrganizationModal">Add Organization</button></div>
+                    <div class="flex-fill flex-shrink-1"><button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#addRegionModal">Add Region</button></div>
+                    <div class="flex-fill flex-shrink-1"><button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#addBiologistModal">Add Biologist</button></div>
+                    <div class="flex-fill flex-shrink-1"><button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#addOurTeamModal">Add Our Team</button></div>
+                    <div class="flex-fill flex-shrink-1"><button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#addReportsModal">Add Reports</button></div>
+                    <div class="flex-fill flex-shrink-1"><button type="button" class="btn btn-danger btn-block" data-bs-toggle="modal" data-bs-target="#addMediaModal">Add Media</button></div>
+                    <div class="flex-fill flex-shrink-1"><button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#addMediaModal2">Add Media-2</button></div>
+                    <div class="flex-fill flex-shrink-1"><button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#addThreatsModal">Add Threats</button></div>
+
+                    <div class="flex-fill flex-shrink-1"><button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#addNews">Add News</button></div>
+
+                    <div class="flex-fill flex-shrink-1"><button type="button" class="btn btn-default btn-block" data-bs-toggle="modal" data-bs-target="#addBlogs">Add Blogs</button></div>
+
+                </div>                  
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ================================== Button End Here ========================== -->
+      <!-- ================================== Modal Content Start Here ========================== -->
+      <div class="modal fade environmental-inclusion-modal custom-floating-input" id="addOrganizationModal">
+         <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+               <div class="modal-header pb-0">
+                  <h5 class="modal-title text-capitalize">Add Organization</h5>
+                  <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal">
+                  <img src="include/images/close-24x24.svg" alt="" />
+                  </button>
+               </div>
+               <div class="modal-body">
+                  <div class="form-floating position-relative">
+                     <div class="file-input-group">
+                        <label for="formFile" class="form-label mb-0">Browse</label>
+                        <input type="file" placeholder="file"/>
+                     </div>
+                     <input type="text" class="form-control" id="floatingInput" placeholder="image" value="Image.jpeg"/>
+                     <label for="floatingInput">Image</label>
+                  </div>
+                  <div class="form-floating position-relative">
+                     <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                     <label for="floatingInput">Title</label>
+                  </div>
+                  <div class="form-floating position-relative">
+                     <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea" ></textarea>
+                     <label for="floatingTextarea">Address ( Headquarters )</label>
+                  </div>
+                  <div class="row row-form-button justify-content-end">
+                     <div class="col-sm-6 ps-sm-0"><button type="submit" class="btn btn-default btn-block">Submit</button></div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ================================== Modal Content End Here ========================== -->
+      <!-- ================================== Modal Content Start Here ========================== -->
+      <div class="modal fade environmental-inclusion-modal custom-floating-input" id="addRegionModal">
+         <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+               <div class="modal-header pb-0">
+                  <h5 class="modal-title text-capitalize">Add Region</h5>
+                  <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal">
+                  <img src="include/images/close-24x24.svg" alt="" />
+                  </button>
+               </div>
+               <div class="modal-body">
+                  <div class="form-floating position-relative">
+                     <select class="form-select" id="floatingSelect" aria-label="Floating label select example">
+                        <option selected>Select</option>
+                        <option value="1">One</option>
+                        <option value="2">Two</option>
+                        <option value="3">Three</option>
+                     </select>
+                     <label for="floatingSelect">Region</label>
+                  </div>
+                  <div class="row row-form-button justify-content-end">
+                     <div class="col-sm-6 ps-sm-0"><button type="submit" class="btn btn-default btn-block">Submit</button></div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ================================== Modal Content End Here ========================== -->
+      <!-- ================================== Modal Content Start Here ========================== -->
+      <div class="modal fade environmental-inclusion-modal custom-floating-input" id="addBiologistModal">
+         <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+               <div class="modal-header pb-0">
+                  <h5 class="modal-title text-capitalize">Add Biologist</h5>
+                  <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal">
+                  <img src="include/images/close-24x24.svg" alt="" />
+                  </button>
+               </div>
+               <div class="modal-body">
+                  <div class="form-floating position-relative">
+                     <select class="form-select" id="floatingSelect" aria-label="Floating label select example">
+                        <option>Select</option>
+                        <option value="1" selected>Rachel Carson</option>
+                        <option value="2">Two</option>
+                        <option value="3">Three</option>
+                     </select>
+                     <label for="floatingSelect">Select Biologists</label>
+                  </div>
+                  <div class="form-floating position-relative">
+                     <div class="file-input-group">
+                        <label for="formFile" class="form-label mb-0">Browse</label>
+                        <input type="file" placeholder="file"/>
+                     </div>
+                     <input type="text" class="form-control" id="floatingInput" placeholder="image" value="Image.jpeg"/>
+                     <label for="floatingInput">Image</label>
+                  </div>
+                  <div class="form-floating position-relative">
+                     <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                     <label for="floatingInput">Name</label>
+                  </div>
+                  <div class="form-floating position-relative">
+                     <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                     <label for="floatingInput">Organization</label>
+                  </div>
+                  <div class="row row-form-button justify-content-end">
+                     <div class="col-sm-6 ps-sm-0"><button type="submit" class="btn btn-default btn-block">Submit</button></div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ================================== Modal Content End Here ========================== -->
+      <!-- ================================== Modal Content Start Here ========================== -->
+      <div class="modal fade environmental-inclusion-modal custom-floating-input" id="addOurTeamModal">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+           <div class="modal-content">
+              <div class="modal-header pb-0">
+                 <h5 class="modal-title text-capitalize">Add Our Team</h5>
+                 <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal">
+                 <img src="include/images/close-24x24.svg" alt="" />
+                 </button>
+              </div>
+              <div class="modal-body">
+                <div class="form-floating position-relative">
+                    <div class="file-input-group">
+                       <label for="formFile" class="form-label mb-0">Browse</label>
+                       <input type="file" placeholder="file"/>
+                    </div>
+                    <input type="text" class="form-control" id="floatingInput" placeholder="image" value="Image.jpeg"/>
+                    <label for="floatingInput">Image</label>
+                 </div>                
+                 <div class="form-floating position-relative">
+                    <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                    <label for="floatingInput">Name</label>
+                 </div>
+                 <div class="form-floating position-relative">
+                    <textarea class="form-control" placeholder="Leave a comment here" id="textarea" ></textarea>
+                    <label for="textarea">Description</label>
+                 </div>
+
+                 <div class="row row-form-button justify-content-end">
+                    <div class="col-sm-6 ps-sm-0"><button type="submit" class="btn btn-default btn-block">Submit</button></div>
+                 </div>
+              </div>
+           </div>
+        </div>
+     </div>
+     <!-- ================================== Modal Content End Here ========================== -->
+      <!-- ================================== Modal Content Start Here ========================== -->
+      <div class="modal fade environmental-inclusion-modal custom-floating-input" id="addReportsModal">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+           <div class="modal-content">
+              <div class="modal-header pb-0">
+                 <h5 class="modal-title text-capitalize">Add Reports</h5>
+                 <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal">
+                 <img src="include/images/close-24x24.svg" alt="" />
+                 </button>
+              </div>
+              <div class="modal-body">
+                <div class="form-floating position-relative">
+                    <div class="file-input-group">
+                       <label for="formFile" class="form-label mb-0">Browse</label>
+                       <input type="file" placeholder="file"/>
+                    </div>
+                    <input type="text" class="form-control" id="floatingInput" placeholder="image" value="Document.pdf"/>
+                    <label for="floatingInput">Document</label>
+                 </div>                
+                 <div class="form-floating position-relative">
+                    <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                    <label for="floatingInput">Title</label>
+                 </div>
+                 <div class="row row-form-button justify-content-end">
+                    <div class="col-sm-6 ps-sm-0"><button type="submit" class="btn btn-default btn-block">Submit</button></div>
+                 </div>
+              </div>
+           </div>
+        </div>
+     </div>
+     <!-- ================================== Modal Content End Here ========================== -->
+      <!-- ================================== Modal Content Start Here ========================== -->
+      <div class="modal fade environmental-inclusion-modal custom-floating-input" id="addMediaModal">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+           <div class="modal-content">
+              <div class="modal-header pb-0">
+                 <h5 class="modal-title text-capitalize">Add Media</h5>
+                 <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal">
+                 <img src="include/images/close-24x24.svg" alt="" />
+                 </button>
+              </div>
+              <div class="modal-body">
+                <div class="form-floating position-relative">
+                    <select class="form-select" id="floatingSelect" aria-label="Floating label select example">
+                       <option>Select</option>
+                       <option value="1" selected>Image</option>
+                       <option value="2">Video</option>
+                    </select>
+                    <label for="floatingSelect">Select Media Type</label>
+                 </div>
+                <div class="custom-file-row d-flex align-items-center justify-content-center">
+                    <input type="file" class="custom-file-input" id="customFile">
+                    <label class="custom-file-label w-100" for="customFile">
+                        Drag & Drop  Images Here
+                    </label>
+                 </div>
+                 <ul class="uplode-img-list d-flex flex-wrap">
+                    <li>
+                       <div class="ui-box w-100 h-100 d-flex flex-column">
+                          <div class="ui-img w-100 h-100">
+                             <img src="include/images/upload-img.jpg" alt="" />
+                          </div>
+                          <div class="close-icon d-flex align-items-center justify-content-center">
+                             <img src="include/images/close-16x16.svg" alt="" />
+                          </div>
+                       </div>
+                    </li>
+                    <li>
+                       <div class="ui-box w-100 h-100 d-flex flex-column">
+                          <div class="ui-img w-100 h-100">
+                             <img src="include/images/upload-img.jpg" alt="" />
+                          </div>
+                          <div class="close-icon d-flex align-items-center justify-content-center">
+                             <img src="include/images/close-16x16.svg" alt="" />
+                          </div>
+                       </div>
+                    </li>
+                    <li>
+                       <div class="ui-box w-100 h-100 d-flex flex-column">
+                          <div class="ui-img w-100 h-100">
+                             <img src="include/images/upload-img.jpg" alt="" />
+                          </div>
+                          <div class="close-icon d-flex align-items-center justify-content-center">
+                             <img src="include/images/close-16x16.svg" alt="" />
+                          </div>
+                       </div>
+                    </li>
+                 </ul>
+                 <div class="row row-form-button justify-content-end">
+                    <div class="col-sm-6 ps-sm-0"><button type="submit" class="btn btn-default btn-block">Submit</button></div>
+                 </div>
+              </div>
+           </div>
+        </div>
+     </div>
+     <!-- ================================== Modal Content End Here ========================== -->
+      <!-- ================================== Modal Content Start Here ========================== -->
+      <div class="modal fade environmental-inclusion-modal custom-floating-input" id="addMediaModal2">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+           <div class="modal-content">
+              <div class="modal-header pb-0">
+                 <h5 class="modal-title text-capitalize">Add Media</h5>
+                 <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal">
+                 <img src="include/images/close-24x24.svg" alt="" />
+                 </button>
+              </div>
+              <div class="modal-body">
+                <div class="form-floating position-relative">
+                    <select class="form-select" id="floatingSelect" aria-label="Floating label select example">
+                       <option>Select</option>
+                       <option value="1" selected>Video</option>
+                       <option value="2">Two</option>
+                       <option value="3">Three</option>
+                    </select>
+                    <label for="floatingSelect">Select Media Type</label>
+                 </div>
+                 <div class="form-floating position-relative">
+                    <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                    <label for="floatingInput">Video Url</label>
+                 </div> 
+                 <div class="row row-form-button justify-content-end">
+                    <div class="col-sm-6 ps-sm-0"><button type="submit" class="btn btn-default btn-block">Submit</button></div>
+                 </div>
+              </div>
+           </div>
+        </div>
+     </div>
+     <!-- ================================== Modal Content End Here ========================== -->
+      <!-- ================================== Modal Content Start Here ========================== -->
+      <div class="modal fade environmental-inclusion-modal custom-floating-input" id="addThreatsModal">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+           <div class="modal-content">
+              <div class="modal-header pb-0">
+                 <h5 class="modal-title text-capitalize">Add Threats</h5>
+                 <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal">
+                 <img src="include/images/close-24x24.svg" alt="" />
+                 </button>
+              </div>
+              <div class="modal-body">
+                <div class="form-floating position-relative">
+                    <div class="file-input-group">
+                       <label for="formFile" class="form-label mb-0">Browse</label>
+                       <input type="file" placeholder="file"/>
+                    </div>
+                    <input type="text" class="form-control" id="floatingInput" placeholder="image" value="Image.jpeg"/>
+                    <label for="floatingInput">Image</label>
+                 </div>     
+                 <div class="form-floating position-relative">
+                    <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                    <label for="floatingInput">Title</label>
+                 </div> 
+                 <div class="form-floating position-relative">
+                    <textarea class="form-control" placeholder="Leave a comment here" id="textarea" ></textarea>
+                    <label for="textarea">Description</label>
+                 </div>
+                 <div class="row row-form-button justify-content-end">
+                    <div class="col-sm-6 ps-sm-0"><button type="submit" class="btn btn-default btn-block">Submit</button></div>
+                 </div>
+              </div>
+           </div>
+        </div>
+     </div>
+     <!-- ================================== Modal Content End Here ========================== -->
+
+
+      <!-- ================================== Modal Content Start Here ========================== -->
+      <div class="modal fade environmental-inclusion-modal custom-floating-input" id="addNews">
+         <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content">
+               <div class="modal-header pb-0">
+                  <h5 class="modal-title text-capitalize">Add News</h5>
+                  <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal">
+                  <img src="include/images/close-24x24.svg" alt="" />
+                  </button>
+               </div>
+               <div class="modal-body">                
+                  <div class="form-floating position-relative">
+                     <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                     <label for="floatingInput">Title</label>
+                  </div> 
+                  <div class="modal-form-group d-flex form-col-2">        
+                     <div class="form-floating position-relative">
+                        <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                        <label for="floatingInput">Category</label>
+                     </div>        
+                     <div class="form-floating position-relative">
+                        <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                        <label for="floatingInput">Species</label>
+                     </div> 
+                  </div> 
+                  <div class="modal-form-group d-flex form-col-2">        
+                     <div class="form-floating position-relative">
+                        <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                        <label for="floatingInput">Region</label>
+                     </div>        
+                     <div class="form-floating position-relative">
+                        <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                        <label for="floatingInput">Organisation</label>
+                     </div> 
+                  </div>
+                  <div class="form-floating position-relative">
+                     <textarea class="form-control" placeholder="Leave a comment here" id="textarea" ></textarea>
+                     <label for="textarea">Write Here</label>
+                  </div>  
+                  <div class="row row-form-button justify-content-end">
+                     <div class="col-sm-4 ps-sm-0"><button type="submit" class="btn btn-default btn-block">Submit</button></div>
+                  </div> 
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ================================== Modal Content End Here ========================== -->
+
+
+
+      <!-- ================================== Modal Content Start Here ========================== -->
+      <div class="modal fade environmental-inclusion-modal custom-floating-input" id="addBlogs">
+         <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content">
+               <div class="modal-header pb-0">
+                  <h5 class="modal-title text-capitalize">Add Blogs</h5>
+                  <button type="button" class="close-btn d-flex align-items-center justify-content-center" data-bs-dismiss="modal">
+                  <img src="include/images/close-24x24.svg" alt="" />
+                  </button>
+               </div>
+               <div class="modal-body">   
+                  <div class="form-floating position-relative">
+                      <div class="file-input-group">
+                         <label for="formFile" class="form-label mb-0">Browse</label>
+                         <input type="file" placeholder="file"/>
+                      </div>
+                      <input type="text" class="form-control" id="floatingInput" placeholder="image" value="Image.jpeg"/>
+                      <label for="floatingInput">Image</label>
+                   </div>               
+                  <div class="form-floating position-relative">
+                     <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                     <label for="floatingInput">Title</label>
+                  </div> 
+                  <div class="modal-form-group d-flex form-col-2">        
+                     <div class="form-floating position-relative">
+                        <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                        <label for="floatingInput">Category</label>
+                     </div>        
+                     <div class="form-floating position-relative">
+                        <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                        <label for="floatingInput">Species</label>
+                     </div> 
+                  </div> 
+                  <div class="modal-form-group d-flex form-col-2">        
+                     <div class="form-floating position-relative">
+                        <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                        <label for="floatingInput">Region</label>
+                     </div>        
+                     <div class="form-floating position-relative">
+                        <input type="text" class="form-control" id="floatingInput" placeholder="title" />
+                        <label for="floatingInput">Organisation</label>
+                     </div> 
+                  </div>
+                  <div class="form-floating position-relative">
+                     <textarea class="form-control" placeholder="Leave a comment here" id="textarea" ></textarea>
+                     <label for="textarea">Write Here</label>
+                  </div>  
+                  <div class="row row-form-button justify-content-end">
+                     <div class="col-sm-4 ps-sm-0"><button type="submit" class="btn btn-default btn-block">Submit</button></div>
+                  </div> 
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ================================== Modal Content End Here ========================== -->
+
+
+
+
+      <script src="include/js/jquery.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>

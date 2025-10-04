@@ -1,0 +1,1370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="utf-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Salvex</title>
+   <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+   <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+   <!-- Swiper Css -->
+   <link rel="stylesheet" href="include/css/swiper-bundle.min.css" type="text/css" />
+   <link href="include/css/default.css" rel="stylesheet" type="text/css">
+   <link href="include/css/header.css" rel="stylesheet" type="text/css">
+   <link href="include/css/footer.css" rel="stylesheet" type="text/css">
+   <link href="include/css/style.css" rel="stylesheet" type="text/css">
+   <link href="include/css/brand.css" rel="stylesheet" type="text/css">
+   <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+   <style>
+      :root {
+         --brand-color1: #1A2981;
+         --brand-color2: #009EDE;
+         --brand-color3: #ccecf8;
+         --btn-text-color1: #FFF;
+         --btn-text-color2: #FFF;
+         --btn-text-color3: #000;
+      }
+   </style>
+</head>
+
+<body>
+   <!--============================== Header Start ==============================-->
+   <header id="brandHeader">
+      <div class="header-main-container">
+         <nav class="navbar navbar-expand-xl">
+            <div class="container-fluid">
+               <div class="nav-inside position-relative flex-wrap d-flex align-items-center">
+                  <a class="navbar-brand" href="#!">
+                     <img src="include/images/brand/vallourec-logo.svg" alt="" />
+                  </a>
+                  <button class="nav-icon" type="button" data-bs-toggle="modal" data-bs-target="#categoriesCollapse">
+                     <span></span>
+                     <span></span>
+                     <span></span>
+                     <span></span>
+                     <span></span>
+                     <span></span>
+                  </button>
+                  <div class="navbar-collapse flex-grow-0 d-none d-xl-block">
+                     <div class="navbar-inside ml-auto">
+                        <ul class="navbar-nav">
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!" onclick="toggleVisibility('dropDownCategories');">
+                                 Categories
+                                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3.5 7.25L7 10.75L10.5 7.25" stroke-linecap="round"
+                                       stroke-linejoin="round" />
+                                 </svg>
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!" onclick="toggleVisibility('dropDownRegions');">
+                                 Regions
+                                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3.5 7.25L7 10.75L10.5 7.25" stroke-linecap="round"
+                                       stroke-linejoin="round" />
+                                 </svg>
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">About Us</a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">Sustainability</a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="search-box-icon d-xl-none d-flex">
+                     <div class="sbi-search-icon align-items-center justify-content-center">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path
+                              d="M9.16667 15.8333C12.8486 15.8333 15.8333 12.8486 15.8333 9.16667C15.8333 5.48477 12.8486 2.5 9.16667 2.5C5.48477 2.5 2.5 5.48477 2.5 9.16667C2.5 12.8486 5.48477 15.8333 9.16667 15.8333Z"
+                              stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                           <path d="M17.5 17.5L13.875 13.875" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                              stroke-linejoin="round" />
+                        </svg>
+                     </div>
+                     <div class="sbi-close-icon align-items-center justify-content-center">
+                        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path d="M13.8477 1.23047L1.84766 13.2305" stroke="white" stroke-width="1.5"
+                              stroke-linecap="round" stroke-linejoin="round" />
+                           <path d="M1.84766 1.23047L13.8477 13.2305" stroke="white" stroke-width="1.5"
+                              stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                     </div>
+                  </div>
+                  <div class="header-right d-flex align-items-center flex-grow-1">
+                     <div class="header-search-box flex-grow-1 ms-auto dropdown position-static">
+                        <div class="header-search-box d-flex align-items-center flex-grow-1 ms-auto dropdown-toggle"
+                           data-bs-toggle="dropdown" aria-expanded="false">
+                           <svg viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <g>
+                                 <path
+                                    d="M9.20475 15.8333C12.8867 15.8333 15.8714 12.8486 15.8714 9.16667C15.8714 5.48477 12.8867 2.5 9.20475 2.5C5.52285 2.5 2.53809 5.48477 2.53809 9.16667C2.53809 12.8486 5.52285 15.8333 9.20475 15.8333Z"
+                                    stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                 <path d="M17.5381 17.5L13.9131 13.875" stroke-width="1.5" stroke="white"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                              </g>
+                           </svg>
+                           <input type="text" class="search-input" placeholder="Search Commercial Products for Sale" />
+                        </div>
+                        <div class="dropdown-menu full-width-dropdown-menu dropdown-menu-end">
+                           <div class="fwdm-head">
+                              <h3>Test</h3>
+                           </div>
+                           <div class="fwdm-body" data-simplebar>
+                              <div class="fwdm-inner-content d-flex flex-wrap">
+                                 <div class="fwdm-box">
+                                    <h4>Search in Category</h4>
+                                    <ul class="fwdm-list">
+                                       <li><a href="#!">Agriculture and Food (40)</a></li>
+                                       <li><a href="#!">Aviation (525)</a></li>
+                                       <li><a href="#!">Building Materials (123)</a></li>
+                                       <li><a href="#!">Chemicals, Minerals, Fertilizers and Plastics
+                                             (81)</a></li>
+                                       <li><a href="#!">Commercial Equipment (365)</a></li>
+                                       <li><a href="#!">Computers & Peripherals (48)</a></li>
+                                       <li><a href="#!">Consumer Goods (235)</a></li>
+                                       <li><a href="#!">Electrical Utilities & Downstream (111)</a></li>
+                                       <li><a href="#!">Heavy Equipment (127)</a></li>
+                                       <li><a href="#!">Marine (61)</a></li>
+                                       <li><a href="#!">Metals (29)</a></li>
+                                       <li><a href="#!">Oil and Gas (1226)</a></li>
+                                       <li><a href="#!">Paper & Pulp (7)</a></li>
+                                       <li><a href="#!">Pipe (605)</a></li>
+                                       <li><a href="#!">Refinery Plant (1)</a></li>
+                                    </ul>
+                                 </div>
+                                 <div class="fwdm-box">
+                                    <h4>Search in Region</h4>
+                                    <ul class="fwdm-list">
+                                       <li><a href="#!">United States (1505)</a></li>
+                                       <li><a href="#!">Africa (196)</a></li>
+                                       <li><a href="#!">Americas (282)</a></li>
+                                       <li><a href="#!">Asia-Pacific (265)</a></li>
+                                       <li><a href="#!">Europe (401)</a></li>
+                                       <li><a href="#!">Middle East (232)</a></li>
+                                       <li><a href="#!">South America (20)</a></li>
+                                       <li><a href="#!">Central America (45)</a></li>
+                                    </ul>
+                                 </div>
+                                 <div class="fwdm-box">
+                                    <h4>Search in Manufacturer</h4>
+                                    <ul class="fwdm-list">
+                                       <li><a href="#!">Airbus (38)</a></li>
+                                       <li><a href="#!">ATR (10)</a></li>
+                                       <li><a href="#!">Baker Hughes (15)</a></li>
+                                       <li><a href="#!">BMW (13)</a></li>
+                                       <li><a href="#!">Boeing (97)</a></li>
+                                       <li><a href="#!">Bombardier (10)</a></li>
+                                       <li><a href="#!">Cameron (15)</a></li>
+                                       <li><a href="#!">Caterpillar (20)</a></li>
+                                       <li><a href="#!">Cessna Aircraft Company (13)</a></li>
+                                       <li><a href="#!">CFM International (14)</a></li>
+                                       <li><a href="#!">Eaton (13)</a></li>
+                                       <li><a href="#!">General Electric (22)</a></li>
+                                       <li><a href="#!">Honeywell (41)</a></li>
+                                       <li><a href="#!">HONEYWELL AEROSPACE (15)</a></li>
+                                       <li><a href="#!">NOV (15)</a></li>
+                                    </ul>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <a href="#!" class="header-btn d-none d-xl-block">
+                        Login
+                     </a>
+                  </div>
+               </div>
+            </div>
+         </nav>
+      </div>
+      <div class="header-dashboard d-flex align-items-center">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-12">
+                  <div class="hd-container d-flex justify-content-between align-items-center">
+                     <div class="hd-left">
+                        <div class="hd-text">Welcome, Ankur</div>
+                     </div>
+                     <div class="hd-right">
+                        <ul class="header-dashboard-nav navbar-nav flex-row">
+                           <li class="nav-item header-dashboard-nav-item">
+                              <a href="#!" class="header-dashboard-nav-link nav-link">Dashboard</a>
+                           </li>
+                           <li class="nav-item header-dashboard-nav-item dropdown">
+                              <a class="header-dashboard-nav-link nav-link" href="#">My Account</a>
+                              <ul class="dropdown-menu">
+                                 <li><a class="dropdown-item" href="#">Dropdown 1</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 2</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 3</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 4</a></li>
+                              </ul>
+                           </li>
+                           <li class="nav-item header-dashboard-nav-item dropdown">
+                              <a class="header-dashboard-nav-link nav-link" href="#">Selling</a>
+                              <ul class="dropdown-menu">
+                                 <li><a class="dropdown-item" href="#">Dropdown 1</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 2</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 3</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 4</a></li>
+                              </ul>
+                           </li>
+                           <li class="nav-item header-dashboard-nav-item dropdown">
+                              <a class="header-dashboard-nav-link nav-link" href="#">Company</a>
+                              <ul class="dropdown-menu">
+                                 <li><a class="dropdown-item" href="#">Dropdown 1</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 2</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 3</a></li>
+                                 <li><a class="dropdown-item" href="#">Dropdown 4</a></li>
+                              </ul>
+                           </li>
+                           <li class="nav-item header-dashboard-nav-item">
+                              <a href="#!" class="header-dashboard-nav-link nav-link">Logout</a>
+                           </li>
+                        </ul>
+
+                        <div class="header-dashboard-cta d-xl-none" type="button" data-bs-toggle="modal"
+                           data-bs-target="#categoriesCollapse">
+                           Dashboard
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </header>
+   <!-- =========================== categories dropdown start ========================= -->
+   <div class="custom-dropdown-menu" id="dropDownCategories">
+      <div class="cdm-upper">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-md-12">
+                  <ul class="categories-nav-list d-flex flex-wrap">
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Agriculture and Food (36)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">Beer, Wine & Spirits <span>(4)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Beverage Products Retail Pack <span>(4)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Coffee & Tea <span>(2)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Food Additive & Ingredients <span>(2)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Grocery Store <span>(2)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Aviation (554)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">Aircraft Parts <span>(442)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Boeing 737 <span>(9)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Planes & Jets <span>(33)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Building Materials (105)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">A/C Units<span>(12)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Flooring Materials<span>(8)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Tile<span>(13)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Chemicals, Minerals, Fertilizers and Plastics (93)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">A/C Units<span>(12)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Flooring Materials<span>(8)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Tile<span>(13)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Aviation (554)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">Aircraft Parts <span>(442)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Boeing 737 <span>(9)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Planes & Jets <span>(33)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Agriculture and Food (36)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">Beer, Wine & Spirits <span>(4)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Beverage Products Retail Pack <span>(4)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Coffee & Tea <span>(2)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Food Additive & Ingredients <span>(2)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Grocery Store <span>(2)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Aviation (554)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">Aircraft Parts <span>(442)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Boeing 737 <span>(9)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Planes & Jets <span>(33)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Building Materials (105)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">A/C Units<span>(12)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Flooring Materials<span>(8)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Tile<span>(13)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Agriculture and Food (36)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">Beer, Wine & Spirits <span>(4)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Beverage Products Retail Pack <span>(4)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Coffee & Tea <span>(2)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Food Additive & Ingredients <span>(2)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Grocery Store <span>(2)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Aviation (554)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">Aircraft Parts <span>(442)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Boeing 737 <span>(9)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Planes & Jets <span>(33)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Building Materials (105)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">A/C Units<span>(12)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Flooring Materials<span>(8)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Tile<span>(13)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                     <li class="cnl-item">
+                        <div class="cnl-box">
+                           <h5>Aviation (554)</h5>
+                           <ul class="cnl-list">
+                              <li>
+                                 <a href="#!">Aircraft Parts <span>(442)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Boeing 737 <span>(9)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Cessna <span>(11)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Helicopters & Parts <span>(16)</span></a>
+                              </li>
+                              <li>
+                                 <a href="#!">Planes & Jets <span>(33)</span></a>
+                              </li>
+                           </ul>
+                           <a href="#!" class="viewall_btn">View All</a>
+                        </div>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="cdm-lower">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-md-12 text-center">
+                  <a href="#!" class="btn-link text-brand-color2 fs-6 fw-semibold lh-1">VIEW ALL CATEGORIES</a>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- =========================== categories dropdown end ========================= -->
+   <!-- =========================== Regions dropdown start ========================= -->
+   <div class="custom-dropdown-menu" id="dropDownRegions">
+      <div class="cdm-upper p-0">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-md-12">
+                  <ul class="cdm-menu-list d-md-flex flex-md-wrap">
+                     <li class="cdm-menu-item">
+                        <a href="#!" class="cdm-menu-link">
+                           <div class="cdm-map-img"><img src="include/images/map-img-1.png" alt="" /></div>
+                           <span>Europe (363)</span>
+                        </a>
+                     </li>
+                     <li class="cdm-menu-item">
+                        <a href="#!" class="cdm-menu-link">
+                           <div class="cdm-map-img"><img src="include/images/map-img-2.png" alt="" /></div>
+                           <span>Middle East (207)</span>
+                        </a>
+                     </li>
+                     <li class="cdm-menu-item">
+                        <a href="#!" class="cdm-menu-link">
+                           <div class="cdm-map-img"><img src="include/images/map-img-3.png" alt="" /></div>
+                           <span>South America (96)</span>
+                        </a>
+                     </li>
+                     <li class="cdm-menu-item">
+                        <a href="#!" class="cdm-menu-link">
+                           <div class="cdm-map-img"><img src="include/images/map-img-4.png" alt="" /></div>
+                           <span>Central America (7)</span>
+                        </a>
+                     </li>
+                     <li class="cdm-menu-item">
+                        <a href="#!" class="cdm-menu-link">
+                           <div class="cdm-map-img"><img src="include/images/map-img-5.png" alt="" /></div>
+                           <span>United States (1602)</span>
+                        </a>
+                     </li>
+                     <li class="cdm-menu-item">
+                        <a href="#!" class="cdm-menu-link">
+                           <div class="cdm-map-img"><img src="include/images/map-img-6.png" alt="" /></div>
+                           <span>Caribbean (9)</span>
+                        </a>
+                     </li>
+                     <li class="cdm-menu-item">
+                        <a href="#!" class="cdm-menu-link">
+                           <div class="cdm-map-img"><img src="include/images/map-img-7.png" alt="" /></div>
+                           <span>Asia-Pacific (246)</span>
+                        </a>
+                     </li>
+                     <li class="cdm-menu-item">
+                        <a href="#!" class="cdm-menu-link">
+                           <div class="cdm-map-img"><img src="include/images/map-img-8.png" alt="" /></div>
+                           <span>Africa (201)</span>
+                        </a>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="cdm-lower">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-md-12 text-center">
+                  <a href="#!" class="btn-link text-brand-color2 fs-6 fw-semibold lh-1">VIEW ALL REGIONS</a>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!--============================== Regions End ==============================-->
+   <!-- ======================== Product Detail start ==================== -->
+   <div class="product-detail-container content-container bg-white mb-3">
+      <div class="container-fluid">
+         <div class="row">
+            <div class="col-12">
+               <div class="pdc-head d-flex flex-lg-row flex-column">
+                  <div class="pdc-head-left flex-grow-1">
+                     <div class="breadcrumb-container">
+                        <ol class="breadcrumb">
+                           <li class="breadcrumb-item text-brand-color2"><a href="#!">All Listings</a></li>
+                           <li class="breadcrumb-item text-brand-color2"><a href="#!">Aviation</a></li>
+                        </ol>
+                     </div>
+                     <h1>9 5/8" 47# L80 VT R3 Unused Surplus Casing (9,400 Feet / 200 Metric Tons)</h1>
+                  </div>
+                  <div
+                     class="pdc-head-right flex-md-row flex-column flex-shrink-0 d-flex align-items-md-center mt-lg-0 mt-3">
+                     <div class="pdc-icon-list">
+                        <a href="#!" class="pdc-icon-link position-relative">
+                           <img src="include/images/brand/video.svg" alt="">
+                           <div class="pdc-icon-notification">10</div>
+                        </a>
+                        <a href="#!" class="pdc-icon-link position-relative">
+                           <img src="include/images/brand/image.svg" alt="">
+                           <div class="pdc-icon-notification">13</div>
+                        </a>
+                        <a href="#!" class="pdc-icon-link position-relative">
+                           <img src="include/images/brand/file.svg" alt="">
+                           <div class="pdc-icon-notification">10</div>
+                        </a>
+                        <a href="#!" class="pdc-icon-link position-relative"><img src="include/images/brand/mail.svg"
+                              alt=""></a>
+                        <a href="#!" class="pdc-icon-link position-relative"><img src="include/images/brand/star.svg"
+                              alt=""></a>
+                        <a href="#!" class="pdc-icon-link position-relative"><img src="include/images/brand/share-2.svg"
+                              alt=""></a>
+                     </div>
+                     <a href="#!" class="btn btn-brand-color2 mt-4 mt-md-0">Place a Bid</a>
+                  </div>
+               </div>
+
+               <div class="pdc-body d-flex">
+                  <div class="pdc-body-left flex-shrink-0">
+                     <div class="product-detail-slider-main position-relative">
+                        <div class="swiper pd-image-slider position-relative">
+                           <div class="pd-slider-icon d-flex flex-column">
+                              <a href="#!"><img src="include/images/brand/star.svg" alt=""></a>
+                              <a href="#!"><img src="include/images/brand/image.svg" alt=""></a>
+                              <a href="#!"><img src="include/images/brand/video.svg" alt=""></a>
+                              <a href="#!"><img src="include/images/brand/file.svg" alt=""></a>
+                           </div>
+                           <div class="swiper-wrapper pd-image-slider-list">
+                              <div class="swiper-slide pd-image-slider-item">
+                                 <div class="pd-image-slider-image"><img src="include/images/brand/pd-slider-1.jpg"
+                                       alt="" />
+                                 </div>
+                              </div>
+                              <div class="swiper-slide pd-image-slider-item">
+                                 <div class="pd-image-slider-image"><img src="https://placehold.co/700x700?text=Image"
+                                       alt="" />
+                                 </div>
+                              </div>
+                              <div class="swiper-slide pd-image-slider-item">
+                                 <div class="pd-image-slider-image"><img src="include/images/brand/pd-slider-1.jpg"
+                                       alt="" />
+                                 </div>
+                              </div>
+                              <div class="swiper-slide pd-image-slider-item">
+                                 <div class="pd-image-slider-image"><img src="https://placehold.co/700x700?text=Image"
+                                       alt="" />
+                                 </div>
+                              </div>
+                              <div class="swiper-slide pd-image-slider-item">
+                                 <div class="pd-image-slider-image"><img src="include/images/brand/pd-slider-1.jpg"
+                                       alt="" />
+                                 </div>
+                              </div>
+                              <div class="swiper-slide pd-image-slider-item">
+                                 <div class="pd-image-slider-image"><img src="https://placehold.co/700x700?text=Image"
+                                       alt="" />
+                                 </div>
+                              </div>
+                              <div class="swiper-slide pd-image-slider-item">
+                                 <div class="pd-image-slider-image"><img src="include/images/brand/pd-slider-1.jpg"
+                                       alt="" />
+                                 </div>
+                              </div>
+                              <div class="swiper-slide pd-image-slider-item">
+                                 <div class="pd-image-slider-image"><img src="https://placehold.co/700x700?text=Image"
+                                       alt="" />
+                                 </div>
+                              </div>
+                              <div class="swiper-slide pd-image-slider-item">
+                                 <div class="pd-image-slider-image"><img src="include/images/brand/pd-slider-1.jpg"
+                                       alt="" />
+                                 </div>
+                              </div>
+                              <div class="swiper-slide pd-image-slider-item">
+                                 <div class="pd-image-slider-image"><img src="https://placehold.co/700x700?text=Image"
+                                       alt="" />
+                                 </div>
+                              </div>
+                              <div class="swiper-slide pd-image-slider-item">
+                                 <div class="pd-image-slider-image"><img src="include/images/brand/pd-slider-1.jpg"
+                                       alt="" />
+                                 </div>
+                              </div>
+                              <div class="swiper-slide pd-image-slider-item">
+                                 <div class="pd-image-slider-image"><img src="https://placehold.co/700x700?text=Image"
+                                       alt="" />
+                                 </div>
+                              </div>
+                              <div class="swiper-slide pd-image-slider-item">
+                                 <div class="pd-image-slider-image"><img src="include/images/brand/pd-slider-1.jpg"
+                                       alt="" />
+                                 </div>
+                              </div>
+                              <div class="swiper-slide pd-image-slider-item">
+                                 <div class="pd-image-slider-image"><img src="https://placehold.co/700x700?text=Image"
+                                       alt="" />
+                                 </div>
+                              </div>
+                              <div class="swiper-slide pd-image-slider-item">
+                                 <div class="pd-image-slider-image"><img src="include/images/brand/pd-slider-1.jpg"
+                                       alt="" />
+                                 </div>
+                              </div>
+                              <div class="swiper-slide pd-image-slider-item">
+                                 <div class="pd-image-slider-image"><img src="https://placehold.co/700x700?text=Image"
+                                       alt="" />
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="swiper pd-thumbnail-slider">
+                           <div class="swiper-wrapper pd-thumbnail-slider-list">
+                              <div class="swiper-slide pd-thumbnail-slider-item">
+                                 <div class="pd-thumbnail-slider-image"><img src="include/images/brand/pd-slider-1.jpg"
+                                       alt="" /></div>
+                              </div>
+                              <div class="swiper-slide pd-thumbnail-slider-item">
+                                 <div class="pd-thumbnail-slider-image"><img
+                                       src="https://placehold.co/700x700?text=Image" alt="" /></div>
+                              </div>
+                              <div class="swiper-slide pd-thumbnail-slider-item">
+                                 <div class="pd-thumbnail-slider-image"><img src="include/images/brand/pd-slider-1.jpg"
+                                       alt="" /></div>
+                              </div>
+                              <div class="swiper-slide pd-thumbnail-slider-item">
+                                 <div class="pd-thumbnail-slider-image"><img
+                                       src="https://placehold.co/700x700?text=Image" alt="" /></div>
+                              </div>
+                              <div class="swiper-slide pd-thumbnail-slider-item">
+                                 <div class="pd-thumbnail-slider-image"><img src="include/images/brand/pd-slider-1.jpg"
+                                       alt="" /></div>
+                              </div>
+                              <div class="swiper-slide pd-thumbnail-slider-item">
+                                 <div class="pd-thumbnail-slider-image"><img
+                                       src="https://placehold.co/700x700?text=Image" alt="" /></div>
+                              </div>
+                              <div class="swiper-slide pd-thumbnail-slider-item">
+                                 <div class="pd-thumbnail-slider-image"><img src="include/images/brand/pd-slider-1.jpg"
+                                       alt="" /></div>
+                              </div>
+                              <div class="swiper-slide pd-thumbnail-slider-item">
+                                 <div class="pd-thumbnail-slider-image"><img
+                                       src="https://placehold.co/700x700?text=Image" alt="" /></div>
+                              </div>
+                              <div class="swiper-slide pd-thumbnail-slider-item">
+                                 <div class="pd-thumbnail-slider-image"><img src="include/images/brand/pd-slider-1.jpg"
+                                       alt="" /></div>
+                              </div>
+                              <div class="swiper-slide pd-thumbnail-slider-item">
+                                 <div class="pd-thumbnail-slider-image"><img
+                                       src="https://placehold.co/700x700?text=Image" alt="" /></div>
+                              </div>
+                              <div class="swiper-slide pd-thumbnail-slider-item">
+                                 <div class="pd-thumbnail-slider-image"><img src="include/images/brand/pd-slider-1.jpg"
+                                       alt="" /></div>
+                              </div>
+                              <div class="swiper-slide pd-thumbnail-slider-item">
+                                 <div class="pd-thumbnail-slider-image"><img
+                                       src="https://placehold.co/700x700?text=Image" alt="" /></div>
+                              </div>
+                              <div class="swiper-slide pd-thumbnail-slider-item">
+                                 <div class="pd-thumbnail-slider-image"><img src="include/images/brand/pd-slider-1.jpg"
+                                       alt="" /></div>
+                              </div>
+                              <div class="swiper-slide pd-thumbnail-slider-item">
+                                 <div class="pd-thumbnail-slider-image"><img
+                                       src="https://placehold.co/700x700?text=Image" alt="" /></div>
+                              </div>
+                              <div class="swiper-slide pd-thumbnail-slider-item">
+                                 <div class="pd-thumbnail-slider-image"><img src="include/images/brand/pd-slider-1.jpg"
+                                       alt="" /></div>
+                              </div>
+                              <div class="swiper-slide pd-thumbnail-slider-item">
+                                 <div class="pd-thumbnail-slider-image"><img
+                                       src="https://placehold.co/700x700?text=Image" alt="" /></div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="product-detail-navigation d-flex justify-content-between">
+                           <div class="product-detail-button product-detail-button-prev"><img
+                                 src="include/images/brand/nav-arrow-left.svg" alt=""></div>
+                           <div class="product-detail-button product-detail-button-next"><img
+                                 src="include/images/brand/nav-arrow-right.svg" alt=""></div>
+                        </div>
+                     </div>
+
+                     <div class="product-statistics d-none d-lg-block">
+                        <div class="ps-head bg-brand-color1">Activity Per Country</div>
+                        <div class="ps-image">
+                           <img src="include/images/brand/ps-map.png" alt="">
+                        </div>
+                     </div>
+                     <div class="product-statistics d-none d-lg-block">
+                        <div class="ps-head bg-brand-color2">Proposed Asking Price History</div>
+                        <div class="ps-image">
+                           <img src="include/images/brand/ps-graph.png" alt="">
+                        </div>
+                     </div>
+
+
+                  </div>
+                  <div class="pdc-body-right flex-grow-1">
+                     <div class="pdc-list">
+                        <div class="pdc-item">
+                           <div class="pdc-box d-flex flex-wrap">
+                              <div class="pdc-box-left">Listing ID</div>
+                              <div class="pdc-box-right">
+                                 <p><strong>183001469</strong></p>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="pdc-item">
+                           <div class="pdc-box d-flex flex-wrap align-items-center">
+                              <div class="pdc-box-left">Current Asking Price</div>
+                              <div class="pdc-box-right">
+                                 <div class="pdc-asking-price-box bg-brand-color3 d-flex align-items-center">
+                                    <strong>$1,160,000.00</strong>
+                                    <a href="#!" class="bg-brand-color2">Buy Now or Counter Offer</a>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="pdc-item">
+                           <div class="pdc-box d-flex flex-wrap">
+                              <div class="pdc-box-left">Quantity</div>
+                              <div class="pdc-box-right">
+                                 <p><strong>9400 Feet</strong></p>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="pdc-item">
+                           <div class="pdc-box d-flex flex-wrap">
+                              <div class="pdc-box-left">Condition</div>
+                              <div class="pdc-box-right content-box">
+                                 <h6>New</h6>
+                                 <p>This is Unused Surplus Surplus Inventory that is no longer needed for the company's
+                                    operations and must be sold to recover funds and inventory space. The buyer is
+                                    responsible for loading, freight and logistics to final destination. The Vallourec
+                                    Logistics team can provide a logistics quotes.</p>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="pdc-item">
+                           <div class="pdc-box d-flex flex-wrap align-items-center">
+                              <div class="pdc-box-left"># of Bids</div>
+                              <div class="pdc-box-right">
+                                 <div class="bid-btn-group">
+                                    <a href="#!" class="btn btn-sm btn-brand-color1">62 Bid</a>
+                                    <a href="#!" class="btn btn-sm btn-brand-color2">PLACE A BID</a>
+                                    <a href="#!" class="btn btn-sm btn-brand-color3 text-brand-color2">WATCH LISTING</a>
+                                    <a href="#!" class="btn btn-sm btn-brand-color1">CONTACT TEAM</a>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="pdc-item">
+                           <div class="pdc-box d-flex flex-wrap">
+                              <div class="pdc-box-left">Product Location</div>
+                              <div class="pdc-box-right">Middle East</div>
+                           </div>
+                        </div>
+                        <div class="pdc-item">
+                           <div class="pdc-box d-flex flex-wrap">
+                              <div class="pdc-box-left">End Time</div>
+                              <div class="pdc-box-right">
+                                 <p class="text-red"><strong>Bid As Soon As Possible</strong></p>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="pdc-item">
+                           <div class="pdc-box d-flex flex-wrap align-items-center">
+                              <div class="pdc-box-left">Time Remaining</div>
+                              <div class="pdc-box-right">
+                                 <div class="pdc-timer d-flex flex-wrap">
+                                    <div class="pdc-timer-inner dd">7 Days</div>
+                                    <div class="pdc-timer-inner hh">22 Hours</div>
+                                    <div class="pdc-timer-inner mm">43 Minutes</div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="pdc-body-divider"></div>
+                     <div class="product-description-box">
+                        <h5>Item Description</h5>
+                        <p>This lot of 9 5/8" 47# L80 VT R3 Unused Surplus Casing (9,400 Feet / 200 Metric Tons)is
+                           AVAILABLE FOR SALE as unused, surplus pipe available to be sold into the Original Use Market
+                           for Oil & Gas Applications and the Repurposing Market for Structural Applications.</p>
+                        <ul class="custom-list">
+                           <li><strong>Product</strong> - 9 5/8" 47# L80 VT R3 Casing</li>
+                           <li><strong>Quantity</strong> - 235 Joints 9,400 Ft 200 MT</li>
+                           <li><strong>Mill/Origin</strong> - Vallourec Solu,oes Tubulares do Brasil S.A. Brazil 2019
+                           </li>
+                        </ul>
+                        <p>Mill Certificates/MTRs are available on Request.</p>
+                     </div>
+                     <div class="product-description-box">
+                        <h5>Seller Terms</h5>
+                        <ul class="custom-list">
+                           <li>Vallourec and the seller have the right to reject any and all offers.</li>
+                           <li>This product is sold <strong>AS IS, WHERE IS.</strong></li>
+                           <li>Buyer is responsible for all taxes, duties, loading and freight charges.</li>
+                           <li>Seller does not offer any warranties or manufacturer warranties.</li>
+                           <li>Upon receipt of cleared funds, Seller will provide the Buyer a Release Order for item
+                              pick up. Title transfers from Seller to Buyer upon issuance of the Release Order.</li>
+                           <li><strong>It is Buyer's responsibility to verify quantities and condition at the time of
+                                 pick up.</strong> Once the product has been removed from Seller's location, there will
+                              be no adjustments based on quantity or condition.</li>
+                        </ul>
+                     </div>
+                     <div class="ai-product-description">
+                        <div class="ai-product-heading position-relative">
+                           <h5>Al Product Description</h5>
+                        </div>
+                        <div class="ai-product-description-box bg-brand-color3">
+                           <div class="ai-product-description-box-inner">
+                              <p>The John Deere Complete Diesel Engine - RG38800 is a 13.5-liter engine designed to fit
+                                 a range of John Deere key details</p>
+                              <p><strong>Engine Specifications :</strong>
+                                 #Model Number : RG38800 <br>
+                                 #Engine Type : Diesel <br>
+                                 #Displacement : 13.5 liters <br>
+                                 #Configuration : Inline 6-cylinder</p>
+
+                              <p><strong>Compatibility :</strong>
+                                 #Fits Models: John Deere 7280, 7380, 7480, 7580, 7780, and 6135</p>
+
+                              <p><strong>Features :</strong>
+                                 #High Performance: Known for delivering robust power and torque, ideal for heavy-duty
+                                 agricultural and indus #Durability: Engineered with high-quality materials and
+                                 components to ensure long-lasting performance and re #Efficiency: Designed to maximize
+                                 fuel efficiency while minimizing emissions, complying with stringent environ.</p>
+
+                              <p><strong>Applications :</strong>
+                                 This engine is typically used in John Deere agricultural equipment, particularly in
+                                 forage harvesters and large t tillage, planting, and harvesting operations.</p>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="ai-product-description">
+                        <div class="ai-product-heading position-relative">
+                           <h5>Al Manufacturer Description</h5>
+                        </div>
+                        <div class="ai-product-description-box bg-brand-color3">
+                           <div class="ai-product-description-box-inner">
+                              <p>John Deere is a globally recognized brand known for its high-quality agricultural,
+                                 construction, forestry, and lawn care equipment. The company, of 1837 by blacksmith
+                                 John Deere in Grand Detour, Illinois. Today, it is headquartered in Moline, Illinois,
+                                 and operates worldwide</p>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="ai-product-description">
+                        <div class="ai-product-heading position-relative">
+                           <h5>AI Desciption of Carbon Offset Through Manufacture Avoidance</h5>
+                        </div>
+                        <div class="ai-product-description-box bg-brand-color3">
+                           <div class="ai-product-description-box-inner">
+                              <p>18 5/8" 95.50# N80Q Big Omega Unused Surplus Casing, with a total of 2,513 feet and
+                                 weighing 109 metric tons. When considering the carbon offset of repurposing this
+                                 casing, there are several factors to account for:</p>
+                              <p>- Manufacturing Avoidance: Repurposing surplus casing avoids the emissions associated
+                                 with producing new casing materials. This includes the energy used in extraction of raw
+                                 materials, transportation, and manufacturing processes.</p>
+                              <p>- Material Type: The casing is likely made of steel, which has a significant carbon
+                                 footprint when produced from scratch. Steel production involves coal and other fossil
+                                 fuels, which emit carbon dioxide when burned.</p>
+                              <p>- Calculation of Offset: To estimate the carbon offset by repurposing, you'd look at
+                                 the emissions that would be released if new casings were manufactured compared to using
+                                 the existing ones. Steel production emits approximately 1.85 tons of CO2 per ton of
+                                 steel produced. Therefore, for 109 metric tons of steel, the emissions would be roughly
+                                 201.65 tons of CO2.</p>
+                              <p>By using the surplus casings instead of manufacturing new ones, you avoid emitting
+                                 201.65 tons of CO2. This is the estimated carbon offset when repurposing this quantity
+                                 of casing.</p>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="product-statistics d-lg-none d-block">
+                        <div class="ps-head bg-brand-color1">Activity Per Country</div>
+                        <div class="ps-image">
+                           <img src="include/images/brand/ps-map.png" alt="">
+                        </div>
+                     </div>
+                     <div class="product-statistics d-lg-none d-block">
+                        <div class="ps-head bg-brand-color2">Proposed Asking Price History</div>
+                        <div class="ps-image">
+                           <img src="include/images/brand/ps-graph.png" alt="">
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ======================== Product Detail End ====================== -->
+   <!-- ============================== Product Listing Container start =========================== -->
+   <div class="product-listing-container overflow-hidden mb-3">
+      <div class="container-fluid">
+         <div class="row">
+            <div class="col-12">
+               <div class="plc-head d-flex align-items-center justify-content-between">
+                  <h4>Other Listings in Commercial Equipment Category</h4>
+                  <a href="#!" class="btn-link text-brand-color2 d-md-block d-none">View More</a>
+               </div>
+               <div class="plc-content position-relative">
+                  <div class="product-listing-slider swiper">
+                     <div class="pls-list swiper-wrapper">
+                        <div class="pls-item swiper-slide">
+                           <div class="pls-box">
+                              <div class="pls-box-image"><img src="include/images/brand/pls-box-image5.png" alt="">
+                              </div>
+                              <div class="pls-box-text">
+                                 <h6>5" - 20" TN110HC/Q125HC SLF Reject Casing, Pup Joints, Float Collar/Sh...</h6>
+                                 <div class="text-brand-color2 fw-medium">Casing & Tubular Structural</div>
+                                 <p>101 Metric Ton</p>
+                                 <p>Oman</p>
+                                 <p>Aug-30-2024, 9:00:00 AM CST</p>
+                                 <div class="bid-count bg-brand-color1">2 Bids</div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="pls-item swiper-slide">
+                           <div class="pls-box">
+                              <div class="pls-box-image"><img src="include/images/brand/pls-box-image6.png" alt="">
+                              </div>
+                              <div class="pls-box-text">
+                                 <h6>5" - 20" TN110HC/Q125HC SLF Reject Casing, Pup Joints, Float Collar/Sh...</h6>
+                                 <div class="text-brand-color2 fw-medium">Casing & Tubular Structural</div>
+                                 <p>101 Metric Ton</p>
+                                 <p>Oman</p>
+                                 <p>Aug-30-2024, 9:00:00 AM CST</p>
+                                 <div class="bid-count bg-brand-color1">2 Bids</div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="pls-item swiper-slide">
+                           <div class="pls-box">
+                              <div class="pls-box-image"><img src="include/images/brand/pls-box-image7.png" alt="">
+                              </div>
+                              <div class="pls-box-text">
+                                 <h6>5" - 20" TN110HC/Q125HC SLF Reject Casing, Pup Joints, Float Collar/Sh...</h6>
+                                 <div class="text-brand-color2 fw-medium">Casing & Tubular Structural</div>
+                                 <p>101 Metric Ton</p>
+                                 <p>Oman</p>
+                                 <p>Aug-30-2024, 9:00:00 AM CST</p>
+                                 <div class="bid-count bg-brand-color1">2 Bids</div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="pls-item swiper-slide">
+                           <div class="pls-box">
+                              <div class="pls-box-image"><img src="include/images/brand/pls-box-image8.png" alt="">
+                              </div>
+                              <div class="pls-box-text">
+                                 <h6>5" - 20" TN110HC/Q125HC SLF Reject Casing, Pup Joints, Float Collar/Sh...</h6>
+                                 <div class="text-brand-color2 fw-medium">Casing & Tubular Structural</div>
+                                 <p>101 Metric Ton</p>
+                                 <p>Oman</p>
+                                 <p>Aug-30-2024, 9:00:00 AM CST</p>
+                                 <div class="bid-count bg-brand-color1">2 Bids</div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="pls-item swiper-slide">
+                           <div class="pls-box">
+                              <div class="pls-box-image"><img src="include/images/brand/pls-box-image5.png" alt="">
+                              </div>
+                              <div class="pls-box-text">
+                                 <h6>5" - 20" TN110HC/Q125HC SLF Reject Casing, Pup Joints, Float Collar/Sh...</h6>
+                                 <div class="text-brand-color2 fw-medium">Casing & Tubular Structural</div>
+                                 <p>101 Metric Ton</p>
+                                 <p>Oman</p>
+                                 <p>Aug-30-2024, 9:00:00 AM CST</p>
+                                 <div class="bid-count bg-brand-color1">2 Bids</div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="pls-item swiper-slide">
+                           <div class="pls-box">
+                              <div class="pls-box-image"><img src="include/images/brand/pls-box-image6.png" alt="">
+                              </div>
+                              <div class="pls-box-text">
+                                 <h6>5" - 20" TN110HC/Q125HC SLF Reject Casing, Pup Joints, Float Collar/Sh...</h6>
+                                 <div class="text-brand-color2 fw-medium">Casing & Tubular Structural</div>
+                                 <p>101 Metric Ton</p>
+                                 <p>Oman</p>
+                                 <p>Aug-30-2024, 9:00:00 AM CST</p>
+                                 <div class="bid-count bg-brand-color1">2 Bids</div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="pls-item swiper-slide">
+                           <div class="pls-box">
+                              <div class="pls-box-image"><img src="include/images/brand/pls-box-image7.png" alt="">
+                              </div>
+                              <div class="pls-box-text">
+                                 <h6>5" - 20" TN110HC/Q125HC SLF Reject Casing, Pup Joints, Float Collar/Sh...</h6>
+                                 <div class="text-brand-color2 fw-medium">Casing & Tubular Structural</div>
+                                 <p>101 Metric Ton</p>
+                                 <p>Oman</p>
+                                 <p>Aug-30-2024, 9:00:00 AM CST</p>
+                                 <div class="bid-count bg-brand-color1">2 Bids</div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="pls-item swiper-slide">
+                           <div class="pls-box">
+                              <div class="pls-box-image"><img src="include/images/brand/pls-box-image8.png" alt="">
+                              </div>
+                              <div class="pls-box-text">
+                                 <h6>5" - 20" TN110HC/Q125HC SLF Reject Casing, Pup Joints, Float Collar/Sh...</h6>
+                                 <div class="text-brand-color2 fw-medium">Casing & Tubular Structural</div>
+                                 <p>101 Metric Ton</p>
+                                 <p>Oman</p>
+                                 <p>Aug-30-2024, 9:00:00 AM CST</p>
+                                 <div class="bid-count bg-brand-color1">2 Bids</div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="swiper-button-next d-none d-xl-flex featured-listings-arrow-next"><img
+                           src="include/images/brand/nav-arrow-right.svg" alt=""></div>
+                     <div class="swiper-button-prev d-none d-xl-flex featured-listings-arrow-prev"><img
+                           src="include/images/brand/nav-arrow-left.svg" alt=""></div>
+                  </div>
+               </div>
+               <div class="view-all-cta d-flex justify-content-center mt-4 d-block d-md-none">
+                  <a href="#!" class="btn-link text-brand-color2">View More</a>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ============================== Product Listing Container End ==============================-->
+   <!--============================== Footer Start ==============================-->
+   <footer id="footer">
+      <div class="footer-upper">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-lg-4">
+                  <div class="footer-upper-left">
+                     <a href="#!" class="footer-logo">
+                        <img src="include/images/footer-logo.png" alt="" />
+                     </a>
+                     <address>
+                        440 Louisiana Street <br />
+                        Suite 550, Houston, TX 77002
+                     </address>
+                     <ul class="social-links d-lg-flex align-items-lg-center d-none">
+                        <li><a href="#!"><i class="fab fa-twitter"></i></a></li>
+                        <li><a href="#!"><i class="fab fa-instagram"></i></a></li>
+                        <li><a href="#!"><i class="fab fa-facebook-f"></i></a></li>
+                        <li><a href="#!"><i class="fab fa-linkedin-in"></i></a></li>
+                     </ul>
+                  </div>
+               </div>
+               <div class="col-lg-8">
+                  <div class="footer-upper-right d-flex flex-wrap">
+                     <div class="footer-box d-flex flex-column">
+                        <h4>ABOUT SALVEX</h4>
+                        <ul>
+                           <li><a href="#!">Company</a></li>
+                           <li><a href="#!">Impact</a></li>
+                           <li><a href="#!">Industries</a></li>
+                           <li><a href="#!">Careers</a></li>
+                           <li><a href="#!">Case Studies</a></li>
+                        </ul>
+                     </div>
+                     <div class="footer-box d-flex flex-column">
+                        <h4>CONTACT US</h4>
+                        <ul>
+                           <li><span>P :</span><a href="tel:7132299000">713.229.9000</a></li>
+                           <li><span>F :</span> 973.556.1328</li>
+                           <li><span>E :</span><a href="mailto:sales@salvex.com">sales@salvex.com</a></li>
+                        </ul>
+                        <div class="mob-social-box d-block d-lg-none">
+                           <ul class="social-links d-flex align-items-center">
+                              <li><a href="#!"><i class="fab fa-twitter"></i></a></li>
+                              <li><a href="#!"><i class="fab fa-instagram"></i></a></li>
+                              <li><a href="#!"><i class="fab fa-facebook-f"></i></a></li>
+                              <li><a href="#!"><i class="fab fa-linkedin-in"></i></a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="footer-lower">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-lg-12 d-lg-flex align-items-lg-center justify-content-lg-center">
+                  <ul class="footer-nav-list d-flex align-items-center">
+                     <li><a href="#!">Terms & Conditions</a></li>
+                     <li><a href="#!">Privacy Policy</a></li>
+                  </ul>
+                  <div class="copyright-box">
+                     <img src="include/images/white-copyright.svg" alt="" />
+                     2021 <a href="#!">Salvex Group</a>, Inc.
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <!--============================== Footer End ==============================-->
+   <!-- =================================  Categories Flyer start ==================================== -->
+   <div class="modal left-collapse fade modal-md mob-offcanvas-pannel-container menu-offcanvas-pannel"
+      id="categoriesCollapse" tabindex="-1" role="dialog">
+      <div class="modal-dialog" role="document">
+         <div class="modal-content">
+            <div class="modal-header d-flex align-items-center">
+               <h4>Welcome, Ankur</h4>
+               <div class="btn-close ms-auto" data-bs-dismiss="modal"></div>
+            </div>
+            <div class="modal-body">
+               <div class="menu-offcanvas-list">
+                  <div class="menu-offcanvas-item accordion-item">
+                     <div class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#ab1"
+                        aria-expanded="false" aria-controls="ab1">
+                        Categories
+                     </div>
+                     <div id="ab1" class="accordion-collapse collapse" data-bs-parent="#upcomingBids">
+                        <div class="accordion-body">
+                           <ul class="ct-list-mob">
+                              <li><a href="#!">Aviation (492)</a></li>
+                              <li><a href="#!">Building Materials (107)</a></li>
+                              <li><a href="#!">Chemicals, Minerals, Fertilizers and Plastics (89)</a></li>
+                              <li><a href="#!">Commercial Equipment (363)</a></li>
+                              <li><a href="#!">Computers & Peripherals (44)</a></li>
+                              <li><a href="#!">Consumer Goods (242)</a></li>
+                              <li><a href="#!">Electrical Utilities (114)</a></li>
+                              <li><a href="#!">Heavy Equipment (142)</a></li>
+                              <li><a href="#!">Marine (49)</a></li>
+                              <li><a href="#!">Metals (30)</a></li>
+                              <li><a href="#!">Oil and Gas (1247)</a></li>
+                              <li><a href="#!">Solar (98)</a></li>
+                              <li><a href="#!">Textiles (22)</a></li>
+                              <li><a href="#!">Transportation/ Vehicles/ Mobile Assets (220)</a></li>
+                              <li><a href="#!">Wind Energy (4)</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="menu-offcanvas-item accordion-item">
+                     <div class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#ab2"
+                        aria-expanded="false" aria-controls="ab2">
+                        Region
+                     </div>
+                     <div id="ab2" class="accordion-collapse collapse" data-bs-parent="#upcomingBids">
+                        <div class="accordion-body">
+                           <ul class="ct-list-mob">
+                              <li><a href="#!">Europe ( 2 )</a></li>
+                              <li><a href="#!">Middle East (248)</a></li>
+                              <li><a href="#!">South America (99)</a></li>
+                              <li><a href="#!">Central America (7)</a></li>
+                              <li><a href="#!">United States (1595)</a></li>
+                              <li><a href="#!">Caribbean (9)</a></li>
+                              <li><a href="#!">Asia-Pacific (254)</a></li>
+                              <li><a href="#!">Africa (200)</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="menu-offcanvas-item accordion-item">
+                     <div class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#ab3" aria-expanded="false" aria-controls="ab3">
+                        Manufacturer
+                     </div>
+                     <div id="ab3" class="accordion-collapse collapse" data-bs-parent="#upcomingBids">
+                        <div class="accordion-body">
+                           3
+                        </div>
+                     </div>
+                  </div>
+                  <div class="menu-offcanvas-item accordion-item">
+                     <div class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#ab4" aria-expanded="false" aria-controls="ab4">
+                        Manufacturer
+                     </div>
+                     <div id="ab4" class="accordion-collapse collapse" data-bs-parent="#upcomingBids">
+                        <div class="accordion-body">
+                           4
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="menu-offcanvas-list">
+                  <div class="menu-offcanvas-item">
+                     <a href="#!">Dashboard</a>
+                  </div>
+                  <div class="menu-offcanvas-item accordion-item">
+                     <div class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#ab5" aria-expanded="false" aria-controls="ab5">
+                        My Account
+                     </div>
+                     <div id="ab5" class="accordion-collapse collapse" data-bs-parent="#upcomingBids">
+                        <div class="accordion-body">
+                           3
+                        </div>
+                     </div>
+                  </div>
+                  <div class="menu-offcanvas-item accordion-item">
+                     <div class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#ab6" aria-expanded="false" aria-controls="ab6">
+                        Company
+                     </div>
+                     <div id="ab6" class="accordion-collapse collapse" data-bs-parent="#upcomingBids">
+                        <div class="accordion-body">
+                           4
+                        </div>
+                     </div>
+                  </div>
+                  <div class="menu-offcanvas-item">
+                     <a href="#!">Logout</a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- =================================  Categories Flyer end ==================================== -->
+   <a href="#!" class="go-top show" hidden><img src="include/images/arrow-up.svg" alt="" /></a>
+   <script src="include/js/main.js"></script>
+   <script src="include/js/bootstrap.min.js"></script>
+   <!-- Swiper JS -->
+   <script src="include/js/swiper-bundle.min.js"></script>
+   <script src="include/js/custom.js"></script>
+</body>
+
+</html>

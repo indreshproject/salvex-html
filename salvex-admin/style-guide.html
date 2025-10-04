@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Salvex - Admin pannel</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+      <link href="include/css/style.css" rel="stylesheet" type="text/css">
+   </head>
+   <body>
+   
+         <div class="container">
+            <h6>Popup</h6>
+            <hr>
+            <div class="mt-5">
+               <div class="mb-3">
+                  <a href="#!" class="btn btn-default" data-bs-toggle="modal" data-bs-target="#alert-popup">alert popup</a> 
+               </div> 
+            </div>
+         </div> 
+
+
+
+      <!-- ============================= content container start =================== -->
+      <div class="alert-container">
+         <div class="alert alert-success" role="alert">
+            <span class="alert-icon"><i><img src="include/images/check-icon.svg" alt="" /></i></span>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Efaucibus ut augue nunc scelerisque mauris fusce et, purus.</p>
+            <span class="alert-right">
+            <a href="#" class="alert-close" data-bs-dismiss="alert"><img src="include/images/close-icon.svg" alt=""></a>
+            </span>
+         </div>
+         <div class="alert alert-danger" role="alert">
+            <span class="alert-icon"><i><img src="include/images/danger.svg" alt="" /></i></span>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Efaucibus ut augue nunc scelerisque mauris fusce et, purus.</p>
+            <span class="alert-right">
+            <a href="#" class="alert-close" data-bs-dismiss="alert"><img src="include/images/close-icon.svg" alt=""></a>
+            </span>
+         </div>
+         <div class="alert alert-warning alert-white" role="alert">
+            <span class="alert-icon"><i><img src="include/images/warning.svg" alt="" /></i></span>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Efaucibus ut augue nunc scelerisque mauris fusce et, purus.</p>
+            <span class="alert-right">
+            <a href="#" class="alert-close" data-bs-dismiss="alert"><img src="include/images/close-icon.svg" alt=""></a>
+            </span>
+         </div>
+      </div>
+      <!-- ============================= content container end =================== -->
+
+      
+      <!-- ======================= Modal start ======================= -->
+      <div class="modal fade custom-modal-popup" id="alert-popup" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+         <div class="modal-dialog modal-dialog-centered modal-sm" role="document">
+            <div class="modal-content">
+               <div class="modal-body">
+                  <div class="modal-alert-box">
+                     <h4>Lorem ipsum dolor </h4>
+                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed posuere rhoncus, ut elit. Fames in nisi, nunc nunc dui at phasellus. Eu id lectus enim semper scelerisque nec quam consequat rhoncus.</p>
+                  </div>
+                  <div class="modal-action-btn">
+                     <a href="#!" class="btn btn-delete btn-md">Delete</a>
+                     <a href="#!" class="btn btn-cancel" data-bs-dismiss="modal" aria-label="Close">Cancel</a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ======================= Modal end ======================= -->
+
+
+      <script src="include/js/jquery.min.js"></script>
+      <script src="include/js/bootstrap.bundle.min.js"></script>
+      <script src="include/js/main.js"></script> 
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>

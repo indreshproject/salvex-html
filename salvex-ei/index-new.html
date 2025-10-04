@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="utf-8" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <meta name="viewport" content="width=device-width, initial-scale=1" />
+   <title>Environmental Inclusion</title>
+   <link rel="icon" type="image/x-icon" href="include/images/fav-icon.svg">
+   <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet" />
+   <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+   <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+   <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+</head>
+<body>
+   <!--============================== Header Start ==============================-->
+   <header id="header">
+      <nav class="navbar navbar-expand-xl">
+         <div class="container">
+            <div class="nav-inside d-flex align-items-center justify-content-between">
+               <a class="navbar-brand" href="#"><img src="include/images/logo.svg" alt="" /></a>
+               <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false"
+                  aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+               </button>
+               <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                  <div class="navbar-inside ml-auto">
+                     <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="#">Endangered Species</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Region </a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Organizations</a></li>
+                     </ul>
+                     <div class="nav-inside-content d-block d-md-none text-center">
+                        <a href="#" class="btn btn-default header-btn">Volunteer</a>
+                     </div>
+                  </div>
+               </div>
+               <div class="header-right d-none d-md-block">
+                  <a href="#" class="btn btn-default header-btn">Volunteer</a>
+               </div>
+            </div>
+         </div>
+      </nav>
+   </header>
+   <!--============================== Header End ==============================-->
+   <!--============================== Main Start ==============================-->
+   <main id="main">
+      <!-- HERO CONTAINER STRAT -->
+      <div class="hero-container">
+         <div class="container">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="hero-container-content d-flex flex-wrap position-relative">
+                     <div class="hero-container-text">
+                        <h1>There are a total of 41,415 endangered species and 16,306 of them are threatened with
+                           extinction</h1>
+                     </div>
+                     <div class="hero-container-image">
+                        <div class="hci-inner"><img src="include/images/hero-bg.png" alt=""></div>
+                     </div>
+                     <div class="dog-paw"><img src="include/images/dog-paw.svg" alt=""></div>
+                     <div class="bird-paw"><img src="include/images/bird-paw.svg" alt=""></div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- HERO CONTAINER END -->
+      <div class="content-container">
+         <div class="container">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="ei-category-container d-flex flex-wrap">
+                     <div class="ei-category-left d-flex flex-column">
+                        <div class="filter-header-mobile d-block d-lg-none">
+                           <h6>Browse Category</h6>
+                           <div class="close-btn"><img src="include/images/close.svg" alt=""></div>
+                        </div>
+                        <div class="ei-cat-holder flex-grow-1">
+                           <div class="ei-category-accordion">
+                              <div class="d-flex d-lg-block align-items-start">
+                                 <ul class="nav nav-tabs ei-category-nav d-lg-none d-flex" id="myTab" role="tablist">
+                                    <li class="nav-item" role="presentation">
+                                       <button class="nav-link active" id="one-tab" data-bs-toggle="tab"
+                                          data-bs-target="#one-tab-pane" type="button" role="tab"
+                                          aria-controls="one-tab-pane" aria-selected="true">Endangered Species</button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                       <button class="nav-link" id="two-tab" data-bs-toggle="tab"
+                                          data-bs-target="#two-tab-pane" type="button" role="tab"
+                                          aria-controls="two-tab-pane" aria-selected="false">Region</button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                       <button class="nav-link" id="three-tab" data-bs-toggle="tab"
+                                          data-bs-target="#three-tab-pane" type="button" role="tab"
+                                          aria-controls="three-tab-pane" aria-selected="false">Organizations</button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                       <button class="nav-link" id="four-tab" data-bs-toggle="tab"
+                                          data-bs-target="#four-tab-pane" type="button" role="tab"
+                                          aria-controls="four-tab-pane" aria-selected="true">Environmentalists</button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                       <button class="nav-link" id="five-tab" data-bs-toggle="tab"
+                                          data-bs-target="#five-tab-pane" type="button" role="tab"
+                                          aria-controls="five-tab-pane" aria-selected="false">Zoos & Wildlife
+                                          Reserves</button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                       <button class="nav-link" id="six-tab" data-bs-toggle="tab"
+                                          data-bs-target="#six-tab-pane" type="button" role="tab"
+                                          aria-controls="six-tab-pane" aria-selected="false">Science & Education</button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                       <button class="nav-link" id="seven-tab" data-bs-toggle="tab"
+                                          data-bs-target="#seven-tab-pane" type="button" role="tab"
+                                          aria-controls="seven-tab-pane" aria-selected="true">War on the Environment
+                                          - Threats</button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                       <button class="nav-link" id="eight-tab" data-bs-toggle="tab"
+                                          data-bs-target="#eight-tab-pane" type="button" role="tab"
+                                          aria-controls="eight-tab-pane" aria-selected="false">News</button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                       <button class="nav-link" id="nine-tab" data-bs-toggle="tab"
+                                          data-bs-target="#nine-tab-pane" type="button" role="tab"
+                                          aria-controls="nine-tab-pane" aria-selected="false">Blogs</button>
+                                    </li>
+                                 </ul>
+                                 <div class="tab-content accordion ei-category-tab" id="myTabContent">
+                                    <div class="tab-pane fade show active accordion-item" id="one-tab-pane" role="tabpanel"
+                                       aria-labelledby="one-tab" tabindex="0">
+                                       <div class="accordion-header d-lg-block d-none" id="headingOne">
+                                          <div class="accordion-button" type="button" data-bs-toggle="collapse"
+                                             data-bs-target="#collapseOne" aria-expanded="true"
+                                             aria-controls="collapseOne">
+                                             Endangered Species
+                                          </div>
+                                       </div>
+                                       <div id="collapseOne" class="accordion-collapse collapse show d-lg-block"
+                                          aria-labelledby="headingOne" data-bs-parent="#myTabContent">
+                                          <div class="accordion-body">
+                                             <ul class="ei-category-list">
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Amphibians</a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Mammals</a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Conifers</a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Birds</a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Sharks & Rays</a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Reef Corals</a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Crustaceans</a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Reptiles</a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Cycads</a>
+                                                </li>
+                                             </ul>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="tab-pane fade accordion-item" id="two-tab-pane" role="tabpanel"
+                                       aria-labelledby="two-tab" tabindex="0">
+                                       <h2 class="accordion-header d-lg-block d-none" id="headingTwo">
+                                          <button class="accordion-button collapsed" type="button"
+                                             data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false"
+                                             aria-controls="collapseTwo">
+                                             Region
+                                          </button>
+                                       </h2>
+                                       <div id="collapseTwo" class="accordion-collapse collapse d-lg-block"
+                                          aria-labelledby="headingTwo" data-bs-parent="#myTabContent">
+                                          <div class="accordion-body">
+                                             <ul class="ei-category-list">
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                             </ul>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="tab-pane fade accordion-item" id="three-tab-pane" role="tabpanel"
+                                       aria-labelledby="three-tab" tabindex="0">
+                                       <h2 class="accordion-header d-lg-block d-none" id="headingthree">
+                                          <button class="accordion-button collapsed" type="button"
+                                             data-bs-toggle="collapse" data-bs-target="#collapsethree"
+                                             aria-expanded="false" aria-controls="collapsethree">
+                                             Organizations
+                                          </button>
+                                       </h2>
+                                       <div id="collapsethree" class="accordion-collapse collapse d-lg-block"
+                                          aria-labelledby="headingthree" data-bs-parent="#myTabContent">
+                                          <div class="accordion-body">
+                                             <ul class="ei-category-list">
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                             </ul>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="tab-pane fade accordion-item" id="four-tab-pane" role="tabpanel"
+                                       aria-labelledby="four-tab" tabindex="0">
+                                       <h2 class="accordion-header d-lg-block d-none" id="headingfour">
+                                          <button class="accordion-button collapsed" type="button"
+                                             data-bs-toggle="collapse" data-bs-target="#collapsefour" aria-expanded="false"
+                                             aria-controls="collapsefour">
+                                             Environmentalists
+                                          </button>
+                                       </h2>
+                                       <div id="collapsefour" class="accordion-collapse collapse d-lg-block"
+                                          aria-labelledby="headingfour" data-bs-parent="#myTabContent">
+                                          <div class="accordion-body">
+                                             <ul class="ei-category-list">
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                             </ul>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="tab-pane fade accordion-item" id="five-tab-pane" role="tabpanel"
+                                       aria-labelledby="five-tab" tabindex="0">
+                                       <h2 class="accordion-header d-lg-block d-none" id="headingfive">
+                                          <button class="accordion-button collapsed" type="button"
+                                             data-bs-toggle="collapse" data-bs-target="#collapsefive" aria-expanded="false"
+                                             aria-controls="collapsefive">
+                                             Zoos & Wildlife Reserves
+                                          </button>
+                                       </h2>
+                                       <div id="collapsefive" class="accordion-collapse collapse d-lg-block"
+                                          aria-labelledby="headingfive" data-bs-parent="#myTabContent">
+                                          <div class="accordion-body">
+                                             <ul class="ei-category-list">
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                             </ul>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="tab-pane fade accordion-item" id="six-tab-pane" role="tabpanel"
+                                       aria-labelledby="six-tab" tabindex="0">
+                                       <h2 class="accordion-header d-lg-block d-none" id="headingsix">
+                                          <button class="accordion-button collapsed" type="button"
+                                             data-bs-toggle="collapse" data-bs-target="#collapsesix" aria-expanded="false"
+                                             aria-controls="collapsesix">
+                                             Science & Education
+                                          </button>
+                                       </h2>
+                                       <div id="collapsesix" class="accordion-collapse collapse d-lg-block"
+                                          aria-labelledby="headingsix" data-bs-parent="#myTabContent">
+                                          <div class="accordion-body">
+                                             <ul class="ei-category-list">
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                             </ul>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="tab-pane fade accordion-item" id="seven-tab-pane" role="tabpanel"
+                                       aria-labelledby="seven-tab" tabindex="0">
+                                       <h2 class="accordion-header d-lg-block d-none" id="headingseven">
+                                          <button class="accordion-button collapsed" type="button"
+                                             data-bs-toggle="collapse" data-bs-target="#collapseseven"
+                                             aria-expanded="false" aria-controls="collapseseven">
+                                             War on the Environment
+                                             - Threats
+                                          </button>
+                                       </h2>
+                                       <div id="collapseseven" class="accordion-collapse collapse d-lg-block"
+                                          aria-labelledby="headingseven" data-bs-parent="#myTabContent">
+                                          <div class="accordion-body">
+                                             <ul class="ei-category-list">
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                             </ul>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="tab-pane fade accordion-item" id="eight-tab-pane" role="tabpanel"
+                                       aria-labelledby="eight-tab" tabindex="0">
+                                       <h2 class="accordion-header d-lg-block d-none" id="headingeight">
+                                          <button class="accordion-button collapsed" type="button"
+                                             data-bs-toggle="collapse" data-bs-target="#collapseeight"
+                                             aria-expanded="false" aria-controls="collapseeight">
+                                             News
+                                          </button>
+                                       </h2>
+                                       <div id="collapseeight" class="accordion-collapse collapse d-lg-block"
+                                          aria-labelledby="headingeight" data-bs-parent="#myTabContent">
+                                          <div class="accordion-body">
+                                             <ul class="ei-category-list">
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                             </ul>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="tab-pane fade accordion-item" id="nine-tab-pane" role="tabpanel"
+                                       aria-labelledby="nine-tab" tabindex="0">
+                                       <h2 class="accordion-header d-lg-block d-none" id="headingnine">
+                                          <button class="accordion-button collapsed" type="button"
+                                             data-bs-toggle="collapse" data-bs-target="#collapsenine" aria-expanded="false"
+                                             aria-controls="collapsenine">
+                                             Blogs
+                                          </button>
+                                       </h2>
+                                       <div id="collapsenine" class="accordion-collapse collapse d-lg-block"
+                                          aria-labelledby="headingnine" data-bs-parent="#myTabContent">
+                                          <div class="accordion-body">
+                                             <ul class="ei-category-list">
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                             </ul>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>                           
+                           </div>
+                           <div class="ei-green-label-block">
+                              <div class="ei-g-l-title">Near to Extinction</div>
+                              <div class="ei-g-l-row">
+                                 <ul class="ei-g-l-list">
+                                    <li class="ei-g-l-item">
+                                       <div class="ei-g-l-box w-100 h-100 d-flex">
+                                          <div class="ei-g-l-heading flex-grow-1">Amphibians</div>
+                                          <div class="ei-g-l-number flex-shrink-0">12%</div>
+                                       </div>
+                                    </li>
+                                    <li class="ei-g-l-item">
+                                       <div class="ei-g-l-box w-100 h-100 d-flex">
+                                          <div class="ei-g-l-heading flex-grow-1">Birds</div>
+                                          <div class="ei-g-l-number flex-shrink-0">25%</div>
+                                       </div>
+                                    </li>
+                                    <li class="ei-g-l-item">
+                                       <div class="ei-g-l-box w-100 h-100 d-flex">
+                                          <div class="ei-g-l-heading flex-grow-1">Conifers</div>
+                                          <div class="ei-g-l-number flex-shrink-0">2%</div>
+                                       </div>
+                                    </li>
+                                    <li class="ei-g-l-item">
+                                       <div class="ei-g-l-box w-100 h-100 d-flex">
+                                          <div class="ei-g-l-heading flex-grow-1">Crustaceans</div>
+                                          <div class="ei-g-l-number flex-shrink-0">6%</div>
+                                       </div>
+                                    </li>
+                                    <li class="ei-g-l-item">
+                                       <div class="ei-g-l-box w-100 h-100 d-flex">
+                                          <div class="ei-g-l-heading flex-grow-1">Cycads</div>
+                                          <div class="ei-g-l-number flex-shrink-0">16%</div>
+                                       </div>
+                                    </li>
+                                    <li class="ei-g-l-item">
+                                       <div class="ei-g-l-box w-100 h-100 d-flex">
+                                          <div class="ei-g-l-heading flex-grow-1">Fish</div>
+                                          <div class="ei-g-l-number flex-shrink-0">37%</div>
+                                       </div>
+                                    </li>
+                                    <li class="ei-g-l-item">
+                                       <div class="ei-g-l-box w-100 h-100 d-flex">
+                                          <div class="ei-g-l-heading flex-grow-1">Insects</div>
+                                          <div class="ei-g-l-number flex-shrink-0">25%</div>
+                                       </div>
+                                    </li>
+                                    <li class="ei-g-l-item">
+                                       <div class="ei-g-l-box w-100 h-100 d-flex">
+                                          <div class="ei-g-l-heading flex-grow-1">Mammals</div>
+                                          <div class="ei-g-l-number flex-shrink-0">32%</div>
+                                       </div>
+                                    </li>
+                                    <li class="ei-g-l-item">
+                                       <div class="ei-g-l-box w-100 h-100 d-flex">
+                                          <div class="ei-g-l-heading flex-grow-1">Reef Corals</div>
+                                          <div class="ei-g-l-number flex-shrink-0">21%</div>
+                                       </div>
+                                    </li>
+                                    <li class="ei-g-l-item">
+                                       <div class="ei-g-l-box w-100 h-100 d-flex">
+                                          <div class="ei-g-l-heading flex-grow-1">Reptiles</div>
+                                          <div class="ei-g-l-number flex-shrink-0">31%</div>
+                                       </div>
+                                    </li>
+                                    <li class="ei-g-l-item">
+                                       <div class="ei-g-l-box w-100 h-100 d-flex">
+                                          <div class="ei-g-l-heading flex-grow-1">Sharks & Rays</div>
+                                          <div class="ei-g-l-number flex-shrink-0">38%</div>
+                                       </div>
+                                    </li>
+                                 </ul>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="filter-footer-mob-btn d-block d-lg-none">
+                           <a href="#" class="btn btn-dark-green btn-block">Apply</a>
+                        </div>
+                     </div>
+                     <div class="ei-category-right">
+                        <div class="ei-category-details">
+                           <div class="blog-list-container">
+                              <div class="ei-heading d-flex justify-content-between align-items-center">
+                                 <h4>Education And Posts</h4>
+                                 <a href="#!" class="btn btn-default">Add Posts</a>
+                              </div>
+                              <div class="gallery-map">
+                                 <div class="grid">
+                                    <div class="grid-sizer"></div>
+                                    <div class="grid-item">
+                                       <div class="eap-box" data-bs-toggle="modal" data-bs-target="#galleryModal1">
+                                          <div class="eap-img-box">
+                                             <img class="w-100 h-100 object-fit-cover"
+                                                src="include/images/eap-img-1.jpg" alt="">
+                                          </div>
+                                          <div class="eap-text-box">
+                                             <h5>Zaire Lipshutz</h5>
+                                             <p>Grade : 8</p>
+                                             <div class="eap-list d-flex flex-wrap">
+                                                <div class="eap-item">
+                                                   #Turtle
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Organization
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Region
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="grid-item">
+                                       <div class="eap-box" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                          <div class="eap-img-box">
+                                             <img class="w-100 h-100 object-fit-cover"
+                                                src="include/images/eap-img-2.jpg" alt="">
+                                          </div>
+                                          <div class="eap-text-box">
+                                             <h5>Zaire Lipshutz</h5>
+                                             <p>Grade : 8</p>
+                                             <div class="eap-list d-flex flex-wrap">
+                                                <div class="eap-item">
+                                                   #Turtle
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Organization
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Region
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="grid-item">
+                                       <div class="eap-box" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                          <div class="eap-img-box">
+                                             <img class="w-100 h-100 object-fit-cover"
+                                                src="include/images/eap-img-3.jpg" alt="">
+                                          </div>
+                                          <div class="eap-text-box">
+                                             <h5>Zaire Lipshutz</h5>
+                                             <p>Grade : 8</p>
+                                             <div class="eap-list d-flex flex-wrap">
+                                                <div class="eap-item">
+                                                   #Turtle
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Organization
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Region
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="grid-item">
+                                       <div class="eap-box" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                          <div class="eap-img-box">
+                                             <img class="w-100 h-100 object-fit-cover"
+                                                src="include/images/eap-img-4.jpg" alt="">
+                                          </div>
+                                          <div class="eap-text-box">
+                                             <h5>Zaire Lipshutz</h5>
+                                             <p>Grade : 8</p>
+                                             <div class="eap-list d-flex flex-wrap">
+                                                <div class="eap-item">
+                                                   #Turtle
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Organization
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Region
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="grid-item">
+                                       <div class="eap-box" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                          <div class="eap-img-box">
+                                             <img class="w-100 h-100 object-fit-cover"
+                                                src="include/images/eap-img-5.jpg" alt="">
+                                          </div>
+                                          <div class="eap-text-box">
+                                             <h5>Zaire Lipshutz</h5>
+                                             <p>Grade : 8</p>
+                                             <div class="eap-list d-flex flex-wrap">
+                                                <div class="eap-item">
+                                                   #Turtle
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Organization
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Region
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="grid-item">
+                                       <div class="eap-box" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                          <div class="eap-img-box">
+                                             <img class="w-100 h-100 object-fit-cover"
+                                                src="include/images/eap-img-6.jpg" alt="">
+                                          </div>
+                                          <div class="eap-text-box">
+                                             <h5>Zaire Lipshutz</h5>
+                                             <p>Grade : 8</p>
+                                             <div class="eap-list d-flex flex-wrap">
+                                                <div class="eap-item">
+                                                   #Turtle
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Organization
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Region
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="grid-item">
+                                       <div class="eap-box" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                          <div class="eap-img-box">
+                                             <img class="w-100 h-100 object-fit-cover"
+                                                src="include/images/eap-img-7.jpg" alt="">
+                                          </div>
+                                          <div class="eap-text-box">
+                                             <h5>Zaire Lipshutz</h5>
+                                             <p>Grade : 8</p>
+                                             <div class="eap-list d-flex flex-wrap">
+                                                <div class="eap-item">
+                                                   #Turtle
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Organization
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Region
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="grid-item">
+                                       <div class="eap-box" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                          <div class="eap-img-box">
+                                             <img class="w-100 h-100 object-fit-cover"
+                                                src="include/images/eap-img-8.jpg" alt="">
+                                          </div>
+                                          <div class="eap-text-box">
+                                             <h5>Zaire Lipshutz</h5>
+                                             <p>Grade : 8</p>
+                                             <div class="eap-list d-flex flex-wrap">
+                                                <div class="eap-item">
+                                                   #Turtle
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Organization
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Region
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="grid-item">
+                                       <div class="eap-box" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                          <div class="eap-img-box">
+                                             <img class="w-100 h-100 object-fit-cover"
+                                                src="include/images/eap-img-9.jpg" alt="">
+                                          </div>
+                                          <div class="eap-text-box">
+                                             <h5>Zaire Lipshutz</h5>
+                                             <p>Grade : 8</p>
+                                             <div class="eap-list d-flex flex-wrap">
+                                                <div class="eap-item">
+                                                   #Turtle
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Organization
+                                                </div>
+                                                <div class="eap-item">
+                                                   #Region
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="browse-category-mob d-block d-lg-none">
+         <a href="#!" class="btn btn-block btn-dark-green">Browse Category</a>
+      </div>
+   </main>
+   <!--============================== Main End ==============================-->
+   <!--============================== Footer Start ==============================-->
+   <footer id="footer">
+      <div class="container">
+         <div class="row">
+            <div class="col-md-12">
+               <div class="footer-container d-flex flex-wrap">
+                  <div class="fc-left">
+                     <div class="footer-logo"><a href="#!"><img src="include/images/logo-bw.svg" alt=""></a>
+                     </div>
+                     <p>440 Louisiana Street Suite 550,<br> Houston, TX 77002 </p>
+                     <ul class="social-media-list d-flex flex-wrap">
+                        <li class="social-media-item">
+                           <a href="#" class="social-media-box"><i class="fab fa-twitter"></i></a>
+                        </li>
+                        <li class="social-media-item">
+                           <a href="#" class="social-media-box"><i class="fab fa-instagram"></i></a>
+                        </li>
+                        <li class="social-media-item">
+                           <a href="#" class="social-media-box"><i class="fab fa-facebook-f"></i></a>
+                        </li>
+                     </ul>
+                  </div>
+                  <div class="fc-right d-flex flex-wrap">
+                     <div class="footer-menu-content fc-right1">
+                        <h6>Contact Us</h6>
+                        <ul class="footer-menu-list">
+                           <li class="footer-menu-item">
+                              <a href="tel:7132299000" class="footer-menu-box">Phone : 713 229 9000 </a>
+                           </li>
+                           <li class="footer-menu-item">
+                              <a href="#!" class="footer-menu-box">Fax : 973 556 1328</a>
+                           </li>
+                           <li class="footer-menu-item">
+                              <a href="mailto:info@environmentalInclusion.com" class="footer-menu-box">Email :
+                                 info@environmentalInclusion.com</a>
+                           </li>
+                        </ul>
+                     </div>
+                     <div class="footer-menu-content fc-right2">
+                        <h6>Support</h6>
+                        <ul class="footer-menu-list">
+                           <li class="footer-menu-item">
+                              <a href="#!" class="footer-menu-box">Terms & Condition</a>
+                           </li>
+                           <li class="footer-menu-item">
+                              <a href="#!" class="footer-menu-box">Privacy Policy</a>
+                           </li>
+                        </ul>
+                     </div>
+                     <div class="footer-menu-content fc-right3">
+                        <h6>Menu</h6>
+                        <ul class="footer-menu-list">
+                           <li class="footer-menu-item">
+                              <a href="#!" class="footer-menu-box">Endangered Species</a>
+                           </li>
+                           <li class="footer-menu-item">
+                              <a href="#!" class="footer-menu-box">Region</a>
+                           </li>
+                           <li class="footer-menu-item">
+                              <a href="#!" class="footer-menu-box">Organisations</a>
+                           </li>
+                           <li class="footer-menu-item">
+                              <a href="#!" class="footer-menu-box">Zoos</a>
+                           </li>
+                           <li class="footer-menu-item">
+                              <a href="#!" class="footer-menu-box">War on the Environment</a>
+                           </li>
+                           <li class="footer-menu-item">
+                              <a href="#!" class="footer-menu-box">Science & Education</a>
+                           </li>
+                           <li class="footer-menu-item">
+                              <a href="#!" class="footer-menu-box">News</a>
+                           </li>
+                           <li class="footer-menu-item">
+                              <a href="#!" class="footer-menu-box">Blogs</a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+               <div class="footer-lower d-flex flex-wrap">
+                  <div class="footer-lower-logo"><a href="#!"><img src="include/images/salvex-logo.svg" alt=""></a>
+                  </div>
+                  <div class="footer-lower-menu d-flex justify-content-end">
+                     <div class="footer-lower-menu-item"><a href="#!" class="footer-lower-menu-box">Company</a>
+                     </div>
+                     <div class="footer-lower-menu-item"><a href="#!" class="footer-lower-menu-box">Sustainability
+                           Solutions</a></div>
+                     <div class="footer-lower-menu-item"><a href="#!" class="footer-lower-menu-box">Industries</a></div>
+                     <div class="footer-lower-menu-item"><a href="#!" class="footer-lower-menu-box">Careers</a>
+                     </div>
+                     <div class="footer-lower-menu-item"><a href="#!" class="footer-lower-menu-box">Case Studies
+                        </a>
+                     </div>
+                     <div class="footer-lower-menu-item"><a href="#!" class="footer-lower-menu-box">Environmental</a>
+                     </div>
+                     <div class="footer-lower-menu-item"><a href="#!" class="footer-lower-menu-box">Press</a>
+                     </div>
+                     <div class="footer-lower-menu-item"><a href="#!" class="footer-lower-menu-box">Marketplace</a>
+                     </div>
+                  </div>
+               </div>
+               <div class="footer-credit d-flex justify-content-between align-items-center">
+                  <p>Powered By Salvex</p>
+                  <p> &copy; Environmental Inclusion. All Rights Reserved.</p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <!--============================== Footer End ==============================-->
+
+
+   <!-- ============================ modal Start ========================= -->
+<div class="modal fade signup-modal" id="galleryModal">
+   <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+         <div class="signup-modal-parent d-flex flex-wrap">
+            <div class="signup-modal-box">
+               <div class="gmb-media-box">
+                  <div class="signup-modal-close ms-auto d-block d-lg-none" data-bs-dismiss="modal">
+                     <img src="include/images/close-24x24.svg" alt="x close icon">
+                  </div>
+                  <div class="gmb-media position-relative">
+                     <img class="w-100 h-100 object-fit-cover" src="include/images/gmb-img.jpg" alt="">
+                  </div>
+               </div>
+               <div class="gmb-content-box d-flex flex-wrap">
+                  <div class="gmb-content-left">
+                     <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown
+                        printer took a galley of type and scrambled it to make a type specimen book. It has survived not
+                        only five centuries, but also the leap into electronic typesetting, remaining essentially
+                        unchanged.</p>
+                     <p>It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum
+                        passages, and more recently with desktop publishing software like Aldus PageMaker including
+                        versions of Lorem Ipsum.</p>
+                     <div class="gmb-cl-list d-flex flex-wrap">
+                        <div class="gmb-cl-item">
+                           #Turtle
+                        </div>
+                        <div class="gmb-cl-item">
+                           #Organization
+                        </div>
+                        <div class="gmb-cl-item">
+                           #Region
+                        </div>
+                     </div>
+                  </div>
+                  <div class="gmb-content-right">
+                     <h5>Martin</h5>
+                     <div class="gmb-cr-list d-flex flex-column">
+                        <div class="gmb-cr-item">
+                           <div class="gmb-cr-title text-uppercase">Grade</div>
+                           <div class="gmb-cr-number fw-medium">8</div>
+                        </div>
+                        <div class="gmb-cr-item">
+                           <div class="gmb-cr-title text-uppercase">School</div>
+                           <div class="gmb-cr-number fw-medium">Midland School</div>
+                        </div>
+                        <div class="gmb-cr-item">
+                           <div class="gmb-cr-title text-uppercase">Teacher</div>
+                           <div class="gmb-cr-number fw-medium">Martin</div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="signup-modal-close-box d-none d-lg-block">
+               <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                  <img src="include/images/x-close-24x24.svg" alt="x close icon">
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+</div>
+<!-- ============================ modal  End ========================= -->
+ <!-- ============================ modal Start ========================= -->
+<div class="modal fade signup-modal" id="galleryModal1">
+   <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+         <div class="signup-modal-parent d-flex flex-wrap">
+            <div class="signup-modal-box">
+               <div class="gmb-media-box">
+                   <div class="signup-modal-close ms-auto d-block d-lg-none" data-bs-dismiss="modal">
+                       <img src="include/images/close-24x24.svg" alt="x close icon">
+                    </div>
+                   <div class="gmb-media position-relative">
+                       <iframe src="https://www.youtube.com/embed/tgbNymZ7vqY" width="100%" height="100%"
+                        frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>                     
+                   </div>
+               </div>
+               <div class="gmb-content-box d-flex flex-wrap">
+                   <div class="gmb-content-left">
+                       <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.</p>
+                       <p>It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+                       <div class="gmb-cl-list d-flex flex-wrap">
+                           <div class="gmb-cl-item">
+                               #Turtle
+                           </div>
+                           <div class="gmb-cl-item">
+                               #Organization
+                           </div>
+                           <div class="gmb-cl-item">
+                               #Region
+                           </div>
+                       </div>
+                   </div>
+                   <div class="gmb-content-right">
+                       <h5>Martin</h5>
+                       <div class="gmb-cr-list d-flex flex-column">
+                           <div class="gmb-cr-item">
+                               <div class="gmb-cr-title text-uppercase">Grade</div>
+                               <div class="gmb-cr-number fw-medium">8</div>
+                           </div>
+                           <div class="gmb-cr-item">
+                               <div class="gmb-cr-title text-uppercase">School</div>
+                               <div class="gmb-cr-number fw-medium">Midland School</div>
+                           </div>
+                           <div class="gmb-cr-item">
+                               <div class="gmb-cr-title text-uppercase">Teacher</div>
+                               <div class="gmb-cr-number fw-medium">Martin</div>
+                           </div>
+                       </div>
+                   </div>
+               </div>
+            </div>
+            <div class="signup-modal-close-box d-none d-lg-block">
+               <div class="signup-modal-close ms-auto" data-bs-dismiss="modal">
+                  <img src="include/images/x-close-24x24.svg" alt="x close icon">
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+</div>
+<!-- ============================ modal  End ========================= -->
+   <script src="include/js/jquery.min.js"></script>
+   <script src="include/js/bootstrap.min.js"></script>
+   <script src="include/js/main.js"></script>
+   <script src="include/js/custom.js"></script>
+</body>
+</html>
+
+

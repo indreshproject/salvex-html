@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Salvex - Admin pannel</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+      <link href="include/css/style.css" rel="stylesheet" type="text/css">
+   </head>
+   <body>
+      <!--============================== Header Start ==============================-->
+      <header id="header">
+         <nav class="navbar navbar-expand-xl">
+            <div class="container-fluid">
+               <div class="nav-inside d-flex align-items-center justify-content-between">
+                  <a class="navbar-brand" href="#!"><img src="include/images/logo.svg" alt="" /></a>
+                  <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="mainNav">
+                     <div class="navbar-inside w-100 d-flex align-items-center">
+                        <ul class="navbar-nav">
+                           <li class="nav-item"><a class="nav-link" href="#!">Menu 1</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#!">Menu 2</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#!">Menu 3</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#!">Menu 4</a></li>
+                        </ul>
+                        <div class="header-search-box position-relative">
+                           <input class="w-100" type="search" placeholder="Enter Auction ID" />
+                           <img class="search__icon" src="include/images/search.svg" alt="" />
+                        </div>
+                     </div>
+                  </div>
+                  <div class="header-right d-flex flex-wrap">
+                     <div class="header-icon-item">
+                        <div class="header-notify-box w-100 h-100 position-relative">
+                           <span class="notify-count">12</span>
+                           <img src="include/images/bell.svg" alt="" />
+                        </div>
+                     </div>
+                     <div class="header-name-box fw-medium dropdown">
+                        <span class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Welcome, Chance Schleifer!</span> 
+                        <ul class="dropdown-menu dropdown-menu-end">
+                           <li><a class="dropdown-item" href="#!">Option 1</a></li>
+                           <li><a class="dropdown-item" href="#!">Option 2</a></li>
+                           <li><a class="dropdown-item" href="#!">Option 3</a></li>
+                        </ul>
+                     </div> 
+                  </div>
+               </div>
+            </div>
+         </nav>
+      </header>
+      <!--============================== Header End ==============================-->
+      <!-- ============================= content container start =================== -->
+      <div class="chat-outer d-flex flex-wrap">
+         <div class="chat-sidebar h-100 d-flex flex-column">
+            <!-- <ul class="nav nav-tabs" id="myTab" role="tablist">
+               <li class="nav-item" role="presentation">
+                  <div class="nav-link active" id="tabA" data-bs-toggle="tab" data-bs-target="#paneA" >Users</div>
+               </li>
+               <li class="nav-item" role="presentation">
+                  <div class="nav-link" id="tabB" data-bs-toggle="tab" data-bs-target="#paneB" >Listings</div>
+               </li>
+            </ul> -->
+            <div class="tab-content flex-grow-1" id="myTabContent">
+               <div class="tab-pane fade show active h-100 flex-column" id="paneA">
+                  <div class="search-widget position-relative">
+                     <input class="sw-search" type="search" placeholder="Search" />
+                     <div class="sw-icon-box d-flex align-items-center justify-content-center"><img class="w-100 h-100" src="include/images/sw-search.svg" alt="" /></div>
+                  </div>
+                  <div class="chat-member-widget flex-grow-1">
+                     <ul class="chat-member-list">
+                        <li class="chat-member-item">
+                           <div class="chat-member-box d-flex flex-wrap w-100 h-100 chat-pending-notify">
+                              <div class="chat-member-image">
+                                 <div class="chat-member-img w-100 h-100"><img src="include/images/placeholder.png" alt="" /></div>
+                              </div>
+                              <div class="custom-profile" style="background-color: #FFD1D1;"><p>gg</p></div> 
+                              <div class="chat-member-detail">
+                                 <h5>Kaiya Bator<div class="online-member"></div></h5>
+                                 <div class="chat-member-txt">
+                                    <p>Lorem Ipsum has been the industry's standard</p>
+                                    <span class="d-flex align-items-center justify-content-center">14</span>
+                                 </div>
+                              </div>
+                           </div>
+                        </li>
+                        <li class="chat-member-item">
+                           <div class="chat-member-box w-100 h-100 active d-flex flex-wrap">
+                              <div class="chat-member-image">
+                                 <div class="chat-member-img w-100 h-100"><img src="include/images/jg.png" alt="" /></div>
+                              </div>
+                              <div class="custom-profile" style="background-color: #f5e8c8;"><p>gg</p></div>
+                              <div class="chat-member-detail">
+                                 <h5>Justin Gouse<div class="online-member"></div></h5>
+                                 <div class="chat-member-txt">
+                                    <p>Lorem Ipsum has been the industry's standard</p>
+                                 </div>
+                              </div>
+                           </div>
+                        </li>
+                        <li class="chat-member-item">
+                           <div class="chat-member-box w-100 h-100 d-flex flex-wrap">
+                              <div class="chat-member-image">
+                                 <div class="chat-member-img w-100 h-100"><img src="include/images/ld-img.png" alt="" /></div>
+                              </div>
+                              <div class="custom-profile" style="background-color: #f7e8d0;"><p>gg</p></div>
+                              <div class="chat-member-detail">
+                                 <h5>Lincoln Dorwart<div class="online-member"></div></h5>
+                                 <div class="chat-member-txt">
+                                    <p>Lorem Ipsum has been the industry's standard</p>
+                                 </div>
+                              </div>
+                           </div>
+                        </li>
+                        <li class="chat-member-item">
+                           <div class="chat-member-box w-100 h-100 d-flex flex-wrap">
+                              <div class="chat-member-image">
+                                 <div class="chat-member-img w-100 h-100"><img src="include/images/je-img.png" alt="" /></div>
+                              </div>
+                              <div class="custom-profile" ><p>gg</p></div>
+                              <div class="chat-member-detail">
+                                 <h5>Jocelyn Ekstrom Bothman<div class="offline-member rounded-circle"></div></h5>
+                                 <div class="chat-member-txt">
+                                    <p>Lorem Ipsum has been the industry's standard</p>
+                                 </div> 
+                              </div>
+                           </div>
+                        </li>
+                        <li class="chat-member-item">
+                           <div class="chat-member-box w-100 h-100 d-flex flex-wrap">
+                              <div class="chat-member-image">
+                                 <div class="chat-member-img w-100 h-100"><img src="include/images/cg-img.png" alt="" /></div>
+                              </div>
+                              <div class="custom-profile" style="background-color: #f5e8c8;"><p>gg</p></div>
+                              <div class="chat-member-detail">
+                                 <h5>Chance Gouse<div class="online-member"></div></h5>
+                                 <div class="chat-member-txt">
+                                    <p>Lorem Ipsum has been the industry's standard</p>
+                                 </div>
+                              </div>
+                           </div>
+                        </li>
+                     </ul>
+                  </div>
+               </div> 
+            </div>
+         </div>
+         <div class="chat-main-container h-100 d-flex flex-column">
+            <div class="chat-pannel-header d-flex align-items-center justify-content-between">
+
+               <div class="cp-member  d-flex align-items-center flex-wrap">
+                  <div class="chat-menu-icon d-lg-none" id="chatCollapseBtn"><i class="fas fa-comments"></i></div>
+                  <div class="custom-profile" style="background-color: #f5e8c8;"><p>gg</p></div>
+                  <div class="cp-member-details position-relative">
+                     Justin Gouse
+                     <div class="online-member"></div>
+                  </div> 
+               </div>
+
+               <div class="list-detail-pannel d-flex flex-wrap align-items-center">
+                  <div class="list-detail-content">
+                     <div class="list-detail-name">Listing Name</div>
+                     <div class="list-detail-txt">EB Switch Subs , Wiring Subs, Plug & Shoot Subs, Bull Plugs, Baker Firing Heads & More</div>
+                  </div>
+                  <div class="list-detail-btn"  data-bs-toggle="modal" data-bs-target="#listingName" >Show Details</div>
+               </div>
+            </div>
+            <div class="chat-pannel-body flex-grow-1 d-flex flex-column"> 
+               <div class="message d-flex flex-column align-items-start position-relative send">
+                  <div class="m-content">
+                     <p>Hi...</p>
+                  </div>
+                  <div class="m-profile-icon rounded-circle"><img src="include/images/ab-image.png" alt="" /></div>
+                  <div class="m-text-xs d-flex align-items-center">24:00</div>
+               </div>
+               <div class="message d-flex flex-column align-items-start position-relative received">
+                  <div class="m-content">
+                     <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s</p>
+                  </div>
+                  <div class="m-profile-icon rounded-circle"><img src="include/images/jg-image.png" alt="" /></div>
+                  <div class="m-text-xs d-flex align-items-center">24:00 <span></span> Justin Gouse</div>
+               </div>
+               <div class="message d-flex flex-column align-items-start position-relative send">
+                  <div class="m-content">
+                     <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+                  </div>
+                  <div class="m-profile-icon rounded-circle"><img src="include/images/ab-image.png" alt="" /></div>
+                  <div class="m-text-xs d-flex align-items-center">24:00</div>
+               </div>
+               <div class="message d-flex flex-column align-items-start position-relative received">
+                  <div class="media-widget-box position-relative">
+                     <div class="media-widget-file-icon d-flex align-items-center justify-content-center">
+                        <img src="include/images/file.svg" alt="" />
+                     </div>
+                     <div class="media-widget-content">
+                        <div class="media-intro">
+                           <div class="media-into d-flex flex-nowrap"><span>filenam...12</span>.zip</div>
+                        </div>
+                        <div class="file-size">Zip • <span>5.05 mb</span></div>
+                     </div>
+                     <div class="media-widget-download-icon d-flex align-items-center justify-content-center"><img src="include/images/download-circle-icon.svg" alt="" /></div>
+                  </div>
+                  <!-- <div class="m-content">
+                     <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s</p>
+                  </div> -->
+                  <div class="m-profile-icon rounded-circle"><img src="include/images/jg-image.png" alt="" /></div>
+                  <div class="m-text-xs d-flex align-items-center">24:00 <span></span> Justin Gouse</div>
+               </div>
+            </div>
+            <div class="chat-pannel-footer">
+               <div class="custom-input-group w-100 d-flex align-items-center">
+                  <div class="input-group-prepend">
+                     <a href="#!" class="w-100 h-100 rounded-circle d-flex align-items-center justify-content-center"><img src="include/images/paperclip.svg" alt=""></a>
+                  </div>
+                  <input type="text" class="custom-send-input flex-grow-1 rounded-pill h-100" placeholder="Type a message">
+                  <div class="input-group-append rounded-circle">
+                     <a href="#!" class="w-100 h-100 rounded-circle d-flex align-items-center justify-content-center"><img src="include/images/send.svg" alt=""></a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ============================= content container end =================== -->
+      
+
+      
+      <!-- =================================  Profile Flyer start ==================================== -->
+      <div class="modal right-collapse fade modal_sm offcanvas-pannel-container" id="listingName" tabindex="-1" role="dialog">
+         <div class="modal-dialog" role="document">
+            <div class="modal-content">
+               <div class="pannel-header p-4 d-flex align-items-center justify-content-start">
+                  <h4>Listing Name</h4>
+                  <div class="btn-close ms-auto" data-bs-dismiss="modal"></div>
+               </div>
+               <div class="pannel-body p-4" data-simplebar>
+                  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s</p>                  
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- =================================  Profile Flyer end ==================================== -->
+
+
+      <script src="include/js/jquery.min.js"></script>
+      <script src="include/js/bootstrap.bundle.min.js"></script>
+      <script src="include/js/main.js"></script> 
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>

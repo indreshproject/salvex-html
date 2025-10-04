@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Environmental Inclusion</title>
+    <link rel="icon" type="image/x-icon" href="include/images/fav-icon.svg">
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+    <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+</head>
+
+
+<body>
+    <!--============================== Header Start ==============================-->
+    <header id="header">
+        <nav class="navbar navbar-expand-xl">
+            <div class="container">
+                <div class="nav-inside d-flex align-items-center justify-content-between">
+                    <a class="navbar-brand" href="#"><img src="include/images/logo.svg" alt="" /></a>
+                    <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                        <div class="navbar-inside ml-auto">
+                            <ul class="navbar-nav">
+                                <li class="nav-item"><a class="nav-link" href="#">Endangered Species</a></li>
+                                <li class="nav-item"><a class="nav-link" href="#">Region </a></li>
+                                <li class="nav-item"><a class="nav-link" href="#">Organizations</a></li>
+                            </ul>
+
+                            <div class="nav-inside-content d-block d-md-none text-center">
+                                <a href="#" class="btn btn-default header-btn">Volunteer</a>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="header-right d-none d-md-block">
+                        <a href="#" class="btn btn-default header-btn">Volunteer</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!--============================== Header End ==============================-->
+
+    <!--============================== Main Start ==============================-->
+    <main id="main">
+
+        <div class="map-hero">
+            <div class="map-hero-image"><img src="include/images/tab-map1.png" alt=""></div>
+        </div>
+
+        <div class="content-container region-heading-container">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="rhc-box d-flex flex-wrap justify-content-between">
+                            <div class="rhc-box-left">
+                                <span class="text-title text-green">Region</span>
+                                <h1>West Virginia</h1>
+                                <div class="rhc-box-icon d-flex">
+                                    <a href="#!"><img src="include/images/share.svg" alt=""></a>
+                                    <a href="#!"><img src="include/images/edit.svg" alt=""></a>
+                                </div>
+                            </div>
+                            <div class="rhc-box-right">
+                                <div class="rhc-box-inner d-flex flex-wrap">
+                                    <div class="rhc-statics-box">
+                                        <p>Number of Species</p>
+                                        <h6>500</h6>
+                                    </div>
+                                    <div class="rhc-statics-box">
+                                        <p>Organisations</p>
+                                        <h6>8</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- ================ Tabs container start ========================= -->
+        <div class="tabs-block-container new-tabs-block-container">
+            <div class="tbc-head">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <form class="d-lg-none">
+                                <select class="form-select" id="tabSelector">
+                                    <option value="pills-one">Details</option>
+                                    <option value="pills-two">War on the Environment – Threats</option>
+                                    <option value="pills-three">Zoos & Wildlife Reserves</option>
+                                    <option value="pills-four">Endangered Species</option>
+                                    <option value="pills-five">Organizations</option>
+                                    <option value="pills-six">Science & Education</option>
+                                    <option value="pills-seven">News</option>
+                                    <option value="pills-eight">Blog</option>
+                                </select>
+                            </form>
+                            <ul class="nav nav-pills d-lg-flex d-none" id="pills-tab" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <div class="nav-link active" id="pills-one-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-one" type="button" role="tab" aria-controls="pills-one"
+                                        aria-selected="true">Details</div>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <div class="nav-link" id="pills-two-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-two" type="button" role="tab" aria-controls="pills-two"
+                                        aria-selected="false">War on the Environment – Threats</div>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <div class="nav-link" id="pills-three-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-three" type="button" role="tab"
+                                        aria-controls="pills-three" aria-selected="false">Zoos & Wildlife Reserves</div>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <div class="nav-link" id="pills-four-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-four" type="button" role="tab" aria-controls="pills-four"
+                                        aria-selected="false">Endangered Species</div>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <div class="nav-link" id="pills-five-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-five" type="button" role="tab" aria-controls="pills-five"
+                                        aria-selected="false">Organizations</div>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <div class="nav-link" id="pills-six-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-six" type="button" role="tab" aria-controls="pills-six"
+                                        aria-selected="false">Science & Education</div>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <div class="nav-link" id="pills-seve-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-seven" type="button" role="tab"
+                                        aria-controls="pills-seven" aria-selected="false">News</div>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <div class="nav-link" id="pills-eight-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-eight" type="button" role="tab"
+                                        aria-controls="pills-eight" aria-selected="false">Blog</div>
+                                </li>
+                            </ul>
+                            <!-- <div class="nav-pill-mob-list nav-pill-mob-slider d-lg-none d-block">
+                                <div class="nav-pill-mob-item">
+                                    <div class="nav-pill-mob-box">
+                                        <div class="nsv-pill-mob-inner">Details</div>
+                                    </div>
+                                </div>
+                                <div class="nav-pill-mob-item">
+                                    <div class="nav-pill-mob-box">
+                                        <div class="nsv-pill-mob-inner">War on the Environment – Threats</div>
+                                    </div>
+                                </div>
+                                <div class="nav-pill-mob-item">
+                                    <div class="nav-pill-mob-box">
+                                        <div class="nsv-pill-mob-inner">Zoos & Wildlife Reserves</div>
+                                    </div>
+                                </div>
+                                <div class="nav-pill-mob-item">
+                                    <div class="nav-pill-mob-box">
+                                        <div class="nsv-pill-mob-inner">Endangered Species</div>
+                                    </div>
+                                </div>
+                                <div class="nav-pill-mob-item">
+                                    <div class="nav-pill-mob-box">
+                                        <div class="nsv-pill-mob-inner">Organizations</div>
+                                    </div>
+                                </div>
+                                <div class="nav-pill-mob-item">
+                                    <div class="nav-pill-mob-box">
+                                        <div class="nsv-pill-mob-inner">Science & Education</div>
+                                    </div>
+                                </div>
+                                <div class="nav-pill-mob-item">
+                                    <div class="nav-pill-mob-box">
+                                        <div class="nsv-pill-mob-inner">News</div>
+                                    </div>
+                                </div>
+                                <div class="nav-pill-mob-item">
+                                    <div class="nav-pill-mob-box">
+                                        <div class="nsv-pill-mob-inner">Blog</div>
+                                    </div>
+                                </div>
+                            </div> -->
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tbc-body overflow-hidden">
+                <div class="tab-content " id="pills-tabContent">
+                    <div class="tab-pane fade show active" id="pills-one" role="tabpanel"
+                        aria-labelledby="pills-one-tab">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="tbc-body-inner">
+                                        <div class="tbc-details d-flex flex-wrap region-details-main">
+                                            <div class="tbc-details-right">
+                                                <p>West Virginia is home to a diverse array of wildlife, thanks to its
+                                                    varied geography and climate. The state's
+                                                    forests, mountains, rivers, and wetlands provide habitat for a wide
+                                                    range of mammals, birds, reptiles, and
+                                                    amphibians.</p>
+                                                <p>Some of the most iconic wildlife species in West Virginia include the
+                                                    black bear, white-tailed deer, eastern wild
+                                                    turkey, and brook trout. Other notable species found in the state
+                                                    include the bobcat, river otter, timber
+                                                    rattlesnake, and several species of salamander.</p>
+                                                <p>Conservation efforts are focused on protecting and restoring wildlife
+                                                    habitat, managing populations of game species,
+                                                    and reducing the impacts of human activities on wildlife
+                                                    populations. West Virginia also has several state parks and
+                                                    wildlife management areas that provide important habitat for
+                                                    wildlife and opportunities for outdoor recreation.</p>
+                                            </div>
+                                            <div class="tbc-details-left">
+                                                <img src="include/images/region-tab-img.png" alt="" />
+                                            </div>
+                                        </div>
+                                        <div class="tbc-details-bg">
+                                            <img src="include/images/region-tab-img.png" alt="" />
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="national-sanctuaries-container grey-bg">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-md-12">
+                                        <div class="ei-heading">
+                                            <h5>National Parks/ Sanctuaries</h5>
+                                        </div>
+                                        <p class="pt-5">No records found!</p>
+                                        <ul class="ei-grid-list d-flex flex-wrap">
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/sanctuary-1.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Canaan Valley National Wildlife Refuge</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/sanctuary-2.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Monongahela National Forest</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/sanctuary-3.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Panther Wildlife Management Area</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/sanctuary-4.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Green Bottom Wildlife Management Area</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/sanctuary-5.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Ohio River Islands National Wildlife Refuge</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-two" role="tabpanel" aria-labelledby="pills-two-tab">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="tbc-body-inner">
+                                        <ul class="ei-grid-list d-flex flex-wrap">
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/mountaineer-meat-market.png" alt="">
+                                                    </div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Mountaineer Meat Market
+                                                            and Seafood Co.</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-three" role="tabpanel" aria-labelledby="pills-three-tab">
+                        <div class="national-sanctuaries-container grey-bg">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-md-12">
+                                        <div class="ei-heading">
+                                            <h5>National Parks/ Sanctuaries</h5>
+                                        </div>
+                                        <p class="pt-5">No records found!</p>
+                                        <ul class="ei-grid-list d-flex flex-wrap">
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/sanctuary-1.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Canaan Valley National Wildlife Refuge</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/sanctuary-2.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Monongahela National Forest</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/sanctuary-3.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Panther Wildlife Management Area</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/sanctuary-4.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Green Bottom Wildlife Management Area</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/sanctuary-5.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Ohio River Islands National Wildlife Refuge</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/sanctuary-2.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Monongahela National Forest</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/sanctuary-3.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Panther Wildlife Management Area</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-four" role="tabpanel" aria-labelledby="pills-four-tab">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="tbc-body-inner">
+                                        <ul class="ei-grid-list region-species-list d-flex flex-wrap ei-grid-5">
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/endangered-species-1.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Big Sandy crayfish </p> <img
+                                                            src="include/images/paw-blue.svg" class="ei-grid-box-icon"
+                                                            alt="">
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/endangered-species-2.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Candy Darter</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/endangered-species-3.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Cheat Mountain salamander</p> <img
+                                                            src="include/images/paw-blue.svg" class="ei-grid-box-icon"
+                                                            alt="">
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/endangered-species-4.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Longsolid Fusconaia subrotunda</p> <img
+                                                            src="include/images/paw-blue.svg" class="ei-grid-box-icon"
+                                                            alt="">
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/endangered-species-5.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Harperella </p> <img src="include/images/paw-red.svg"
+                                                            class="ei-grid-box-icon" alt="">
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/endangered-species-6.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Indiana Bat</p> <img src="include/images/paw-red.svg"
+                                                            class="ei-grid-box-icon" alt="">
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/endangered-species-7.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Madison Cave isopod</p> <img
+                                                            src="include/images/paw-blue.svg" class="ei-grid-box-icon"
+                                                            alt="">
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/endangered-species-8.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Rusty patched bumble bee</p> <img
+                                                            src="include/images/paw-red.svg" class="ei-grid-box-icon"
+                                                            alt="">
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/endangered-species-9.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Eastern black Rail</p> <img src="include/images/paw-red.svg"
+                                                            class="ei-grid-box-icon" alt="">
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/endangered-species-10.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Virginia spiraea</p> <img src="include/images/paw-blue.svg"
+                                                            class="ei-grid-box-icon" alt="">
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="ei-grid-item">
+                                                <a href="#!" class="ei-grid-box">
+                                                    <div class="ei-grid-box-image"><img
+                                                            src="include/images/endangered-species-11.png" alt=""></div>
+                                                    <div class="ei-grid-box-overlay">
+                                                        <p>Northern riffleshell</p> <img
+                                                            src="include/images/paw-red.svg" class="ei-grid-box-icon"
+                                                            alt="">
+                                                    </div>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-five" role="tabpanel" aria-labelledby="pills-five-tab">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="tbc-body-inner">
+                                        <ul class="tbc-organization-list d-flex flex-wrap">
+                                            <li class="tbc-organization-item">
+                                                <div class="tbc-organization-box"><img
+                                                        src="include/images/org-logo-1.png" alt=""></div>
+                                            </li>
+                                            <li class="tbc-organization-item">
+                                                <div class="tbc-organization-box"><img
+                                                        src="include/images/org-logo-2.png" alt=""></div>
+                                            </li>
+                                            <li class="tbc-organization-item">
+                                                <div class="tbc-organization-box"><img
+                                                        src="include/images/org-logo-3.png" alt=""></div>
+                                            </li>
+                                            <li class="tbc-organization-item">
+                                                <div class="tbc-organization-box"><img
+                                                        src="include/images/org-logo-4.png" alt=""></div>
+                                            </li>
+                                            <li class="tbc-organization-item">
+                                                <div class="tbc-organization-box"><img
+                                                        src="include/images/org-logo-5.png" alt=""></div>
+                                            </li>
+                                            <li class="tbc-organization-item">
+                                                <div class="tbc-organization-box"><img
+                                                        src="include/images/org-logo-6.png" alt=""></div>
+                                            </li>
+                                            <li class="tbc-organization-item">
+                                                <div class="tbc-organization-box"><img
+                                                        src="include/images/org-logo-7.png" alt=""></div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-six" role="tabpanel" aria-labelledby="pills-six-tab">
+                        <div class="tbc-body-inner">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-md-12">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-seven" role="tabpanel" aria-labelledby="pills-seven-tab">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="tbc-body-inner">
+
+                                        <div class="justify-content-end d-flex">
+                                            <a href="#!" class="btn btn-default">Add News</a>
+                                            <a href="#!" class="btn btn-default btn-dark-green">Subscribe to
+                                                Newsletter</a>
+                                        </div>
+                                        <ul class="news-list d-flex flex-wrap">
+                                            <li class="news-item">
+                                                <a href="#!" class="news-box">
+                                                    <div class="nb-head d-flex">
+                                                        <div class="nb-head-left">
+                                                            <p>Oceans</p>
+                                                        </div>
+                                                        <div class="nb-head-date">March 01, 2021</div>
+                                                    </div>
+                                                    <div class="nb-body">
+                                                        <h6>Gulf of Maine Lobster Fishery Abandons Bid for Sustainable
+                                                            Certification</h6>
+                                                        <p>Washington, DC-In a move welcomed by the conservation
+                                                            community, the
+                                                            Gulf of Maine lobster fishery will no longer seek
+                                                            recertification
+                                                            under the "blue fish tick"...</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="news-item">
+                                                <a href="#!" class="news-box">
+                                                    <div class="nb-head d-flex">
+                                                        <div class="nb-head-left">
+                                                            <p>Oceans</p>
+                                                        </div>
+                                                        <div class="nb-head-date">March 01, 2021</div>
+                                                    </div>
+                                                    <div class="nb-body">
+                                                        <h6>New Research: Custom Slaughter Facilities Among Worst for
+                                                            Animal
+                                                            Abuse</h6>
+                                                        <p>The US Department of Agriculture consistently fails to review
+                                                            and
+                                                            respond to animal welfare violations at custom-exempt
+                                                            slaughter
+                                                            facilities, resulting...</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="news-item">
+                                                <a href="#!" class="news-box">
+                                                    <div class="nb-head d-flex">
+                                                        <div class="nb-head-left">
+                                                            <p>Oceans</p>
+                                                        </div>
+                                                        <div class="nb-head-date">March 01, 2021</div>
+                                                    </div>
+                                                    <div class="nb-body">
+                                                        <h6>Government spending bill sacrifices right whales for lobster
+                                                            industry</h6>
+                                                        <p>The Animal Welfare Institute (AWI) is appalled that the
+                                                            omnibus
+                                                            spending bill unveiled by Congress today includes a
+                                                            last-minute
+                                                            policy rider that will all but ensure...</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="news-item">
+                                                <a href="#!" class="news-box">
+                                                    <div class="nb-head d-flex">
+                                                        <div class="nb-head-left">
+                                                            <p>Oceans</p>
+                                                        </div>
+                                                        <div class="nb-head-date">March 01, 2021</div>
+                                                    </div>
+                                                    <div class="nb-body">
+                                                        <h6>Gulf of Maine Lobster Fishery Abandons Bid for Sustainable
+                                                            Certification</h6>
+                                                        <p>Washington, DC-In a move welcomed by the conservation
+                                                            community, the
+                                                            Gulf of Maine lobster fishery will no longer seek
+                                                            recertification
+                                                            under the "blue fish tick"...</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="news-item">
+                                                <a href="#!" class="news-box">
+                                                    <div class="nb-head d-flex">
+                                                        <div class="nb-head-left">
+                                                            <p>Oceans</p>
+                                                        </div>
+                                                        <div class="nb-head-date">March 01, 2021</div>
+                                                    </div>
+                                                    <div class="nb-body">
+                                                        <h6>Government spending bill sacrifices right whales for lobster
+                                                            industry</h6>
+                                                        <p>The Animal Welfare Institute (AWI) is appalled that the
+                                                            omnibus
+                                                            spending bill unveiled by Congress today includes a
+                                                            last-minute
+                                                            policy rider that will all but ensure...</p>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-eight" role="tabpanel" aria-labelledby="pills-eight-tab">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="tbc-body-inner">
+                                        <div class="d-flex justify-content-end"><a href="#!" class="btn btn-default">Add
+                                                Media</a></div>
+                                        <ul class="blog-list d-flex flex-wrap">
+                                            <li class="blog-item">
+                                                <a href="#!" class="blog-box blog-sm">
+                                                    <div class="blog-box-image"><img src="include/images/blog1.jpg"
+                                                            alt=""></div>
+                                                    <div class="blog-box-content">
+                                                        <div class="bbc-body">
+                                                            <h6>Lorem Ipsum is simply dummy text of the printing and
+                                                                typesetting industry.</h6>
+                                                            <p>Lorem Ipsum is simply dummy text of the printing and
+                                                                typesetting industry. Lorem Ipsum has been the
+                                                                industry's standard dummy text ever since the 1500s,
+                                                                when an unknown printer took a galley of type and
+                                                                scrambled it to make a type specimen book. </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="bbc-footer">
+                                                        <div class="bbc-footer-inner">
+                                                            <p>March 01, 2021</p>
+                                                            <p><img src="include/images/eye.svg" alt=""> 440</p>
+                                                        </div>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="blog-item">
+                                                <a href="#!" class="blog-box blog-sm">
+                                                    <div class="blog-box-image"><img src="include/images/blog2.jpg"
+                                                            alt=""></div>
+                                                    <div class="blog-box-content">
+                                                        <div class="bbc-body">
+                                                            <h6>AMUR LEOPARD</h6>
+                                                            <p> The Amur leopard is the epitome of athleticism. This
+                                                                lean, well-muscled, stealthy cat can run up to 37 miles
+                                                                per hour, pounce up to 19 feet in front of i...</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="bbc-footer">
+                                                        <div class="bbc-footer-inner">
+                                                            <p>March 01, 2021</p>
+                                                            <p><img src="include/images/eye.svg" alt=""> 440</p>
+                                                        </div>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- ================ Tabs container End  ========================= -->
+
+    </main>
+
+    <!--============================== Main End ==============================-->
+    <!--============================== Footer Start ==============================-->
+    <footer id="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="footer-container d-flex flex-wrap">
+                        <div class="fc-left">
+                            <div class="footer-logo"><a href="#!"><img src="include/images/logo-bw.svg" alt=""></a>
+                            </div>
+                            <p>440 Louisiana Street Suite 550,<br> Houston, TX 77002 </p>
+                            <ul class="social-media-list d-flex flex-wrap">
+                                <li class="social-media-item">
+                                    <a href="#" class="social-media-box"><i class="fab fa-twitter"></i></a>
+                                </li>
+                                <li class="social-media-item">
+                                    <a href="#" class="social-media-box"><i class="fab fa-instagram"></i></a>
+                                </li>
+                                <li class="social-media-item">
+                                    <a href="#" class="social-media-box"><i class="fab fa-facebook-f"></i></a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="fc-right d-flex flex-wrap">
+                            <div class="footer-menu-content fc-right1">
+                                <h6>Contact Us</h6>
+                                <ul class="footer-menu-list">
+                                    <li class="footer-menu-item">
+                                        <a href="tel:7132299000" class="footer-menu-box">Phone : 713 229 9000 </a>
+                                    </li>
+                                    <li class="footer-menu-item">
+                                        <a href="#!" class="footer-menu-box">Fax : 973 556 1328</a>
+                                    </li>
+                                    <li class="footer-menu-item">
+                                        <a href="mailto:info@environmentalInclusion.com" class="footer-menu-box">Email :
+                                            info@environmentalInclusion.com</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="footer-menu-content fc-right2">
+                                <h6>Support</h6>
+                                <ul class="footer-menu-list">
+                                    <li class="footer-menu-item">
+                                        <a href="#!" class="footer-menu-box">Terms & Condition</a>
+                                    </li>
+                                    <li class="footer-menu-item">
+                                        <a href="#!" class="footer-menu-box">Privacy Policy</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="footer-menu-content fc-right3">
+                                <h6>Menu</h6>
+                                <ul class="footer-menu-list">
+                                    <li class="footer-menu-item">
+                                        <a href="#!" class="footer-menu-box">Endangered Species</a>
+                                    </li>
+                                    <li class="footer-menu-item">
+                                        <a href="#!" class="footer-menu-box">Region</a>
+                                    </li>
+                                    <li class="footer-menu-item">
+                                        <a href="#!" class="footer-menu-box">Organisations</a>
+                                    </li>
+                                    <li class="footer-menu-item">
+                                        <a href="#!" class="footer-menu-box">Zoos</a>
+                                    </li>
+                                    <li class="footer-menu-item">
+                                        <a href="#!" class="footer-menu-box">War on the Environment</a>
+                                    </li>
+                                    <li class="footer-menu-item">
+                                        <a href="#!" class="footer-menu-box">Science & Education</a>
+                                    </li>
+                                    <li class="footer-menu-item">
+                                        <a href="#!" class="footer-menu-box">News</a>
+                                    </li>
+                                    <li class="footer-menu-item">
+                                        <a href="#!" class="footer-menu-box">Blogs</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-lower d-flex flex-wrap">
+                        <div class="footer-lower-logo"><a href="#!"><img src="include/images/salvex-logo.svg"
+                                    alt=""></a></div>
+                        <div class="footer-lower-menu d-flex justify-content-end">
+                            <div class="footer-lower-menu-item"><a href="#!" class="footer-lower-menu-box">Company</a>
+                            </div>
+                            <div class="footer-lower-menu-item"><a href="#!"
+                                    class="footer-lower-menu-box">Sustainability Solutions</a></div>
+                            <div class="footer-lower-menu-item"><a href="#!"
+                                    class="footer-lower-menu-box">Industries</a></div>
+                            <div class="footer-lower-menu-item"><a href="#!" class="footer-lower-menu-box">Careers</a>
+                            </div>
+                            <div class="footer-lower-menu-item"><a href="#!" class="footer-lower-menu-box">Case Studies
+                                </a></div>
+                            <div class="footer-lower-menu-item"><a href="#!"
+                                    class="footer-lower-menu-box">Environmental</a></div>
+                            <div class="footer-lower-menu-item"><a href="#!" class="footer-lower-menu-box">Press</a>
+                            </div>
+                            <div class="footer-lower-menu-item"><a href="#!"
+                                    class="footer-lower-menu-box">Marketplace</a></div>
+                        </div>
+                    </div>
+                    <div class="footer-credit d-flex justify-content-between align-items-center">
+                        <p>Powered By Salvex</p>
+                        <p> &copy; Environmental Inclusion. All Rights Reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!--============================== Footer End ==============================-->
+
+    <script src="include/js/jquery.min.js"></script>
+    <script src="include/js/bootstrap.min.js"></script>
+    <script src="include/js/main.js"></script>
+    <script src="include/js/custom.js"></script>
+
+
+
+
+</body>
+
+</html>

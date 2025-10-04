@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Salvex - Admin pannel</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+      <link href="include/css/style.css" rel="stylesheet" type="text/css">
+   </head>
+   <body class="p-0">
+
+      <!-- ============================= Member container start ====================== -->
+      <div class="flex-member-row d-flex flex-wrap vh-100">
+        <div class="flex-member-column w-50 green-bg h-100 position-relative">
+            <img class="d-flex-member-logo" src="include/images/login-logo.svg" alt="" />
+            <img class="member-bg w-100 position-absolute" src="include/images/member-bg.png" alt="" />
+            <img class="member-hero-bg" src="include/images/member-hero-bg.png" alt="" />
+        </div>
+        <div class="flex-member-column w-50 h-100 d-flex flex-column align-items-center justify-content-center">
+            <div class="flex-member-form-box">
+                <h1 class="text-uppercase">Login</h1>
+                <div class="form-group">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" />
+                    <div class="invalid-feedback text-end">Enter a valid email address.</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password" class="form-label">Password</label>
+                    <div class="input-group">
+                        <input type="password" id="passwd" name="passwd" class="form-control">
+                        <div class="eye-icon-box">
+                           <img src="include/images/eye.svg"  onClick="showPwd('passwd', this)" alt="" />
+                        </div>
+                    </div>
+                    <div class="page-psw-link fw-medium text-end text-capitalize"><a href="#" target="_blank">Forgot password?</a></div>
+                </div>
+                <div class="form-button text-end">
+                    <input type="submit" name="submit" class="btn btn-default btn-xl text-capitalize fw-semibold" value="login">
+                </div>
+            </div>
+        </div>
+      </div>
+      <!-- ============================= Member container end ====================== -->
+ 
+      <script src="include/js/jquery.min.js"></script>
+      <script src="include/js/bootstrap.bundle.min.js"></script>
+      <script src="include/js/main.js"></script> 
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>

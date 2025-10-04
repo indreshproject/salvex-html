@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>Environmental Inclusion</title>
+      <link rel="icon" type="image/x-icon" href="include/images/fav-icon.svg">
+      <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+   </head>
+   <body>
+      <!--============================== Header Start ==============================-->
+      <header id="header">
+         <nav class="navbar navbar-expand-xl">
+            <div class="container">
+               <div class="nav-inside d-flex align-items-center justify-content-between">
+                  <a class="navbar-brand" href="#"><img src="include/images/logo.svg" alt="" /></a>
+                  <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse"
+                     data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false"
+                     aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                     <div class="navbar-inside ml-auto">
+                        <ul class="navbar-nav">
+                           <li class="nav-item"><a class="nav-link" href="#">Endangered Species</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#">Region </a></li>
+                           <li class="nav-item"><a class="nav-link" href="#">Organizations</a></li>
+                        </ul>
+                        <div class="nav-inside-content d-block d-md-none text-center">
+                           <a href="#" class="btn btn-default header-btn">Volunteer</a>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="header-right d-none d-md-block">
+                     <a href="#" class="btn btn-default header-btn">Volunteer</a>
+                  </div>
+               </div>
+            </div>
+         </nav>
+      </header>
+      <!--============================== Header End ==============================-->
+      <!-- ========================== Search Pannel start ======================== -->
+      <div class="full-width-search-row sticky-top">
+        <div class="container">
+           <div class="row">
+              <div class="col-md-12">
+                 <div class="flex-grow-1 dropdown position-relative">
+                    <div class="fws-search-box  position-relative w-100 d-flex align-items-center">
+                       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <g opacity="0.6">
+                             <path d="M9.16667 15.8333C12.8486 15.8333 15.8333 12.8486 15.8333 9.16667C15.8333 5.48477 12.8486 2.5 9.16667 2.5C5.48477 2.5 2.5 5.48477 2.5 9.16667C2.5 12.8486 5.48477 15.8333 9.16667 15.8333Z" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+                             <path d="M17.5 17.5L13.875 13.875" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+                          </g>
+                       </svg>
+                       <input type="text" class="fws-search-input w-100" placeholder="Search Commercial Products for Sale"> 
+                    </div>
+                 </div>
+              </div>
+           </div>
+        </div>
+     </div>
+     <!-- ========================== Search Pannel end ======================== -->
+      <!--============================== Main Start ==============================-->
+      <main id="main">
+         <div class="listing-container">
+            <div class="container">
+               <div class="row">
+                  <div class="col-md-12">
+                     <div class="listing-container-inner d-flex flex-wrap">
+                        <div class="filter-sidebar">
+                           <div class="filter-header-mobile d-block d-lg-none">
+                              <h6>Filters</h6>
+                              <div class="close-btn"><img src="include/images/close.svg" alt=""></div>
+                           </div>
+                           <div class="filter-sidebar-accordion">
+                              <div class="filter-sidebar-head d-flex justify-content-between">
+                                 <h6>Filters</h6>
+                                 <a href="#!" class="link-green">Clear filters</a>
+                              </div>
+                              <div class="filter-sidebar-tag d-flex flex-wrap">
+                                 <div class="fst-box d-flex">
+                                    <p>Endangered Species</p>
+                                    <img src="include/images/close.svg" class="fst-box-icon" alt="" />
+                                 </div>
+                              </div>
+                              <div class="d-flex d-lg-block align-items-start">
+                                 <ul class="nav nav-tabs filter-nav d-lg-none d-flex" id="myTab" role="tablist">
+                                    <li class="nav-item" role="presentation">
+                                       <button class="nav-link active" id="one-tab" data-bs-toggle="tab" data-bs-target="#one-tab-pane" type="button" role="tab" aria-controls="one-tab-pane" aria-selected="true">
+                                       Category
+                                       </button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                       <button class="nav-link" id="two-tab" data-bs-toggle="tab" data-bs-target="#two-tab-pane" type="button" role="tab" aria-controls="two-tab-pane" aria-selected="false">
+                                       Organisations
+                                       </button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                       <button class="nav-link" id="three-tab" data-bs-toggle="tab" data-bs-target="#three-tab-pane" type="button" role="tab" aria-controls="three-tab-pane" aria-selected="false">
+                                       Region
+                                       </button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                       <button class="nav-link" id="four-tab" data-bs-toggle="tab" data-bs-target="#four-tab-pane" type="button" role="tab" aria-controls="four-tab-pane" aria-selected="false">
+                                       Zoo
+                                       </button>
+                                    </li>
+                                 </ul>
+                                 <div class="tab-content accordion filter-tab" id="myTabContent">
+                                    <div class="tab-pane fade show active accordion-item" id="one-tab-pane" role="tabpanel" aria-labelledby="one-tab" tabindex="0">
+                                       <div class="accordion-header d-lg-block d-none" id="headingOne">
+                                          <div class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                             Category
+                                          </div>
+                                       </div>
+                                       <div id="collapseOne" class="accordion-collapse collapse show d-lg-block" aria-labelledby="headingOne" data-bs-parent="#myTabContent">
+                                          <div class="accordion-body">
+                                             <a href="#!" class="link-green">Clear all</a>
+                                             <ul class="filter-content-list">
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   Endangered Species
+                                                   <input type="checkbox" checked="checked" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   Regions
+                                                   <input type="checkbox" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   Organizations
+                                                   <input type="checkbox" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   Zoos
+                                                   <input type="checkbox" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   War on the Environment
+                                                   <input type="checkbox" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                             </ul>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="tab-pane fade accordion-item" id="two-tab-pane" role="tabpanel" aria-labelledby="two-tab" tabindex="0">
+                                       <h2 class="accordion-header d-lg-block d-none" id="headingTwo">
+                                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                          Organisations
+                                          </button>
+                                       </h2>
+                                       <div id="collapseTwo" class="accordion-collapse collapse d-lg-block" aria-labelledby="headingTwo" data-bs-parent="#myTabContent">
+                                          <div class="accordion-body">
+                                             <a href="#!" class="link-green">Clear all</a>
+                                             <ul class="filter-content-list">
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   Amphibians
+                                                   <input type="checkbox" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   Mammals
+                                                   <input type="checkbox" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   Conifers
+                                                   <input type="checkbox" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   Birds
+                                                   <input type="checkbox" checked="checked" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   Sharks & Rays
+                                                   <input type="checkbox" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   Reef Corals
+                                                   <input type="checkbox" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   Selected Crustaceans
+                                                   <input type="checkbox" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   Reptiles
+                                                   <input type="checkbox" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   Cycads
+                                                   <input type="checkbox" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                             </ul>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="tab-pane fade accordion-item" id="three-tab-pane" role="tabpanel" aria-labelledby="three-tab" tabindex="0">
+                                       <h2 class="accordion-header d-lg-block d-none" id="headingthree">
+                                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsethree" aria-expanded="false" aria-controls="collapsethree">
+                                          Region
+                                          </button>
+                                       </h2>
+                                       <div id="collapsethree" class="accordion-collapse collapse d-lg-block" aria-labelledby="headingthree" data-bs-parent="#myTabContent">
+                                          <div class="accordion-body">
+                                             <a href="#!" class="link-green">Clear all</a>
+                                             <ul class="filter-content-list">
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   filter
+                                                   <input type="checkbox" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   filter
+                                                   <input type="checkbox" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                                <li class="filter-content-item">
+                                                   <label class="filter-content-box">
+                                                   filter
+                                                   <input type="checkbox" />
+                                                   <span class="checkmark"></span>
+                                                   </label>
+                                                </li>
+                                             </ul>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="tab-pane fade accordion-item" id="four-tab-pane" role="tabpanel" aria-labelledby="four-tab" tabindex="0">
+                                       <h2 class="accordion-header d-lg-block d-none" id="headingfour">
+                                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefour" aria-expanded="false" aria-controls="collapsefour">
+                                          Zoo
+                                          </button>
+                                       </h2>
+                                       <div id="collapsefour" class="accordion-collapse collapse d-lg-block" aria-labelledby="headingfour" data-bs-parent="#myTabContent">
+                                          <div class="accordion-body">
+                                             <ul class="ei-category-list">
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                                <li class="ei-category-item">
+                                                   <a href="#!" class="ei-category-box">Category </a>
+                                                </li>
+                                             </ul>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="filter-footer-mob-btn  d-flex d-lg-none">
+                              <a href="#" class="btn btn-grey">Clear All Filters</a>
+                              <a href="#" class="btn btn-dark-green">Apply</a>
+                           </div>
+                        </div>
+                        <div class="listing-content-box">
+                           <div class="breadcrumb-row d-flex flex-wrap">
+                              <div class="breadcrumb-box"><a href="#!">Home</a></div>
+                              <div class="breadcrumb-box"><a href="#!">Blogs</a></div>
+                              <div class="breadcrumb-box"><a href="#!">Blogs - Endangered Species</a></div>
+                              <div class="breadcrumb-box"><a href="#!">All</a></div>
+                           </div>
+                           <div class="ei-heading listing-content-heading-mob">
+                              <h4>Endangered Species</h4>
+                              <div class="ei-sort-filter d-lg-none d-flex">
+                                 <a href="#!">Sort by</a>
+                              </div>
+                           </div>
+                           <div class="sorting-row d-lg-flex flex-wrap d-none ">
+                              <p>Sort By :</p>
+                              <ul class="sorting-list d-flex flex-wrap">
+                                 <li class="sorting-item">
+                                    <a href="#" class="sorting-box active">
+                                       A to Z
+                                       <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <g>
+                                             <path d="M7 11.0827V2.91602" stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                             <path d="M2.9165 6.99935L6.99984 2.91602L11.0832 6.99935" stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                          </g>
+                                       </svg>
+                                    </a>
+                                 </li>
+                                 <li class="sorting-item">
+                                    <a href="#" class="sorting-box">
+                                       No. of Views
+                                       <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <g>
+                                             <path d="M7 11.0827V2.91602" stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                             <path d="M2.9165 6.99935L6.99984 2.91602L11.0832 6.99935" stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                          </g>
+                                       </svg>
+                                    </a>
+                                 </li>
+                              </ul>
+                           </div>
+                           <ul class="blog-list d-flex flex-wrap">
+                              <li class="blog-item">
+                                 <a href="#!" class="blog-box blog-sm">
+                                    <div class="blog-box-image"><img src="include/images/blog1.jpg" alt="" /></div>
+                                    <div class="blog-box-content">
+                                       <div class="bbc-body">
+                                          <h6>Lorem Ipsum is simply dummy text of the printing and
+                                             typesetting industry.
+                                          </h6>
+                                          <p>Lorem Ipsum is simply dummy text of the printing and
+                                             typesetting industry. Lorem Ipsum has been the
+                                             industry's standard dummy text ever since the 1500s,
+                                             when an unknown printer took a galley of type and
+                                             scrambled it to make a type specimen book. 
+                                          </p>
+                                       </div>
+                                    </div>
+                                    <div class="bbc-footer">
+                                       <div class="bbc-footer-inner">
+                                          <p>March 01, 2021</p>
+                                          <p><img src="include/images/eye.svg" alt="" /> 440</p>
+                                       </div>
+                                    </div>
+                                 </a>
+                              </li>
+                              <li class="blog-item">
+                                 <a href="#!" class="blog-box blog-sm">
+                                    <div class="blog-box-image"><img src="include/images/blog2.jpg" alt="" /></div>
+                                    <div class="blog-box-content">
+                                       <div class="bbc-body">
+                                          <h6>AMUR LEOPARD</h6>
+                                          <p> The Amur leopard is the epitome of athleticism. This
+                                             lean, well-muscled, stealthy cat can run up to 37 miles
+                                             per hour, pounce up to 19 feet in front of i...
+                                          </p>
+                                       </div>
+                                    </div>
+                                    <div class="bbc-footer">
+                                       <div class="bbc-footer-inner">
+                                          <p>March 01, 2021</p>
+                                          <p><img src="include/images/eye.svg" alt="" /> 440</p>
+                                       </div>
+                                    </div>
+                                 </a>
+                              </li>
+                              <li class="blog-item">
+                                 <a href="#!" class="blog-box blog-sm">
+                                    <div class="blog-box-image"><img src="include/images/blog3.jpg" alt="" /></div>
+                                    <div class="blog-box-content">
+                                       <div class="bbc-body">
+                                          <h6>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</h6>
+                                          <p>Animal welfare is a complex and multi- faceted subject
+                                             with scientific, ethical, economic, cultural, social,
+                                             religious and political dimensions. It is attracting
+                                             growing
+                                             interest from civil society and... 
+                                          </p>
+                                       </div>
+                                    </div>
+                                    <div class="bbc-footer">
+                                       <div class="bbc-footer-inner">
+                                          <p>March 01, 2021</p>
+                                          <p><img src="include/images/eye.svg" alt="" /> 440</p>
+                                       </div>
+                                    </div>
+                                 </a>
+                              </li>
+                              <li class="blog-item">
+                                 <a href="#!" class="blog-box blog-sm">
+                                    <div class="blog-box-image"><img src="include/images/blog1.jpg" alt="" /></div>
+                                    <div class="blog-box-content">
+                                       <div class="bbc-body">
+                                          <h6>Lorem Ipsum is simply dummy text of the printing and
+                                             typesetting industry.
+                                          </h6>
+                                          <p>Lorem Ipsum is simply dummy text of the printing and
+                                             typesetting industry. Lorem Ipsum has been the
+                                             industry's standard dummy text ever since the 1500s,
+                                             when an unknown printer took a galley of type and
+                                             scrambled it to make a type specimen book. 
+                                          </p>
+                                       </div>
+                                    </div>
+                                    <div class="bbc-footer">
+                                       <div class="bbc-footer-inner">
+                                          <p>March 01, 2021</p>
+                                          <p><img src="include/images/eye.svg" alt="" /> 440</p>
+                                       </div>
+                                    </div>
+                                 </a>
+                              </li>
+                              <li class="blog-item">
+                                 <a href="#!" class="blog-box blog-sm">
+                                    <div class="blog-box-image"><img src="include/images/blog2.jpg" alt="" /></div>
+                                    <div class="blog-box-content">
+                                       <div class="bbc-body">
+                                          <h6>AMUR LEOPARD</h6>
+                                          <p> The Amur leopard is the epitome of athleticism. This
+                                             lean, well-muscled, stealthy cat can run up to 37 miles
+                                             per hour, pounce up to 19 feet in front of i...
+                                          </p>
+                                       </div>
+                                    </div>
+                                    <div class="bbc-footer">
+                                       <div class="bbc-footer-inner">
+                                          <p>March 01, 2021</p>
+                                          <p><img src="include/images/eye.svg" alt="" /> 440</p>
+                                       </div>
+                                    </div>
+                                 </a>
+                              </li>
+                              <li class="blog-item">
+                                 <a href="#!" class="blog-box blog-sm">
+                                    <div class="blog-box-image"><img src="include/images/blog3.jpg" alt="" /></div>
+                                    <div class="blog-box-content">
+                                       <div class="bbc-body">
+                                          <h6>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</h6>
+                                          <p>Animal welfare is a complex and multi- faceted subject
+                                             with scientific, ethical, economic, cultural, social,
+                                             religious and political dimensions. It is attracting
+                                             growing
+                                             interest from civil society and... 
+                                          </p>
+                                       </div>
+                                    </div>
+                                    <div class="bbc-footer">
+                                       <div class="bbc-footer-inner">
+                                          <p>March 01, 2021</p>
+                                          <p><img src="include/images/eye.svg" alt="" /> 440</p>
+                                       </div>
+                                    </div>
+                                 </a>
+                              </li>
+                           </ul>
+                           <div class="pagination-row d-flex justify-content-between">
+                              <div class="pagination-arrow">
+                                 <a href="#!" class="pagination-arrow-box d-flex align-items-center"><img src="include/images/pagination-left-arrow.svg" alt="" /> <span>Previous</span></a>
+                              </div>
+                              <div class="pagination-count d-flex flex-wrap">
+                                 <a href="#!" class="pagination-count-box active">
+                                    <h6>1</h6>
+                                 </a>
+                                 <a href="#!" class="pagination-count-box">
+                                    <h6>2</h6>
+                                 </a>
+                                 <a href="#!" class="pagination-count-box">
+                                    <h6>3</h6>
+                                 </a>
+                                 <a href="#!" class="pagination-count-box">
+                                    <h6>4</h6>
+                                 </a>
+                                 <a href="#!" class="pagination-count-box">
+                                    <h6>5</h6>
+                                 </a>
+                              </div>
+                              <div class="pagination-arrow">
+                                 <a href="#!" class="pagination-arrow-box d-flex align-items-center"><span>Next</span> <img src="include/images/pagination-right-arrow.svg" alt="" /></a>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="filter-sort-btn d-block d-lg-none">
+               <a href="#!" class="btn btn-block btn-dark-green">Filter & Sort</a>
+            </div>
+         </div>
+      </main>
+      <!--============================== Main End ==============================-->
+      <!--============================== Footer Start ==============================-->
+      <footer id="footer">
+         <div class="container">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="footer-container d-flex flex-wrap">
+                     <div class="fc-left">
+                        <div class="footer-logo"><a href="#!"><img src="include/images/logo-bw.svg" alt=""></a>
+                        </div>
+                        <p>440 Louisiana Street Suite 550,<br> Houston, TX 77002 </p>
+                        <ul class="social-media-list d-flex flex-wrap">
+                           <li class="social-media-item">
+                              <a href="#" class="social-media-box"><i class="fab fa-twitter"></i></a>
+                           </li>
+                           <li class="social-media-item">
+                              <a href="#" class="social-media-box"><i class="fab fa-instagram"></i></a>
+                           </li>
+                           <li class="social-media-item">
+                              <a href="#" class="social-media-box"><i class="fab fa-facebook-f"></i></a>
+                           </li>
+                        </ul>
+                     </div>
+                     <div class="fc-right d-flex flex-wrap">
+                        <div class="footer-menu-content fc-right1">
+                           <h6>Contact Us</h6>
+                           <ul class="footer-menu-list">
+                              <li class="footer-menu-item">
+                                 <a href="tel:7132299000" class="footer-menu-box">Phone : 713 229 9000 </a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Fax : 973 556 1328</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="mailto:info@environmentalInclusion.com" class="footer-menu-box">Email :
+                                 info@environmentalInclusion.com</a>
+                              </li>
+                           </ul>
+                        </div>
+                        <div class="footer-menu-content fc-right2">
+                           <h6>Support</h6>
+                           <ul class="footer-menu-list">
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Terms & Condition</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Privacy Policy</a>
+                              </li>
+                           </ul>
+                        </div>
+                        <div class="footer-menu-content fc-right3">
+                           <h6>Menu</h6>
+                           <ul class="footer-menu-list">
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Endangered Species</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Region</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Organisations</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Zoos</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">War on the Environment</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Science & Education</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">News</a>
+                              </li>
+                              <li class="footer-menu-item">
+                                 <a href="#!" class="footer-menu-box">Blogs</a>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="footer-lower d-flex flex-wrap">
+                     <div class="footer-lower-logo"><a href="#!"><img src="include/images/salvex-logo.svg"
+                        alt=""></a></div>
+                     <div class="footer-lower-menu d-flex justify-content-end">
+                        <div class="footer-lower-menu-item"><a href="#!" class="footer-lower-menu-box">Company</a>
+                        </div>
+                        <div class="footer-lower-menu-item"><a href="#!"
+                           class="footer-lower-menu-box">Sustainability Solutions</a></div>
+                        <div class="footer-lower-menu-item"><a href="#!"
+                           class="footer-lower-menu-box">Industries</a></div>
+                        <div class="footer-lower-menu-item"><a href="#!" class="footer-lower-menu-box">Careers</a>
+                        </div>
+                        <div class="footer-lower-menu-item"><a href="#!" class="footer-lower-menu-box">Case Studies
+                           </a>
+                        </div>
+                        <div class="footer-lower-menu-item"><a href="#!"
+                           class="footer-lower-menu-box">Environmental</a></div>
+                        <div class="footer-lower-menu-item"><a href="#!" class="footer-lower-menu-box">Press</a>
+                        </div>
+                        <div class="footer-lower-menu-item"><a href="#!"
+                           class="footer-lower-menu-box">Marketplace</a></div>
+                     </div>
+                  </div>
+                  <div class="footer-credit d-flex justify-content-between align-items-center">
+                     <p>Powered By Salvex</p>
+                     <p> &copy; Environmental Inclusion. All Rights Reserved.</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </footer>
+      <!--============================== Footer End ==============================-->
+      <script src="include/js/jquery.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>
